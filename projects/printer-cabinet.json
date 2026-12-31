@@ -2,7 +2,7 @@
   "id": "printer-cabinet",
   "title": "Printer Cabinet",
   "subtitle": "3-Tier Inset White Oak Sleds & 13×19\" Photo Paper Drawer — Zero-Rabbet 1-Sheet Kreg ACS Build",
-  "revision": "v1.1",
+  "revision": "v1.2",
   "updatedAt": "2026-12-31",
   "sourceUrl": "https://share.gemini.google/Utphh9X09fRy",
   "budgetNote": "Est. retail baseline (~$140 ply + slides/edging/supplies); tap any price to log receipts",
@@ -956,6 +956,44 @@
       "estCost": 12,
       "optional": true,
       "notes": "Prevents fine-art photo paper from curling in humid Georgia summers."
+    }
+  ],
+  "transportChecklist": [
+    {
+      "id": "tr-call-yard",
+      "title": "Call lumber yard ahead",
+      "detail": "Confirm 3/4\" rift-cut (straight-grain) white oak ply is in stock and whether they'll make 3 rough breakdown cuts.",
+      "tag": "Before leaving"
+    },
+    {
+      "id": "tr-clear-cargo",
+      "title": "Fold seats & verify 27\" × 49\" cargo bay",
+      "detail": "Largest rough-cut slice is 26-1/2\" × 48\" (plus ~4' solid oak edging sticks if rough-cut in half).",
+      "tag": "Vehicle fit"
+    },
+    {
+      "id": "tr-blanket-straps",
+      "title": "Pack moving blanket / cardboard & tie-down straps",
+      "detail": "Protects thin white oak face veneer from sliding, scratches, or crushed corners on the drive home.",
+      "tag": "Protection"
+    },
+    {
+      "id": "tr-backup-saw",
+      "title": "Pack parking-lot saw kit (if yard doesn't cut)",
+      "detail": "Cordless circular or Kreg ACS track saw, charged battery, 40T–60T fine blade, 2× rigid foam boards, tape measure, pencil & blue painter's tape.",
+      "tag": "Backup kit"
+    },
+    {
+      "id": "tr-inspect-veneer",
+      "title": "Inspect sheet grain before rough cuts",
+      "detail": "Verify calm rift-cut veneer (not cathedral/plain-sliced) and mark where your cleanest 34\" band lands for Slice 3 (Drawer Fronts).",
+      "tag": "At yard"
+    },
+    {
+      "id": "tr-stack-flat",
+      "title": "Load good faces together & acclimate flat at home",
+      "detail": "Stack slices face-to-face in transit, then store flat on level stickers indoors for 24–48 hrs before final Kreg ACS cuts.",
+      "tag": "Home storage"
     }
   ],
   "transportNotes": [

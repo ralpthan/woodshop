@@ -71,10 +71,14 @@
       state.projects[projectId] = {
         cuts: {},       // cutId -> number (qty cut)
         shopping: {},   // itemId -> { bought: bool, actualCost: number|null }
+        transport: {},  // transportItemId -> bool
         steps: {},      // stepId -> { done: bool, note: string }
         tools: {},      // toolId -> bool
         scratchpad: '',
       };
+    }
+    if (!state.projects[projectId].transport) {
+      state.projects[projectId].transport = {};
     }
     return state.projects[projectId];
   }
@@ -277,6 +281,7 @@
     renderCutList();
     renderSheetTab();
     renderShoppingTab();
+    renderTransportTab();
     renderBuildTab();
     applyActiveTab(state.activeTab, false);
   }
@@ -366,6 +371,11 @@
     const doneSteps = allSteps.filter((st) => pState.steps[st.id]?.done).length;
     const remSteps = totalSteps - doneSteps;
 
+    // Transport checklist
+    const transportItems = p.transportChecklist || [];
+    const doneTransport = transportItems.filter((t) => pState.transport[t.id]).length;
+    const remTransport = transportItems.length - doneTransport;
+
     $('stat-cuts').textContent = `${doneCutPieces}/${totalCutPieces}`;
     $('bar-cuts').style.width = totalCutPieces ? `${Math.round((doneCutPieces / totalCutPieces) * 100)}%` : '0%';
     $('badge-cuts').textContent = remCuts > 0 ? String(remCuts) : '✓';
@@ -373,6 +383,11 @@
     $('stat-shop').textContent = `${doneShop}/${totalShop}`;
     $('bar-shop').style.width = totalShop ? `${Math.round((doneShop / totalShop) * 100)}%` : '0%';
     $('badge-shop').textContent = remShop > 0 ? String(remShop) : '✓';
+
+    const badgeTr = $('badge-transport');
+    if (badgeTr) {
+      badgeTr.textContent = transportItems.length ? (remTransport > 0 ? String(remTransport) : '✓') : '—';
+    }
 
     $('stat-steps').textContent = `${doneSteps}/${totalSteps}`;
     $('bar-steps').style.width = totalSteps ? `${Math.round((doneSteps / totalSteps) * 100)}%` : '0%';
@@ -824,25 +839,113 @@
         .join('');
     }
 
-    // Transport & Pickup Notes Card
-    const transportEl = $('transport-container');
+  }
+
+  // --------------------------------------------------------------------------
+  // Tab 4: Transport & Pickup
+  // --------------------------------------------------------------------------
+
+  function renderTransportTab() {
+    const p = activeProject;
+    const pState = getProjectState(p.id);
+    const sheet = getActiveSheet();
+
+    // 1. Store / Yard Rough Cut Card
+    const roughCardEl = $('transport-rough-card');
+    if (sheet?.roughSlices?.length) {
+      roughCardEl.innerHTML = `
+        <article class="group-card">
+          <div class="group-header">
+            <div class="group-header-left">
+              <span class="group-dot" style="background:#B8422B"></span>
+              <div>
+                <h2 class="group-title">Store / Yard Panel Saw Cut Card</h2>
+                <div class="group-sub">3 rough crosscuts across 48" width (+1" safety trim margin on each slice)</div>
+              </div>
+            </div>
+            <button class="sheet-jump-btn" type="button" id="open-rough-map-btn">2D Rough Map →</button>
+          </div>
+          <div class="rough-cut-grid">
+            ${sheet.roughSlices
+              .map(
+                (rs) => `
+                <div class="rough-cut-tile">
+                  <div class="rough-cut-label">${escapeHtml(rs.label)}</div>
+                  <div class="rough-cut-dim">${escapeHtml(rs.roughDim)}</div>
+                  <div class="rough-cut-sub">${escapeHtml(rs.finalNote)}</div>
+                </div>`
+              )
+              .join('')}
+          </div>
+          ${sheet.roughNote ? `<div class="rough-cut-footer">${escapeHtml(sheet.roughNote)}</div>` : ''}
+        </article>`;
+
+      const roughJump = $('open-rough-map-btn');
+      if (roughJump) {
+        roughJump.addEventListener('click', () => {
+          state.sheetMode = 'rough';
+          saveState();
+          renderSheetTab();
+          applyActiveTab('sheet');
+        });
+      }
+    } else {
+      roughCardEl.innerHTML = '';
+    }
+
+    // 2. Interactive Pre-Trip Vehicle & Kit Checklist
+    const checklistEl = $('transport-checklist-container');
+    const checks = p.transportChecklist || [];
+    if (checks.length) {
+      const doneCount = checks.filter((c) => pState.transport[c.id]).length;
+      checklistEl.innerHTML = `
+        <article class="group-card">
+          <div class="group-header">
+            <div class="group-header-left">
+              <span class="group-dot" style="background:#2D6A4F"></span>
+              <div>
+                <h2 class="group-title">Vehicle &amp; Pickup Prep Checklist</h2>
+                <div class="group-sub">Stage cargo space, protection &amp; backup tools before heading out</div>
+              </div>
+            </div>
+            <span class="group-count">${doneCount}/${checks.length}</span>
+          </div>
+          <div>
+            ${checks
+              .map((item) => {
+                const done = !!pState.transport[item.id];
+                return `
+                  <div class="shop-row${done ? ' is-done' : ''}">
+                    <button class="check-btn${done ? ' checked' : ''}" type="button" data-action="toggle-transport" data-transport-id="${escapeHtml(item.id)}" aria-label="Mark ${escapeHtml(item.title)} ready">
+                      ${CHECK_SVG}
+                    </button>
+                    <div>
+                      <div class="shop-name">${escapeHtml(item.title)}</div>
+                      ${item.detail ? `<p class="shop-note">${escapeHtml(item.detail)}</p>` : ''}
+                    </div>
+                    ${item.tag ? `<span class="meta-chip mono">${escapeHtml(item.tag)}</span>` : ''}
+                  </div>`;
+              })
+              .join('')}
+          </div>
+        </article>`;
+    } else {
+      checklistEl.innerHTML = '';
+    }
+
+    // 3. Transport, Handling & Acclimation Notes
+    const notesEl = $('transport-notes-container');
     if (p.transportNotes?.length) {
-      const hasRough = Array.isArray(getActiveSheet()?.roughSlices) && getActiveSheet().roughSlices.length > 0;
-      transportEl.innerHTML = `
+      notesEl.innerHTML = `
         <article class="group-card">
           <div class="group-header">
             <div class="group-header-left">
               <span class="group-dot" style="background:#355C7D"></span>
               <div>
-                <h2 class="group-title">Transport &amp; Pickup Notes</h2>
-                <div class="group-sub">Vehicle sizing, rough breakdown cuts, veneer protection &amp; acclimation</div>
+                <h2 class="group-title">Transport, Veneer Protection &amp; Acclimation</h2>
+                <div class="group-sub">Key sizing, loading, and storage rules for 3/4" white oak sheet goods</div>
               </div>
             </div>
-            ${
-              hasRough
-                ? `<button class="sheet-jump-btn" type="button" id="open-rough-map-btn">Rough Cut Map →</button>`
-                : ''
-            }
           </div>
           <div class="supplier-grid">
             ${p.transportNotes
@@ -859,21 +962,11 @@
               .join('')}
           </div>
         </article>`;
-
-      const roughJump = $('open-rough-map-btn');
-      if (roughJump) {
-        roughJump.addEventListener('click', () => {
-          state.sheetMode = 'rough';
-          saveState();
-          renderSheetTab();
-          applyActiveTab('sheet');
-        });
-      }
     } else {
-      transportEl.innerHTML = '';
+      notesEl.innerHTML = '';
     }
 
-    // Local Lumber Yards / Sourcing Card
+    // 4. Local Lumber Yards & Sourcing
     const supEl = $('suppliers-container');
     if (p.suppliers?.length) {
       supEl.innerHTML = `
@@ -1261,6 +1354,18 @@
         saveState();
         renderShoppingTab();
       }
+    });
+
+    // Transport checklist controls
+    $('transport-checklist-container').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action="toggle-transport"]');
+      if (!btn || !activeProject) return;
+      const pState = getProjectState(activeProject.id);
+      const tid = btn.dataset.transportId;
+      pState.transport[tid] = !pState.transport[tid];
+      saveState();
+      renderProgress();
+      renderTransportTab();
     });
 
     // Build Instructions controls

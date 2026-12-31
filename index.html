@@ -136,6 +136,12 @@
           <span id="badge-shop" class="tab-badge mono">0</span>
         </button>
 
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-transport" id="tab-transport" data-tab="transport" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+          <span>Transport</span>
+          <span id="badge-transport" class="tab-badge mono">0</span>
+        </button>
+
         <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-build" id="tab-build" data-tab="build" type="button">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
           <span>Build Steps</span>
@@ -238,11 +244,17 @@
         </div>
 
         <div id="shopping-list-container" class="section-stack"></div>
-        <div id="transport-container" class="suppliers-wrap"></div>
+      </section>
+
+      <!-- TAB 4: TRANSPORT & PICKUP -->
+      <section id="panel-transport" class="tab-panel" role="tabpanel" aria-labelledby="tab-transport" hidden>
+        <div id="transport-rough-card" class="section-stack"></div>
+        <div id="transport-checklist-container" class="suppliers-wrap"></div>
+        <div id="transport-notes-container" class="suppliers-wrap"></div>
         <div id="suppliers-container" class="suppliers-wrap"></div>
       </section>
 
-      <!-- TAB 4: BUILD INSTRUCTIONS -->
+      <!-- TAB 5: BUILD INSTRUCTIONS -->
       <section id="panel-build" class="tab-panel" role="tabpanel" aria-labelledby="tab-build" hidden>
         <div id="tools-staging-card" class="tools-card"></div>
 
