@@ -1,12 +1,12 @@
-const SHELL_CACHE = 'woodshop-shell-v5';
-const DATA_CACHE = 'woodshop-data-v1';
+const SHELL_CACHE = 'woodshop-shell-v6';
+const DATA_CACHE = 'woodshop-data-v2';
 
 const SHELL_ASSETS = [
   './',
   './index.html',
-  './styles.css',
-  './app.js',
-  './cut-visualizer.js',
+  './styles.css?v=2.2',
+  './app.js?v=2.2',
+  './cut-visualizer.js?v=2.2',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
@@ -39,71 +39,28 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for project JSON plans so local refresh immediately pulls pushed updates
-  if (url.pathname.includes('/projects/')) {
-    event.respondWith(
-      fetch(event.request, { cache: 'no-cache' })
-        .then((response) => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(DATA_CACHE).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => caches.match(event.request))
-    );
-    return;
-  }
+  const isData = url.pathname.includes('/projects/') || url.pathname.includes('/assets/');
+  const targetCache = isData ? DATA_CACHE : SHELL_CACHE;
 
-  // Cache component rendering images for fast offline viewing in the shop
-  if (url.pathname.includes('/assets/')) {
-    event.respondWith(
-      caches.match(event.request).then((cached) => {
-        const networkFetch = fetch(event.request)
-          .then((response) => {
-            if (response && response.status === 200) {
-              const copy = response.clone();
-              caches.open(DATA_CACHE).then((cache) => cache.put(event.request, copy));
-            }
-            return response;
-          })
-          .catch(() => cached);
-        return cached || networkFetch;
-      })
-    );
-    return;
-  }
-
-  // Network-first for HTML navigations so updated app code lands promptly on refresh
-  if (event.request.mode === 'navigate') {
-    event.respondWith(
-      fetch(event.request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(SHELL_CACHE).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => caches.match('./index.html'))
-    );
-    return;
-  }
-
-  // Stale-while-revalidate for static shell assets
+  // Network-first for all same-origin files so local refreshes always pull both
+  // updated UI code and updated project plans in lockstep, with offline cache fallback.
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const networkFetch = fetch(event.request)
-        .then((response) => {
-          if (response && response.status === 200 && response.type === 'basic') {
-            const copy = response.clone();
-            caches.open(SHELL_CACHE).then((cache) => cache.put(event.request, copy));
+    fetch(event.request, { cache: 'no-cache' })
+      .then((response) => {
+        if (response && response.status === 200) {
+          const copy = response.clone();
+          caches.open(targetCache).then((cache) => cache.put(event.request, copy));
+        }
+        return response;
+      })
+      .catch(() =>
+        caches.match(event.request, { ignoreSearch: true }).then((cached) => {
+          if (cached) return cached;
+          if (event.request.mode === 'navigate') {
+            return caches.match('./index.html');
           }
-          return response;
+          return cached;
         })
-        .catch(() => cached);
-
-      return cached || networkFetch;
-    })
+      )
   );
 });
