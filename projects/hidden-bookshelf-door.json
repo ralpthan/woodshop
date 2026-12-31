@@ -1,0 +1,1158 @@
+{
+  "id": "hidden-bookshelf-door",
+  "title": "Hidden Oak Bookshelf Door",
+  "subtitle": "Pivot-Roll Right on Concealed Soft-PU Casters + Retractable Top Guide Pin (Zero Slab Drilling · 32\"×80\" Opening)",
+  "revision": "v1.0",
+  "updatedAt": "2026-12-31",
+  "budgetNote": "Zero floor/slab fasteners (~$465 est. total); tap any price pill to log actual lumber & hardware receipts",
+  "renderings": [
+    {
+      "id": "render-door-pivot",
+      "tabLabel": "Carcass & Floating Base",
+      "title": "Pivot-Roll Right Bookcase — Staggered Soft-PU Caster Base & 6-Tier Carcass",
+      "dims": "78-7/8\" H × 30\" W × 9\" D · 3/8\" floating gap · 160° swing",
+      "image": "assets/hidden-bookshelf-door/door-pivot-open.jpg",
+      "description": "Freestanding 3/4\" rift-cut white oak plywood bookcase with a 3/4\" solid white oak face frame and 1/4\" structural back. All vertical load rides on four staggered 2\" soft-PU plate swivel casters recessed behind a 3/8\" floating solid oak plinth skirt — zero drilling into the engineered hardwood or concrete slab.",
+      "highlights": [
+        "100% floor-borne on 4× staggered 2\" wide-tread soft-PU swivel casters (125 lb ea = 500 lb total) under a doubled 1-1/2\" ply deck (B1+B2)",
+        "Floating 3-5/8\" solid white oak base rail (FF-B) hides all 4 casters cleanly with a crisp 3/8\" air gap above engineered hardwood",
+        "Zero-dado, zero-rabbet straight Kreg ACS build: 8\" deep carcass + 3/4\" oak face frame + 1/4\" flush back = 9.0\" exact total depth",
+        "Collision-free 0° → 160° inward right swing: 22-3/4\" walk-through at 90° (21-3/8\" net stops), expanding to 24-3/8\" wide open"
+      ],
+      "cutIds": [
+        "cut-side-left",
+        "cut-side-right",
+        "cut-top-panel",
+        "cut-caster-deck-low",
+        "cut-caster-deck-high",
+        "cut-shelf-fixed",
+        "cut-shelves-adj",
+        "cut-rear-apron",
+        "cut-back-panel",
+        "cut-ff-stiles",
+        "cut-ff-top",
+        "cut-ff-base"
+      ]
+    },
+    {
+      "id": "render-top-guide",
+      "tabLabel": "Top Guide Pin & Header",
+      "title": "Concealed Retractable 1/2\" Steel Top Guide Pin & Laminated Header Pivot Cleat",
+      "dims": "Pin at 1-1/2\" from right · 2-1/4\" from back · 3/8\" vertical slip",
+      "image": "assets/hidden-bookshelf-door/top-guide-pin.jpg",
+      "description": "Non-load-bearing anti-tip pivot axis mounted cleanly inside the doorway header on the hidden-room side. A flush-mortised retractable 1/2\" steel pin in the doubled top-right corner engages a bronze/steel receiver bushing with ~3/8\" vertical slip so subtle concrete slab dips never bind the door.",
+      "highlights": [
+        "Exact collision-free pivot centerline: 1-1/2\" inside bookcase right edge, 2-1/4\" inside back face (extends 1-1/2\" behind 5-1/2\" wall)",
+        "Retractable/telescoping 1/2\" pin lets you roll the full 79-1/4\" bookcase upright into the 80\" opening without tilting, then snap upward",
+        "Doubled 1-1/2\" top-right reinforcement block (T2) gives deep mortise & screw grip inside the bookcase top corner",
+        "Laminated 1-1/2\" header pivot cleat (H1a+H1b) + wall ledger (H2) bolt directly into doorway header framing — 100% invisible from main room"
+      ],
+      "cutIds": [
+        "cut-top-panel",
+        "cut-pin-doubler",
+        "cut-latch-block",
+        "cut-header-cleat",
+        "cut-header-ledger"
+      ]
+    },
+    {
+      "id": "render-door-closed",
+      "tabLabel": "Closed Wall & Stop Frame",
+      "title": "Flush Solid Oak Paneled Wall Camouflage & Zero-Light-Leak Stop Frame",
+      "dims": "32\" W × 80\" H doorway · 29-1/4\" symmetric visible bay · 3/8\" light seal",
+      "image": "assets/hidden-bookshelf-door/door-closed.jpg",
+      "description": "Symmetrical 3/4\" solid white oak perimeter stop strips mounted flush with the room-side oak paneling overlap the 30\" bookcase by 3/8\" on both left and right and 3/4\" at the top, concealing all swing clearances and hardware behind clean architectural shadow reveals.",
+      "highlights": [
+        "Bookcase front rests 1/4\" behind the oak stop lips on thin felt/silicone damper pads — zero light leaks on left, right, or top",
+        "Peak forward swing arc stays at -0.086\" behind the stop plane, so the right stile never rubs or binds the right oak stop",
+        "Concealed heavy-duty magnetic push-to-open latch (anchored to block T3) releases the door smoothly with a firm press on the left stile",
+        "All visible oak parts finished in raw matte hardwax oil (Rubio Pure or Osmo Raw) to blend seamlessly with existing solid oak panels"
+      ],
+      "cutIds": [
+        "cut-stop-sides",
+        "cut-stop-top",
+        "cut-ff-stiles",
+        "cut-ff-top",
+        "cut-ff-base",
+        "cut-shelf-nosing"
+      ]
+    }
+  ],
+  "specs": [
+    {
+      "label": "Finished Doorway",
+      "value": "32.0\" W × 80.0\" H × 5-1/2\" D",
+      "note": "Standard interior opening · verify actual rough/jamb width before cutting"
+    },
+    {
+      "label": "Bookcase Overall",
+      "value": "30.0\" W × 9.0\" D × 78-7/8\" H",
+      "note": "8\" ply carcass + 3/4\" solid oak face frame + 1/4\" flush back · 3/8\" floor gap"
+    },
+    {
+      "label": "Floor Load System",
+      "value": "4× 2\" Soft-PU Swivel Casters",
+      "note": "125 lb ea (500 lb total) · 2-1/2\" mount H · ZERO slab/floor drilling"
+    },
+    {
+      "label": "Top Anti-Tip Guide",
+      "value": "1/2\" Retractable Steel Pivot Pin",
+      "note": "1-1/2\" from right · 2-1/4\" from back · 3/8\" vertical slip for slab dips"
+    },
+    {
+      "label": "Swing & Walk-Through",
+      "value": "In-Swing Right · 0° → 160° Clear",
+      "note": "22-3/4\" jamb clear at 90° (21-3/8\" net stops) · 24-3/8\" wide open"
+    },
+    {
+      "label": "Primary Sheet Goods",
+      "value": "1× 3/4\" Oak Ply + 1× 1/4\" Oak Ply",
+      "note": "16 straight Kreg ACS cuts (78% yield) + ~18 bf solid 4/4 white oak trim"
+    }
+  ],
+  "tierStack": [
+    {
+      "tier": "Top Clearance & Concealed Guide Pin",
+      "allocation": "3/4\" gap",
+      "elevation": "79.25\" → 80.00\"",
+      "setup": "Hidden behind 1-1/2\" top oak stop (ST-T); retractable 1/2\" pin engages 5/8\" into header bushing with 3/8\" vertical slip"
+    },
+    {
+      "tier": "Upper 3 Shelf Bays (2× Adj + Top Panel T1)",
+      "allocation": "36-3/4\" clear",
+      "elevation": "41.75\" → 78.50\"",
+      "setup": "Three ~11-3/4\" bays (adjustable on 5mm brass pins) above fixed middle structural shelf SH0"
+    },
+    {
+      "tier": "Fixed Structural Middle Shelf (SH0)",
+      "allocation": "3/4\" solid",
+      "elevation": "41.00\" → 41.75\"",
+      "setup": "Glued + pocket-screwed directly to S1, S2 & 1/4\" back BK1 to eliminate mid-height side bow and racking"
+    },
+    {
+      "tier": "Lower 3 Shelf Bays (2× Adj + Base Floor B2)",
+      "allocation": "37.00\" clear",
+      "elevation": "4.00\" → 41.00\"",
+      "setup": "Three ~11-7/8\" bays for heavy hardcovers (keep heaviest books low to lower center of gravity!)"
+    },
+    {
+      "tier": "Doubled Caster Deck & Floating Oak Plinth",
+      "allocation": "4.00\" total",
+      "elevation": "0.00\" → 4.00\"",
+      "setup": "3/8\" floor gap + 2-1/2\" soft-PU casters recessed inside 3-5/8\" floating oak base rail (FF-B) under 1-1/2\" doubled deck (B1+B2)"
+    }
+  ],
+  "cutAlerts": [
+    {
+      "title": "Measure Your Actual Wall Gap Before Cutting!",
+      "body": "This plan is engineered for a standard 32.0\" W × 80.0\" H finished opening (5-1/2\" wall depth). Before making your first cut, measure width at top/middle/bottom and floor-to-header height on BOTH left and right sides — if your concrete slab slopes 1/4\", trim side panels S1/S2 to match the SHORTEST height minus 1-1/8\"."
+    },
+    {
+      "title": "Verify Exact 2-1/2\" Caster Mounting Height First",
+      "body": "Order your 4× 2\" soft-PU plate swivel casters BEFORE gluing caster deck B1 into S1/S2! Most 2\" plate casters measure 2-1/2\" overall height (putting B1 underside at 2-1/8\" above the bottom edge of S1/S2 for a crisp 3/8\" floating floor gap). If your chosen casters measure 2-5/8\", raise B1 by 1/8\"."
+    }
+  ],
+  "cutList": [
+    {
+      "id": "cut-side-left",
+      "code": "S1",
+      "name": "Left Tall Carcass Side Panel",
+      "subassembly": "Carcass & Structural Frame",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 78.875,
+      "h": 8.0,
+      "cutSize": "8\" D × 78-7/8\" H",
+      "finishedSize": "8\" D × 78-7/8\" H (vertical grain)",
+      "slice": 1,
+      "sliceTitle": "17\" × 96\" Long Strip (Tall Sides & Corner Blocks)",
+      "grain": "horizontal",
+      "notes": "Bottom edge sits 3/8\" off floor (flush with floating oak base rail). Drill 5mm shelf-pin hole columns on inside face before assembly."
+    },
+    {
+      "id": "cut-side-right",
+      "code": "S2",
+      "name": "Right Tall Carcass Side Panel (Pivot Side)",
+      "subassembly": "Carcass & Structural Frame",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 78.875,
+      "h": 8.0,
+      "cutSize": "8\" D × 78-7/8\" H",
+      "finishedSize": "8\" D × 78-7/8\" H (vertical grain)",
+      "slice": 1,
+      "sliceTitle": "17\" × 96\" Long Strip (Tall Sides & Corner Blocks)",
+      "grain": "horizontal",
+      "notes": "Right pivot-side wall. Receives doubled top-right pivot block T2 and top panel T1 with glue + countersunk screws."
+    },
+    {
+      "id": "cut-pin-doubler",
+      "code": "T2",
+      "name": "Top-Right Pivot Pin Reinforcement Block",
+      "subassembly": "Top Guide Pin & Header",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 8.0,
+      "h": 8.0,
+      "cutSize": "8\" × 8\"",
+      "finishedSize": "8\" × 8\" (glued under T1 back-right)",
+      "slice": 1,
+      "sliceTitle": "17\" × 96\" Long Strip (Tall Sides & Corner Blocks)",
+      "grain": "none",
+      "notes": "Glued & screwed flush underneath top panel T1 tight against S2 & rear edge, creating 1-1/2\" solid wood depth to mortise the retractable 1/2\" steel guide pin."
+    },
+    {
+      "id": "cut-latch-block",
+      "code": "T3",
+      "name": "Left Push-Latch Anchor Block",
+      "subassembly": "Top Guide Pin & Header",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 6.0,
+      "h": 8.0,
+      "cutSize": "6\" × 8\"",
+      "finishedSize": "6\" × 8\" (left jamb latch striker/cleat)",
+      "slice": 1,
+      "sliceTitle": "17\" × 96\" Long Strip (Tall Sides & Corner Blocks)",
+      "grain": "none",
+      "notes": "Mount inside left doorway jamb at mid-height (behind oak stop ST-L) to anchor the heavy-duty magnetic push-to-open latch cleanly."
+    },
+    {
+      "id": "cut-top-panel",
+      "code": "T1",
+      "name": "Top Structural Panel",
+      "subassembly": "Carcass & Structural Frame",
+      "group": "decks",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 28.5,
+      "h": 8.0,
+      "cutSize": "28-1/2\" W × 8\" D",
+      "finishedSize": "28-1/2\" W × 8\" D",
+      "slice": 2,
+      "sliceTitle": "31-1/2\" × 31\" Block A (Top, Caster Decks & Header Top)",
+      "grain": "horizontal",
+      "notes": "Mounts flush at top of S1 & S2 (z = 78-1/2\" to 79-1/4\"). Mortise retractable 1/2\" pivot pin plate flush into top face at 1-1/2\" from right outer edge (3/4\" inside S2) and 2-1/4\" from outer back (2\" from rear edge of T1)."
+    },
+    {
+      "id": "cut-caster-deck-low",
+      "code": "B1",
+      "name": "Lower Caster Mounting Deck",
+      "subassembly": "Floating Caster Base",
+      "group": "decks",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 28.5,
+      "h": 8.0,
+      "cutSize": "28-1/2\" W × 8\" D",
+      "finishedSize": "28-1/2\" W × 8\" D",
+      "slice": 2,
+      "sliceTitle": "31-1/2\" × 31\" Block A (Top, Caster Decks & Header Top)",
+      "grain": "horizontal",
+      "notes": "Mounts between S1 & S2 with underside exactly 2-1/8\" up from bottom of S1/S2 (2-1/2\" off floor for 2\" soft-PU plate casters). Screw through S1/S2 + pocket screws."
+    },
+    {
+      "id": "cut-caster-deck-high",
+      "code": "B2",
+      "name": "Upper Caster Deck / Bottom Shelf Floor",
+      "subassembly": "Floating Caster Base",
+      "group": "decks",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 28.5,
+      "h": 8.0,
+      "cutSize": "28-1/2\" W × 8\" D",
+      "finishedSize": "28-1/2\" W × 8\" D",
+      "slice": 2,
+      "sliceTitle": "31-1/2\" × 31\" Block A (Top, Caster Decks & Header Top)",
+      "grain": "horizontal",
+      "notes": "Laminated directly ON TOP of B1 with wood glue + screws from below (total 1-1/2\" solid caster deck!). Top face sits at z = 4.00\", flush with floating oak base rail FF-B."
+    },
+    {
+      "id": "cut-shelf-fixed",
+      "code": "SH0",
+      "name": "Fixed Middle Structural Shelf",
+      "subassembly": "Shelves",
+      "group": "shelves",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 28.5,
+      "h": 8.0,
+      "cutSize": "28-1/2\" W × 8\" D",
+      "finishedSize": "28-1/2\" W × 8\" D (flush w/ S1 & S2)",
+      "slice": 3,
+      "sliceTitle": "31-1/2\" × 31\" Block B (Fixed Shelf, Adj #1–2 & Header Bottom)",
+      "grain": "horizontal",
+      "notes": "Glued + pocket-screwed (underneath) + exterior-screwed into S1 & S2 at mid-height (z = 41.0\"). Critical anti-bow structural tie!"
+    },
+    {
+      "id": "cut-shelves-adj",
+      "code": "SH1–4",
+      "name": "Adjustable Book Shelves (4×)",
+      "subassembly": "Shelves",
+      "group": "shelves",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 4,
+      "w": 28.375,
+      "h": 7.75,
+      "cutSize": "28-3/8\" W × 7-3/4\" D",
+      "finishedSize": "28-3/8\" W × 7-7/8\" D (after 1/8\" oak front edge)",
+      "slice": 3,
+      "sliceTitle": "Blocks B & C (SH1–2 in Slice 3 · SH3–4 in Slice 4)",
+      "grain": "horizontal",
+      "notes": "Cut 1/8\" narrower than interior width so shelves angle cleanly past the 1-3/4\" solid oak face frame stiles onto 5mm brass shelf pins."
+    },
+    {
+      "id": "cut-rear-apron",
+      "code": "B3",
+      "name": "Rear Floating Plinth Apron",
+      "subassembly": "Floating Caster Base",
+      "group": "header",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 28.5,
+      "h": 2.125,
+      "cutSize": "28-1/2\" W × 2-1/8\" H",
+      "finishedSize": "28-1/2\" W × 2-1/8\" H",
+      "slice": 4,
+      "sliceTitle": "33\" × 31\" Block C (Adj #3–4, Rear Apron & Wall Ledger)",
+      "grain": "horizontal",
+      "notes": "Fastens underneath B1 along the rear edge (flush with bottom of S1/S2) to conceal the casters from the hidden-room side while leaving 3/8\" floor clearance."
+    },
+    {
+      "id": "cut-header-cleat",
+      "code": "H1",
+      "name": "Laminated Header Pivot Cleat (2× Plies)",
+      "subassembly": "Top Guide Pin & Header",
+      "group": "header",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "1-1/2\" lam",
+      "qty": 2,
+      "w": 30.0,
+      "h": 4.5,
+      "cutSize": "2× 30\" W × 4-1/2\" D (glue to 1-1/2\" thick)",
+      "finishedSize": "30\" W × 4-1/2\" D × 1-1/2\" thick",
+      "slice": 2,
+      "sliceTitle": "H1a in Slice 2 · H1b in Slice 3",
+      "grain": "horizontal",
+      "notes": "Glue H1a + H1b face-to-face into a solid 1-1/2\" header beam. Bridges 1-3/4\" under the doorway header and extends 2-3/4\" into the hidden room; drill flush bushing at x = 29.5\", y = -7.0\"."
+    },
+    {
+      "id": "cut-header-ledger",
+      "code": "H2",
+      "name": "Inside Wall Header Mounting Ledger",
+      "subassembly": "Top Guide Pin & Header",
+      "group": "header",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 30.0,
+      "h": 3.5,
+      "cutSize": "30\" W × 3-1/2\" H",
+      "finishedSize": "30\" W × 3-1/2\" H",
+      "slice": 4,
+      "sliceTitle": "33\" × 31\" Block C (Adj #3–4, Rear Apron & Wall Ledger)",
+      "grain": "horizontal",
+      "notes": "Lags into the structural wall header studs on the hidden-room face directly above the doorway; glue & screw H1 underneath H2 in an L-bracket so the top guide pin has zero flex."
+    },
+    {
+      "id": "cut-back-panel",
+      "code": "BK1",
+      "name": "Full-Height Structural Back Panel",
+      "subassembly": "Carcass & Structural Frame",
+      "group": "cabinet",
+      "material": "1/4\" White Oak Plywood (4' × 8')",
+      "thickness": "1/4\"",
+      "qty": 1,
+      "w": 30.0,
+      "h": 78.875,
+      "cutSize": "30\" W × 78-7/8\" H",
+      "finishedSize": "30\" W × 78-7/8\" H (flush rear)",
+      "grain": "vertical",
+      "notes": "Glue + 1\" brad nails & 3/4\" pan-head screws every 6\" into S1, S2, T1, SH0, B1/B2 & B3. This sheet acts as a giant shear web keeping the tall door dead square."
+    },
+    {
+      "id": "cut-ff-stiles",
+      "code": "FF-L/R",
+      "name": "Solid Oak Face Frame Stiles (Left & Right)",
+      "subassembly": "Solid Oak Face Frame & Stops",
+      "group": "trim",
+      "material": "4/4 (3/4\") Solid White Oak (S4S)",
+      "thickness": "3/4\"",
+      "qty": 2,
+      "cutSize": "1-3/4\" W × 78-7/8\" H",
+      "grain": "vertical",
+      "notes": "Flush with outer edges of S1 & S2 (overhangs inside by 1\" to frame bookshelves cleanly). Pocket-hole to FF-T & FF-B, then glue & clamp onto carcass front."
+    },
+    {
+      "id": "cut-ff-top",
+      "code": "FF-T",
+      "name": "Solid Oak Face Frame Top Rail",
+      "subassembly": "Solid Oak Face Frame & Stops",
+      "group": "trim",
+      "material": "4/4 (3/4\") Solid White Oak (S4S)",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "cutSize": "2-1/4\" H × 26-1/2\" W",
+      "grain": "horizontal",
+      "notes": "Fits between FF-L & FF-R (30\" - 3-1/2\" = 26-1/2\"). Conceals top panel T1 and top-right pin doubler T2 from the front."
+    },
+    {
+      "id": "cut-ff-base",
+      "code": "FF-B",
+      "name": "Solid Oak Floating Base Plinth Skirt",
+      "subassembly": "Floating Caster Base",
+      "group": "trim",
+      "material": "4/4 (3/4\") Solid White Oak (S4S)",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "cutSize": "3-5/8\" H × 26-1/2\" W",
+      "grain": "horizontal",
+      "notes": "Fits between FF-L & FF-R flush with bottom of stiles (3/8\" off floor) up to top of base floor B2 (z = 4.00\"). Completely conceals all 4 soft-PU casters!"
+    },
+    {
+      "id": "cut-stop-sides",
+      "code": "ST-L/R",
+      "name": "Room-Side Oak Perimeter Stop Strips (L & R)",
+      "subassembly": "Solid Oak Face Frame & Stops",
+      "group": "trim",
+      "material": "4/4 (3/4\") Solid White Oak (S4S)",
+      "thickness": "3/4\"",
+      "qty": 2,
+      "cutSize": "2-1/4\" W × 80\" H (overhangs jamb 1-3/8\")",
+      "grain": "vertical",
+      "notes": "Mount flush with existing solid oak wall paneling on left & right doorway jambs (overlapping opening by 1-3/8\" each side) to create a light-tight 3/8\" perimeter seal."
+    },
+    {
+      "id": "cut-stop-top",
+      "code": "ST-T",
+      "name": "Room-Side Oak Header Stop Strip",
+      "subassembly": "Solid Oak Face Frame & Stops",
+      "group": "trim",
+      "material": "4/4 (3/4\") Solid White Oak (S4S)",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "cutSize": "2-1/4\" H × 32\" W (overhangs header 1-1/2\")",
+      "grain": "horizontal",
+      "notes": "Mounts flush with room-side oak paneling across the top doorway header, dropping 1-1/2\" to hide the 3/4\" top clearance gap and retractable steel pin."
+    },
+    {
+      "id": "cut-shelf-nosing",
+      "code": "E1",
+      "name": "Solid White Oak Shelf Front Edge Strips",
+      "subassembly": "Shelves",
+      "group": "trim",
+      "material": "1/8\" × 7/8\" Solid White Oak Edging",
+      "thickness": "1/8\"",
+      "qty": 5,
+      "cutSize": "5× 1/8\" × 7/8\" × 28-1/2\" L",
+      "grain": "horizontal",
+      "notes": "Glue and flush-trim onto the visible front edge of fixed shelf SH0 and adjustable shelves SH1–SH4 for a solid-oak appearance."
+    }
+  ],
+  "sheets": [
+    {
+      "id": "sheet-oak-34-door",
+      "name": "3/4\" Rift-Cut White Oak Plywood (48\" × 96\")",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "width": 96,
+      "height": 48,
+      "kerf": 0.125,
+      "factorySkim": 0,
+      "cutOrderSummary": "Make 1 lengthwise rip at 17\" for the tall sides strip (Slice 1), then crosscut the remaining 31\" × 96\" panel at 31-1/2\" and 63\" into three trunk-friendly ~31\" × 31\" squares (Slices 2–4). Every single piece cuts straight on the Kreg ACS — zero dadoes, zero rabbets.",
+      "roughSubtitle": "Ask the lumber yard for ONLY 3 rough cuts (1 rip at 17\" + 2 crosscuts on the bottom half) — fits an SUV with seats folded!",
+      "roughNote": "Tall carcass sides S1 & S2 are 78-7/8\" long, so Rip Cut 1 creates a slim 17\" × 96\" strip that slides right between front seats of an SUV/crossover, while Crosscuts 2 & 3 break the rest into three compact ~31\" × 31\" squares with >= 1\" trim margin on every part!",
+      "slices": [
+        {
+          "id": 1,
+          "x": 0,
+          "y": 0,
+          "w": 96.0,
+          "h": 16.875,
+          "widthLabel": "16-7/8\" × 96\"",
+          "dimLabel": "16-7/8\" × 96\" Long Strip",
+          "instruction": "Rip two 8\" wide strips along the 96\" length. Crosscut both tall carcass sides (S1 & S2) to exact 78-7/8\" length with identical stop-block settings. Cut the 8\" × 8\" top-right pivot doubler (T2) and 6\" × 8\" latch block (T3) from the tail of strip 1."
+        },
+        {
+          "id": 2,
+          "x": 0,
+          "y": 17.0,
+          "w": 31.375,
+          "h": 31.0,
+          "widthLabel": "31-3/8\" × 31\"",
+          "dimLabel": "31-3/8\" × 31\" Block A",
+          "instruction": "Rip three 8\" strips and crosscut to exact 28-1/2\" length for Top Panel (T1) and doubled Caster Decks (B1 & B2). Rip the remaining ~6-5/8\" edge to 4-1/2\" × 30\" for Header Pivot Cleat top ply (H1a)."
+        },
+        {
+          "id": 3,
+          "x": 31.5,
+          "y": 17.0,
+          "w": 31.375,
+          "h": 31.0,
+          "widthLabel": "31-3/8\" × 31\"",
+          "dimLabel": "31-3/8\" × 31\" Block B",
+          "instruction": "Rip 8\" × 28-1/2\" for the Fixed Middle Structural Shelf (SH0), then rip two 7-3/4\" × 28-3/8\" Adjustable Shelves (SH1 & SH2). Rip the remaining strip to 4-1/2\" × 30\" for Header Pivot Cleat bottom ply (H1b)."
+        },
+        {
+          "id": 4,
+          "x": 63.0,
+          "y": 17.0,
+          "w": 33.0,
+          "h": 31.0,
+          "widthLabel": "33\" × 31\"",
+          "dimLabel": "33\" × 31\" Block C",
+          "instruction": "Rip two 7-3/4\" × 28-3/8\" Adjustable Shelves (SH3 & SH4), rip the 2-1/8\" × 28-1/2\" Rear Floating Plinth Apron (B3), and rip the 3-1/2\" × 30\" Inside Wall Header Ledger (H2)."
+        }
+      ],
+      "roughSlices": [
+        {
+          "label": "Rough Strip 1 (Tall Sides)",
+          "x": 0,
+          "y": 0,
+          "w": 96.0,
+          "h": 17.0,
+          "trimMarginY": 0.75,
+          "roughDim": "17\" × 96\"",
+          "finalNote": "Fits down SUV center · Holds S1, S2 (78-7/8\" × 8\"), T2 & T3"
+        },
+        {
+          "label": "Rough Block 2 (Decks)",
+          "x": 0,
+          "y": 17.0,
+          "w": 31.5,
+          "h": 31.0,
+          "trimMargin": 1.0,
+          "roughDim": "31-1/2\" × 31\"",
+          "finalNote": "T1, B1, B2 (28-1/2\") + H1a (30\")"
+        },
+        {
+          "label": "Rough Block 3 (Shelves)",
+          "x": 31.5,
+          "y": 17.0,
+          "w": 31.5,
+          "h": 31.0,
+          "trimMargin": 1.0,
+          "roughDim": "31-1/2\" × 31\"",
+          "finalNote": "SH0, SH1–2 + H1b (30\")"
+        },
+        {
+          "label": "Rough Block 4 (Shelves + Trim)",
+          "x": 63.0,
+          "y": 17.0,
+          "w": 33.0,
+          "h": 31.0,
+          "trimMargin": 0,
+          "roughDim": "33\" × 31\"",
+          "finalNote": "SH3–4, Rear Apron B3 + Ledger H2"
+        }
+      ],
+      "roughCutLines": [
+        { "x1": -1.2, "y1": 17.0, "x2": 97.2, "y2": 17.0, "label": "CUT 1 (RIP @ 17\")", "lx": 48.0, "ly": 16.0 },
+        { "x1": 31.5, "y1": 17.0, "x2": 31.5, "y2": 48.6, "label": "CUT 2", "lx": 32.3, "ly": 19.6, "anchor": "start" },
+        { "x1": 63.0, "y1": 17.0, "x2": 63.0, "y2": 48.6, "label": "CUT 3", "lx": 63.8, "ly": 19.6, "anchor": "start" }
+      ],
+      "placements": [
+        {
+          "placementId": "S1#0",
+          "cutId": "cut-side-left",
+          "instanceIndex": 0,
+          "code": "S1",
+          "name": "Left Tall Carcass Side Panel",
+          "shortName": "Left Side Panel",
+          "dimLabel": "78-7/8\" × 8\"",
+          "group": "sides",
+          "slice": 1,
+          "grainMatch": true,
+          "x": 0.0,
+          "y": 0.0,
+          "w": 78.875,
+          "h": 8.0
+        },
+        {
+          "placementId": "T2#0",
+          "cutId": "cut-pin-doubler",
+          "instanceIndex": 0,
+          "code": "T2",
+          "name": "Top-Right Pivot Pin Reinforcement Block",
+          "shortName": "Pin Doubler",
+          "dimLabel": "8\" × 8\"",
+          "group": "sides",
+          "slice": 1,
+          "x": 79.0,
+          "y": 0.0,
+          "w": 8.0,
+          "h": 8.0
+        },
+        {
+          "placementId": "T3#0",
+          "cutId": "cut-latch-block",
+          "instanceIndex": 0,
+          "code": "T3",
+          "name": "Left Push-Latch Anchor Block",
+          "shortName": "Latch",
+          "dimLabel": "6\" × 8\"",
+          "group": "sides",
+          "slice": 1,
+          "x": 87.125,
+          "y": 0.0,
+          "w": 6.0,
+          "h": 8.0
+        },
+        {
+          "placementId": "S2#0",
+          "cutId": "cut-side-right",
+          "instanceIndex": 0,
+          "code": "S2",
+          "name": "Right Tall Carcass Side Panel (Pivot Side)",
+          "shortName": "Right Side Panel (Pivot)",
+          "dimLabel": "78-7/8\" × 8\"",
+          "group": "sides",
+          "slice": 1,
+          "grainMatch": true,
+          "x": 0.0,
+          "y": 8.125,
+          "w": 78.875,
+          "h": 8.0
+        },
+        {
+          "placementId": "T1#0",
+          "cutId": "cut-top-panel",
+          "instanceIndex": 0,
+          "code": "T1",
+          "name": "Top Structural Panel",
+          "shortName": "Top Panel",
+          "dimLabel": "28-1/2\" × 8\"",
+          "group": "decks",
+          "slice": 2,
+          "x": 0.0,
+          "y": 17.0,
+          "w": 28.5,
+          "h": 8.0
+        },
+        {
+          "placementId": "B1#0",
+          "cutId": "cut-caster-deck-low",
+          "instanceIndex": 0,
+          "code": "B1",
+          "name": "Lower Caster Mounting Deck",
+          "shortName": "Caster Deck (Lower)",
+          "dimLabel": "28-1/2\" × 8\"",
+          "group": "decks",
+          "slice": 2,
+          "x": 0.0,
+          "y": 25.125,
+          "w": 28.5,
+          "h": 8.0
+        },
+        {
+          "placementId": "B2#0",
+          "cutId": "cut-caster-deck-high",
+          "instanceIndex": 0,
+          "code": "B2",
+          "name": "Upper Caster Deck / Bottom Shelf Floor",
+          "shortName": "Base Floor (Upper)",
+          "dimLabel": "28-1/2\" × 8\"",
+          "group": "decks",
+          "slice": 2,
+          "x": 0.0,
+          "y": 33.25,
+          "w": 28.5,
+          "h": 8.0
+        },
+        {
+          "placementId": "H1#0",
+          "cutId": "cut-header-cleat",
+          "instanceIndex": 0,
+          "code": "H1a",
+          "name": "Header Pivot Cleat (Top Ply)",
+          "shortName": "Header Cleat A",
+          "dimLabel": "30\" × 4-1/2\"",
+          "group": "header",
+          "slice": 2,
+          "x": 0.0,
+          "y": 41.375,
+          "w": 30.0,
+          "h": 4.5
+        },
+        {
+          "placementId": "SH0#0",
+          "cutId": "cut-shelf-fixed",
+          "instanceIndex": 0,
+          "code": "SH0",
+          "name": "Fixed Middle Structural Shelf",
+          "shortName": "Fixed Mid Shelf",
+          "dimLabel": "28-1/2\" × 8\"",
+          "group": "shelves",
+          "slice": 3,
+          "x": 31.5,
+          "y": 17.0,
+          "w": 28.5,
+          "h": 8.0
+        },
+        {
+          "placementId": "SH1#0",
+          "cutId": "cut-shelves-adj",
+          "instanceIndex": 0,
+          "code": "SH1",
+          "name": "Adjustable Book Shelf #1",
+          "shortName": "Adj Shelf #1",
+          "dimLabel": "28-3/8\" × 7-3/4\"",
+          "group": "shelves",
+          "slice": 3,
+          "x": 31.5,
+          "y": 25.125,
+          "w": 28.375,
+          "h": 7.75
+        },
+        {
+          "placementId": "SH2#0",
+          "cutId": "cut-shelves-adj",
+          "instanceIndex": 1,
+          "code": "SH2",
+          "name": "Adjustable Book Shelf #2",
+          "shortName": "Adj Shelf #2",
+          "dimLabel": "28-3/8\" × 7-3/4\"",
+          "group": "shelves",
+          "slice": 3,
+          "x": 31.5,
+          "y": 33.25,
+          "w": 28.375,
+          "h": 7.75
+        },
+        {
+          "placementId": "H1#1",
+          "cutId": "cut-header-cleat",
+          "instanceIndex": 1,
+          "code": "H1b",
+          "name": "Header Pivot Cleat (Bottom Ply)",
+          "shortName": "Header Cleat B",
+          "dimLabel": "30\" × 4-1/2\"",
+          "group": "header",
+          "slice": 3,
+          "x": 31.5,
+          "y": 41.375,
+          "w": 30.0,
+          "h": 4.5
+        },
+        {
+          "placementId": "SH3#0",
+          "cutId": "cut-shelves-adj",
+          "instanceIndex": 2,
+          "code": "SH3",
+          "name": "Adjustable Book Shelf #3",
+          "shortName": "Adj Shelf #3",
+          "dimLabel": "28-3/8\" × 7-3/4\"",
+          "group": "shelves",
+          "slice": 4,
+          "x": 63.0,
+          "y": 17.0,
+          "w": 28.375,
+          "h": 7.75
+        },
+        {
+          "placementId": "SH4#0",
+          "cutId": "cut-shelves-adj",
+          "instanceIndex": 3,
+          "code": "SH4",
+          "name": "Adjustable Book Shelf #4",
+          "shortName": "Adj Shelf #4",
+          "dimLabel": "28-3/8\" × 7-3/4\"",
+          "group": "shelves",
+          "slice": 4,
+          "x": 63.0,
+          "y": 25.125,
+          "w": 28.375,
+          "h": 7.75
+        },
+        {
+          "placementId": "B3#0",
+          "cutId": "cut-rear-apron",
+          "instanceIndex": 0,
+          "code": "B3",
+          "name": "Rear Floating Plinth Apron",
+          "shortName": "Rear Plinth Apron",
+          "dimLabel": "28-1/2\" × 2-1/8\"",
+          "group": "header",
+          "slice": 4,
+          "x": 63.0,
+          "y": 33.25,
+          "w": 28.5,
+          "h": 2.125
+        },
+        {
+          "placementId": "H2#0",
+          "cutId": "cut-header-ledger",
+          "instanceIndex": 0,
+          "code": "H2",
+          "name": "Inside Wall Header Mounting Ledger",
+          "shortName": "Header Ledger",
+          "dimLabel": "30\" × 3-1/2\"",
+          "group": "header",
+          "slice": 4,
+          "x": 63.0,
+          "y": 41.375,
+          "w": 30.0,
+          "h": 3.5
+        }
+      ],
+      "offcuts": [
+        {
+          "label": "Spare Block",
+          "slice": 1,
+          "x": 79.0,
+          "y": 8.125,
+          "w": 17.0,
+          "h": 8.0
+        },
+        {
+          "label": "Test Cuts",
+          "slice": 4,
+          "x": 63.0,
+          "y": 35.5,
+          "w": 28.5,
+          "h": 5.75
+        }
+      ]
+    }
+  ],
+  "shoppingList": [
+    {
+      "id": "shop-door-ply-34",
+      "category": "Lumber & Sheet Goods",
+      "name": "3/4\" Rift-Cut White Oak Plywood (4' × 8')",
+      "qty": "1 sheet",
+      "spec": "Veneer core · straight grain",
+      "estCost": 145,
+      "notes": "Single sheet yields both 78-7/8\" tall carcass sides, top, doubled caster deck, 5 shelves, pivot doubler & laminated header cleat."
+    },
+    {
+      "id": "shop-door-ply-14",
+      "category": "Lumber & Sheet Goods",
+      "name": "1/4\" White Oak Plywood (4' × 8')",
+      "qty": "1 sheet",
+      "spec": "Good 1 side · structural shear back",
+      "estCost": 68,
+      "notes": "Cut to 30\" × 78-7/8\" (BK1). Glue & fasten flush across the entire rear to prevent racking on the rolling casters."
+    },
+    {
+      "id": "shop-door-solid-oak",
+      "category": "Lumber & Sheet Goods",
+      "name": "4/4 (3/4\" S4S) Solid White Oak Boards",
+      "qty": "~18–20 bf (four 8' boards)",
+      "spec": "1×4 & 1×6 straight-grain white oak",
+      "estCost": 115,
+      "notes": "Yields face frame stiles (FF-L/R), top rail (FF-T), floating base plinth skirt (FF-B), room-side perimeter stops (ST-L/R/T), and 1/8\" shelf edging (E1)."
+    },
+    {
+      "id": "shop-door-casters",
+      "category": "Rolling & Pivot Hardware",
+      "name": "2\" Wide-Tread Soft Polyurethane (PU) Plate Swivel Casters",
+      "qty": "4 casters",
+      "spec": "2-1/2\" mount H · 1\" wide tread · 125 lb ea · non-marking",
+      "estCost": 38,
+      "notes": "Use soft 85A–90A polyurethane or TPR (never hard nylon/steel!) to protect engineered oak hardwood. Confirm exact 2-1/2\" overall height before gluing B1."
+    },
+    {
+      "id": "shop-door-top-pin",
+      "category": "Rolling & Pivot Hardware",
+      "name": "Retractable / Telescoping 1/2\" Heavy-Duty Top Pivot Pin + Receiver Bushing",
+      "qty": "1 set",
+      "spec": "TamBee / Rixson / Johnson 304 stainless top pivot assembly",
+      "estCost": 28,
+      "notes": "Must be RETRACTABLE so you can roll the 79-1/4\" tall bookcase upright into the 80\" opening without tilting, then snap the 1/2\" pin into the header bushing!"
+    },
+    {
+      "id": "shop-door-push-latch",
+      "category": "Rolling & Pivot Hardware",
+      "name": "Heavy-Duty Magnetic Push-to-Open Latch + Strike Plate",
+      "qty": "1 set",
+      "spec": "Sugatsune ML-ZN80 or dual heavy magnetic touch latch",
+      "estCost": 18,
+      "notes": "Holds the rolling door snug against the room-side oak stops with zero visible hardware; firm push on the left stile pops it open ~1\"."
+    },
+    {
+      "id": "shop-door-inside-pull",
+      "category": "Rolling & Pivot Hardware",
+      "name": "Recessed Flush Finger Pull (Hidden-Room Side)",
+      "qty": "1 pull",
+      "spec": "Matte black or satin bronze · mounts on back/side edge",
+      "estCost": 14,
+      "notes": "Lets you pull the bookcase shut effortlessly from inside the hidden room."
+    },
+    {
+      "id": "shop-door-shelf-pins",
+      "category": "Rolling & Pivot Hardware",
+      "name": "5mm Brass Spoon Shelf Support Pins",
+      "qty": "16 pins (+ spares)",
+      "spec": "5mm shaft · 4 adjustable shelves",
+      "estCost": 8,
+      "notes": "Use a 5mm shelf-pin drilling jig on S1 & S2 before carcass assembly."
+    },
+    {
+      "id": "shop-door-fasteners",
+      "category": "Fasteners & Adhesives",
+      "name": "Structural Screws, 1-1/4\" Pocket Screws, #10 Caster Screws & Titebond II",
+      "qty": "Assorted boxes + 16 oz glue",
+      "spec": "3\" structural lags (H2 into header) + 1-1/4\" pocket & #10×1-1/4\" pan-head caster screws",
+      "estCost": 28,
+      "notes": "Lag H2 securely into the wall header framing so the anti-tip pin never pulls out under load."
+    },
+    {
+      "id": "shop-door-finish",
+      "category": "Finishing & Accessories",
+      "name": "Raw Matte Hardwax Oil (Rubio Pure / Osmo Raw) + Felt/Silicone Bumpers",
+      "qty": "1 small can + 1 pack pads",
+      "spec": "Matches solid oak paneled wall · 1/4\" clear/felt damper pads",
+      "estCost": 48,
+      "notes": "Apply thin clear/felt bumpers on the back of room-side oak stops ST-L/R/T so the door closes with a quiet, cushioned thud at y = -0.25\"."
+    }
+  ],
+  "transportChecklist": [
+    {
+      "id": "tr-door-measure",
+      "title": "Measure SUV center length (needs 96\" × 17\" lane)",
+      "detail": "Rough Strip 1 is 17\" × 96\" (holds the 78-7/8\" tall sides) plus 8' solid oak boards and the 30\" × 79\" 1/4\" back panel. Confirm seats fold flat or plan roof rack/tailgate flag.",
+      "tag": "Vehicle fit"
+    },
+    {
+      "id": "tr-door-yard",
+      "title": "Call lumber yard ahead for 3/4\" + 1/4\" oak ply & 4/4 S4S oak",
+      "detail": "Confirm both 3/4\" rift-cut white oak ply, 1/4\" white oak ply, and 8' lengths of 4/4 S4S white oak (straight grain matching your existing wall panels).",
+      "tag": "Before leaving"
+    },
+    {
+      "id": "tr-door-cuts",
+      "title": "Request ONLY 4 rough panel-saw cuts across both sheets",
+      "detail": "3/4\" sheet: 1 lengthwise rip at 17\", then 2 crosscuts on the bottom half at 31-1/2\" & 63\". 1/4\" sheet: 1 lengthwise rip at 31\" (gives a 31\" × 96\" strip for the 30\" × 78-7/8\" back).",
+      "tag": "At yard"
+    },
+    {
+      "id": "tr-door-blanket",
+      "title": "Pack moving blanket, ratchet straps & red tailgate flag",
+      "detail": "Protect thin white oak veneer face-to-face in transit and strap the 8' solid oak boards flat so they cannot bow or slide.",
+      "tag": "Protection"
+    },
+    {
+      "id": "tr-door-acclimate",
+      "title": "Stack flat indoors 48 hrs before cutting solid oak stiles",
+      "detail": "Especially critical for 79\" tall solid white oak face-frame stiles — letting lumber acclimate indoors prevents twist after assembly.",
+      "tag": "Home storage"
+    }
+  ],
+  "transportNotes": [
+    {
+      "title": "SUV-Friendly 17\" × 96\" Tall Strip + Three 31\" Squares",
+      "badge": "1 rip + 2 crosscuts",
+      "body": "Because a hidden bookshelf door needs two continuous 78-7/8\" side panels, ask the yard for 1 lengthwise rip at 17\" (leaving a slim 17\" × 96\" strip that slides between front seats of an SUV/crossover), then break the remaining 31\" × 96\" half into three compact ~31\" × 31\" squares that stack flat in any trunk."
+    },
+    {
+      "title": "1/4\" Oak Back Panel Breakdown",
+      "badge": "31\" × 81\" rough",
+      "body": "Have the yard cut the 4'×8' sheet of 1/4\" white oak ply down to 31\" × 81\" (leaves +1\" trim margin all around for your exact 30\" × 78-7/8\" back panel BK1) so it stays light and easy to carry indoors."
+    },
+    {
+      "title": "Matching Your Existing Solid Oak Wall Panels",
+      "badge": "Bring a sample",
+      "body": "Snap a daylight photo (or bring a small scrap/trim piece) of your existing solid oak paneled wall when selecting the 4/4 white oak boards at Peach State or Georgia Hardwoods — check whether your wall is plain-sawn or rift/quarter-sawn oak so the face frame disappears completely."
+    }
+  ],
+  "suppliers": [
+    {
+      "name": "Peach State Lumber Products Inc",
+      "rating": "4.7 ★",
+      "location": "Kennesaw, GA",
+      "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8–11:30 AM (Closed Sun)",
+      "notes": "Great selection of 4/4 S4S white oak and 3/4\" + 1/4\" rift-cut white oak plywood; hobbyist-friendly and lets you hand-match grain."
+    },
+    {
+      "name": "Georgia Hardwoods",
+      "rating": "4.5 ★",
+      "location": "Buford, GA",
+      "hours": "Mon–Fri 8 AM–5 PM · Sat 8:30 AM–1 PM (Closed Sun)",
+      "notes": "Stocks domestic 4/4 white oak and veneer-core white oak plywood sheets."
+    },
+    {
+      "name": "Suwanee Lumber Co Inc",
+      "rating": "4.4 ★",
+      "location": "Suwanee, GA",
+      "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8 AM–1 PM (Closed Sun)",
+      "notes": "Call ahead for rift-cut white oak sheet goods and millwork trim profiles."
+    },
+    {
+      "name": "Randall Brothers - Atlanta",
+      "rating": "4.2 ★",
+      "location": "Elizabeth Ln SE, Atlanta",
+      "hours": "Mon–Fri 7 AM–4 PM (Closed weekends)",
+      "notes": "Excellent for custom architectural oak moldings and matching paneled-wall trim."
+    }
+  ],
+  "tools": [
+    { "id": "tool-door-acs", "name": "Kreg ACS Track Saw" },
+    { "id": "tool-door-pocket", "name": "Pocket-Hole Jig (3/4\" setting)" },
+    { "id": "tool-door-router", "name": "Trim Router + Chisel (Flush Pin Mortise)" },
+    { "id": "tool-door-shelfjig", "name": "5mm Shelf-Pin Drilling Jig" },
+    { "id": "tool-door-level", "name": "4'–6' Level + Square (Slab Check)" },
+    { "id": "tool-door-clamps", "name": "36\"+ Parallel / Bar Clamps (4×)" },
+    { "id": "tool-door-brad", "name": "18ga Brad Nailer (Back & Stops)" },
+    { "id": "tool-door-stud", "name": "Stud Finder + Forstner Bits (1/2\"–3/4\")" }
+  ],
+  "phases": [
+    {
+      "id": "phase-d1",
+      "title": "Doorway & Concrete Slab Floor Audit",
+      "summary": "Verify opening plumbness, wall thickness, and engineered hardwood slab flatness before cutting",
+      "steps": [
+        {
+          "id": "step-d1-opening",
+          "title": "Measure Finished Opening Width, Height & Wall Depth",
+          "body": "Measure clear jamb-to-jamb width at top, mid, and bottom (baseline = 32.0\"), floor-to-header height on BOTH left and right sides (baseline = 80.0\"), and total wall thickness from oak panel face to hidden-room drywall (baseline = 5-1/2\"). Record exact numbers in your Shop Scratchpad.",
+          "measurements": ["32.0\" W × 80.0\" H baseline", "5-1/2\" wall depth"],
+          "warning": "If your opening differs from 32\" × 80\", adjust bookcase width (Opening W - 2.0\") and side height (Shortest H - 1-1/8\") before ripping!"
+        },
+        {
+          "id": "step-d1-slab",
+          "title": "Sweep the 30\" Pivot-Right Floor Arc for Slab High Spots",
+          "body": "Swing a 4' level across the entire inward-right floor arc (30\" radius into the hidden room behind the doorway). Mark any high spot on the engineered hardwood slab — your floating 3/8\" base clearance + 3/8\" top pin vertical slip automatically absorbs up to 1/4\" of slab slope!",
+          "measurements": ["3/8\" floor gap", "3/8\" vertical pin slip"],
+          "warning": "If the hidden-room floor rises more than 3/8\" along the swing arc, increase the floating oak skirt gap to 1/2\" or trim S1/S2 slightly."
+        },
+        {
+          "id": "step-d1-hardware",
+          "title": "Verify Actual Caster Height & Top Pivot Pin Dimensions",
+          "body": "Unbox your 4× 2\" soft-PU plate swivel casters and retractable 1/2\" top pivot pin. Measure exact caster overall mounting height (typically 2-1/2\") and top pivot plate mortise depth/footprint before laying out B1 and T1.",
+          "measurements": ["Expected caster mount H = 2-1/2\"", "Top pin = 1/2\" retractable"]
+        }
+      ]
+    },
+    {
+      "id": "phase-d2",
+      "title": "Sheet Breakdown & Solid Oak Milling",
+      "summary": "16 straight Kreg ACS cuts on 1 sheet of 3/4\" oak ply + 1/4\" back + solid oak frame",
+      "steps": [
+        {
+          "id": "step-d2-sides",
+          "title": "Break Down Slice 1 (Tall Sides S1/S2, Pin Doubler T2 & Latch Block T3)",
+          "body": "Rip two crisp 8\" strips along the 17\" × 96\" strip, then gang-crosscut S1 and S2 to exact 78-7/8\" length using a stop block so both sides match to the millimeter. Cut T2 (8\" × 8\") and T3 (6\" × 8\") from the leftover tail.",
+          "measurements": ["S1 & S2: 8\" × 78-7/8\"", "T2: 8\" × 8\"", "T3: 6\" × 8\""]
+        },
+        {
+          "id": "step-d2-decks",
+          "title": "Break Down Slices 2–4 (Decks, 5 Shelves, Rear Apron & Header Cleats)",
+          "body": "Cut T1, B1, B2, and SH0 to exact 28-1/2\" × 8\" width (lock your Kreg ACS stop so all four fixed horizontals are 100% identical!). Cut adjustable shelves SH1–SH4 to 28-3/8\" × 7-3/4\", rear plinth apron B3 (28-1/2\" × 2-1/8\"), laminated header cleats H1a/b (30\" × 4-1/2\"), and wall ledger H2 (30\" × 3-1/2\").",
+          "measurements": ["Fixed parts: 28-1/2\" W exact", "Adj shelves: 28-3/8\" × 7-3/4\"", "H1a/b: 30\" × 4-1/2\""]
+        },
+        {
+          "id": "step-d2-back-oak",
+          "title": "Cut 1/4\" Oak Back (BK1) & Mill Solid Oak Face Frame + Stops",
+          "body": "Cut 1/4\" oak plywood back BK1 to 30\" × 78-7/8\". Rip and crosscut solid 4/4 white oak for face frame stiles (FF-L/R: 1-3/4\" × 78-7/8\"), top rail (FF-T: 2-1/4\" × 26-1/2\"), floating base plinth skirt (FF-B: 3-5/8\" × 26-1/2\"), perimeter stops (ST-L/R: 2-1/4\" × 80\", ST-T: 2-1/4\" × 32\"), and 1/8\" shelf front edging (E1).",
+          "measurements": ["Face frame overall: 30\" W × 78-7/8\" H", "Base skirt: 3-5/8\" H"]
+        }
+      ]
+    },
+    {
+      "id": "phase-d3",
+      "title": "Carcass, Doubled Caster Base & Top Pin Mortise",
+      "summary": "Drill shelf pins, assemble dead-square carcass, laminate 1-1/2\" caster deck & mortise retractable top pin",
+      "steps": [
+        {
+          "id": "step-d3-shelfholes",
+          "title": "Drill 5mm Shelf-Pin Holes on Inside Faces of S1 & S2",
+          "body": "Clamp S1 and S2 edge-to-edge on your bench and drill matching 5mm shelf-pin columns 1-1/2\" from front and back edges (leaving a gap around the fixed middle shelf at 41.0\"). Way easier while the panels lie flat!",
+          "measurements": ["5mm holes · 1-1/2\" inset from front & back"]
+        },
+        {
+          "id": "step-d3-carcass",
+          "title": "Assemble Carcass Box (S1, S2, T1, SH0, B1/B2 & T2)",
+          "body": "Glue & laminate B1 + B2 face-to-face into a solid 1-1/2\" caster deck (screw from underneath B1 so top shelf B2 is clean!). Set B1 underside exactly 2-1/8\" up from the bottom of S1 & S2 (equals 2-1/2\" off floor once 3/8\" floating gap is added). Glue and fasten T1 flush at top, SH0 at mid-height (41.0\"), and B1/B2 at bottom using exterior countersunk screws through S1/S2 (hidden inside wall jamb!) + pocket screws underneath. Glue & screw 8\"×8\" pin doubler T2 flush underneath T1 tight into the back-right corner, and attach rear plinth apron B3 under the back edge of B1.",
+          "measurements": ["B1 underside = 2-1/8\" from bottom of S1/S2", "SH0 at z = 41.0\"", "Check equal diagonals!"],
+          "warning": "Check diagonal corner-to-corner measurements before fastening the 1/4\" back — they MUST match within 1/16\"."
+        },
+        {
+          "id": "step-d3-back",
+          "title": "Glue & Fasten 1/4\" Oak Back Panel (BK1) Dead Square",
+          "body": "Run a continuous bead of Titebond II along the rear edges of S1, S2, T1, SH0, B1/B2, and B3. Lay 30\" × 78-7/8\" back panel BK1 flush on all four edges, confirm square diagonals, and fasten every 6\" with 1\" brad nails + 3/4\" pan-head screws.",
+          "measurements": ["30\" × 78-7/8\" flush rear shear web"]
+        },
+        {
+          "id": "step-d3-mortise",
+          "title": "Mortise Retractable 1/2\" Top Guide Pin Flush into Top-Right Corner",
+          "body": "Mark the exact pivot axis on top panel T1: 1-1/2\" in from the RIGHT outer face of S2, and 2-1/4\" in from the BACK outer face of BK1 (that equals 2\" from the back edge of T1!). Drill the center bore cleanly through T1 into doubler block T2, trace the stainless steel plate, and rout/chisel a flush mortise so the steel plate sits dead level with the top of T1. Verify the spring/retracting lever operates smoothly!",
+          "measurements": ["1-1/2\" from right outer face", "2-1/4\" from outer back face"],
+          "warning": "Double-check both measurements TWICE before drilling — this single centerline controls the entire 160° collision-free swing arc!"
+        }
+      ]
+    },
+    {
+      "id": "phase-d4",
+      "title": "Solid Oak Face Frame, Finishing & 4-Caster Mounting",
+      "summary": "Build oak face frame + floating base skirt, apply matte hardwax oil, and bolt on 4 staggered soft-PU casters",
+      "steps": [
+        {
+          "id": "step-d4-faceframe",
+          "title": "Pocket-Screw & Glue Solid Oak Face Frame (FF-L/R, FF-T, FF-B)",
+          "body": "Assemble the solid white oak face frame flat on your bench with glue + 1-1/4\" pocket screws on the back side (outer dimensions = 30.0\" W × 78-7/8\" H). Glue and clamp the face frame dead-flush onto the front edge of the carcass (total depth is now 9.00\" exact!). Glue & flush-trim 1/8\" solid oak strips (E1) onto the front edges of SH0 and SH1–SH4.",
+          "measurements": ["Total finished depth = 9.00\" exact", "Floating base skirt FF-B = 3-5/8\" H"]
+        },
+        {
+          "id": "step-d4-finish",
+          "title": "Sand to 180 Grit & Apply Matte Hardwax Oil to Match Oak Wall",
+          "body": "Sand all solid oak faces, shelves, and perimeter stop strips (ST-L/R/T) to 180 grit, vacuum dust, and apply Rubio Monocoat Pure or Osmo Polyx Raw to all visible surfaces plus inside/back edges so moisture stays balanced.",
+          "measurements": ["180-grit sand · raw matte oil finish"]
+        },
+        {
+          "id": "step-d4-casters",
+          "title": "Mount 4× Staggered 2\" Soft-PU Swivel Casters Under Doubled Deck (B1+B2)",
+          "body": "Lay the bookcase gently on its back on moving blankets. Mark the 4 staggered caster centers on the underside of B1 (measured from INSIDE left side S1 and INSIDE back of front skirt FF-B): C1 Front-Left (3-1/4\", 2-1/4\"), C2 Back-Left (8-1/4\", 5-1/4\"), C3 Front-Right (20-1/4\", 2-1/4\"), C4 Back-Right (25-1/4\", 5-1/4\"). Pre-drill and bolt all 4 plates into the 1-1/2\" doubled deck with #10 × 1-1/4\" pan-head screws. Spin each wheel 360° to verify +0.30\" clearance from every skirt wall!",
+          "measurements": ["C1 (3-1/4\", 2-1/4\") · C2 (8-1/4\", 5-1/4\")", "C3 (20-1/4\", 2-1/4\") · C4 (25-1/4\", 5-1/4\")", "3/8\" floating gap under FF-B"]
+        }
+      ]
+    },
+    {
+      "id": "phase-d5",
+      "title": "Header Pivot Cleat, Door Install & Oak Stop Camouflage",
+      "summary": "Bolt laminated header cleat inside hidden room, roll door into place, snap top guide pin & trim room-side stops",
+      "steps": [
+        {
+          "id": "step-d5-header",
+          "title": "Laminate & Lag Header Pivot Cleat (H1 + H2) on Hidden-Room Side",
+          "body": "Glue H1a + H1b face-to-face into a 1-1/2\" thick beam, then glue & screw it perpendicular to wall ledger H2 in an L-bracket. Drill the flush bronze/steel receiver bushing hole at exact world coordinate: 2-1/2\" left of the right finished jamb (x = 29.5\") and 1-1/2\" behind the inside wall face (y = -7.0\"). Lag H2 securely into the doorway's structural wood header studs on the hidden-room side (bottom face of H1 flush with 80\" header, leaving 3/4\" vertical clearance above T1!).",
+          "measurements": ["Bushing = 2-1/2\" from right jamb", "1-1/2\" behind inside wall plane", "3\" structural lags into header studs"],
+          "warning": "Use a plumb bob or laser to verify the bushing hole drops straight down to x = 29.5\", y = -7.0\" before driving final lag screws."
+        },
+        {
+          "id": "step-d5-rollin",
+          "title": "Roll Bookcase Upright Into Doorway & Snap Up Retractable Guide Pin",
+          "body": "With the top guide pin retracted, effortlessly roll the finished bookcase upright across the engineered hardwood into the 32\" opening (1\" clearance on both jambs!). Align the pin under the header bushing and release/extend the retractable 1/2\" steel pin ~5/8\" upward into the bushing (leaving ~3/8\" slip room at the top). Test-swing slowly from 0° → 90° → 155°!",
+          "measurements": ["0° → 160° collision-free swing", "3/8\" floor gap · 3/8\" top pin slip"]
+        },
+        {
+          "id": "step-d5-stops-latch",
+          "title": "Install Room-Side Solid Oak Stops (ST-L/R/T), Push Latch & Inside Pull",
+          "body": "With the bookcase parked at its closed position (1/4\" behind the oak paneling plane, y = -0.25\"), install left & right solid oak stop strips ST-L/R (overlapping the doorway opening by 1-3/8\" each side) and top stop ST-T (dropping 1-1/2\") flush with your oak wall panels. Stick thin clear/felt damper pads behind the stop lips, mount magnetic push-to-open latch on block T3 inside the left jamb, attach the flush pull on the hidden-room side, and drop in adjustable shelves SH1–SH4 on 5mm brass pins!",
+          "measurements": ["29-1/4\" symmetric visible bookcase width", "3/8\" light-tight overlap on L & R", "3/4\" overlap at top"]
+        }
+      ]
+    }
+  ],
+  "operationalNotes": [
+    "ZERO floor or slab drilling: 100% of vertical weight rides on the 4 soft-PU casters while the top-right 1/2\" pin serves strictly as a non-load-bearing anti-tip pivot axis.",
+    "Load heavy hardcover books and decor onto the LOWER 3 shelves (below fixed shelf SH0) to keep the center of gravity low and effortless to push open.",
+    "Keep ~1/4\" to 3/8\" vertical slip headroom above the retracted pin inside the header bushing so seasonal slab movement never causes vertical binding.",
+    "To remove the bookcase completely (e.g., to move large furniture through the full 32\" doorway), simply unload heavy books, retract the top-right steel pin, and roll the entire cabinet cleanly out of the opening!",
+    "Periodically wipe dust/grit off the engineered hardwood arc path so grit never embeds into the soft-PU caster treads."
+  ]
+}

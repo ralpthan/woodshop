@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "updatedAt": "2026-12-31",
   "projects": [
     {
@@ -7,6 +7,13 @@
       "title": "Printer Cabinet",
       "file": "printer-cabinet.json",
       "revision": "v2.2",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "id": "hidden-bookshelf-door",
+      "title": "Hidden Oak Bookshelf Door",
+      "file": "hidden-bookshelf-door.json",
+      "revision": "v1.0",
       "updatedAt": "2026-12-31"
     }
   ]

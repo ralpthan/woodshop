@@ -13,6 +13,11 @@
     middle: { fill: '#BBDCC9', stroke: '#296348', text: '#123624', label: 'Middle Sled (Brother)' },
     bottom: { fill: '#ECC4B8', stroke: '#9B422B', text: '#4C1B0F', label: 'Bottom Paper Drawer' },
     cabinet: { fill: '#D8D0C4', stroke: '#6A6156', text: '#2D2924', label: 'Cabinet / Misc' },
+    sides: { fill: '#E7C59B', stroke: '#8E531E', text: '#3F2107', label: 'Carcass Sides & Blocks' },
+    decks: { fill: '#BDD4E7', stroke: '#2F5575', text: '#162D40', label: 'Top & Doubled Caster Base' },
+    shelves: { fill: '#BBDCC9', stroke: '#296348', text: '#123624', label: 'Fixed & Adjustable Shelves' },
+    header: { fill: '#ECC4B8', stroke: '#9B422B', text: '#4C1B0F', label: 'Header Pivot Cleat & Apron' },
+    trim: { fill: '#D8D0C4', stroke: '#6A6156', text: '#2D2924', label: 'Solid Oak Frame & Stops' },
   };
 
   function getGroupStyle(groupKey) {
@@ -311,13 +316,16 @@
     }
 
     // ========================================================================
-    // MODE A: ROUGH TRANSPORT CUTS VIEW (Home Depot / Lumber Yard 1" Margin)
+    // MODE A: ROUGH TRANSPORT CUTS VIEW (Home Depot / Lumber Yard Margin)
     // ========================================================================
     if (mode === 'rough' && Array.isArray(sheet.roughSlices) && sheet.roughSlices.length) {
       let cursorX = 0;
+      const is2DRough = sheet.roughSlices.some((rs) => typeof rs.y === 'number' && typeof rs.h === 'number');
       sheet.roughSlices.forEach((rs, idx) => {
-        const sx = cursorX;
-        const sw = rs.width;
+        const sx = typeof rs.x === 'number' ? rs.x : cursorX;
+        const sy = typeof rs.y === 'number' ? rs.y : 0;
+        const sw = typeof rs.w === 'number' ? rs.w : rs.width;
+        const sh = typeof rs.h === 'number' ? rs.h : H;
         const isLast = idx === sheet.roughSlices.length - 1;
         const palette = [
           { fill: '#BDD4E7', stroke: '#2F5575', text: '#162D40' },
@@ -328,28 +336,29 @@
 
         svg.appendChild(el('rect', {
           x: sx,
-          y: 0,
+          y: sy,
           width: sw,
-          height: H,
+          height: sh,
           fill: palette.fill,
           'fill-opacity': '0.9',
           stroke: palette.stroke,
           'stroke-width': '0.4',
         }));
 
-        // Shade the 1" trim safety margin on slices 1-3
+        // Shade the 1" trim safety margin when specified (right edge or bottom edge)
         const trimW = rs.trimMargin || 0;
+        const trimH = rs.trimMarginY || 0;
         if (trimW > 0) {
           svg.appendChild(el('rect', {
             x: sx + sw - trimW,
-            y: 0.2,
+            y: sy + 0.2,
             width: trimW,
-            height: H - 0.4,
+            height: sh - 0.4,
             fill: 'url(#trim-margin-hatch)',
           }));
           svg.appendChild(el('text', {
             x: sx + sw - trimW / 2,
-            y: H - 2.2,
+            y: sy + sh - 2.0,
             'text-anchor': 'middle',
             fill: '#9C301B',
             'font-size': '0.9',
@@ -357,42 +366,53 @@
             'font-family': 'IBM Plex Mono, monospace',
           }, '+1"'));
         }
+        if (trimH > 0) {
+          svg.appendChild(el('rect', {
+            x: sx + 0.2,
+            y: sy + sh - trimH,
+            width: sw - 0.4,
+            height: trimH,
+            fill: 'url(#trim-margin-hatch)',
+          }));
+        }
 
-        // Clamped Transport Cut Labels strictly inside usable width
-        const availW = sw - trimW - 1.2;
+        // Clamped Transport Cut Labels strictly inside usable rect
+        const availW = sw - trimW - 1.4;
         const cx = sx + (sw - trimW) / 2;
+        const cy = sy + (sh - trimH) / 2;
+        const compact = sh < 22;
 
         svg.appendChild(el('text', {
           x: cx,
-          y: H / 2 - 4.4,
+          y: cy - (compact ? 3.2 : 4.2),
           'text-anchor': 'middle',
           fill: palette.text,
-          'font-size': fitFontSize(rs.label, availW, 2.0, 0.56).toFixed(2),
+          'font-size': fitFontSize(rs.label, availW, compact ? 1.85 : 2.0, 0.56).toFixed(2),
           'font-weight': '700',
           'font-family': 'DM Sans, sans-serif',
         }, rs.label));
 
         svg.appendChild(el('text', {
           x: cx,
-          y: H / 2 + 0.1,
+          y: cy + (compact ? 0.5 : 0.2),
           'text-anchor': 'middle',
           fill: palette.text,
-          'font-size': fitFontSize(rs.roughDim, availW, 2.55, 0.64).toFixed(2),
+          'font-size': fitFontSize(rs.roughDim, availW, compact ? 2.25 : 2.55, 0.64).toFixed(2),
           'font-weight': '700',
           'font-family': 'IBM Plex Mono, monospace',
         }, rs.roughDim));
 
         svg.appendChild(el('text', {
           x: cx,
-          y: H / 2 + 3.8,
+          y: cy + (compact ? 3.6 : 3.8),
           'text-anchor': 'middle',
           fill: palette.text,
-          'font-size': fitFontSize(rs.finalNote, availW, 1.45, 0.54).toFixed(2),
+          'font-size': fitFontSize(rs.finalNote, availW, compact ? 1.35 : 1.45, 0.54).toFixed(2),
           'font-family': 'DM Sans, sans-serif',
           opacity: '0.88',
         }, rs.finalNote));
 
-        if (!isLast) {
+        if (!is2DRough && !isLast) {
           const cutX = sx + sw;
           svg.appendChild(el('line', {
             x1: cutX,
@@ -416,6 +436,32 @@
 
         cursorX += sw;
       });
+
+      // Explicit cut lines for 2D mixed rip+crosscut rough transport diagrams
+      if (Array.isArray(sheet.roughCutLines)) {
+        sheet.roughCutLines.forEach((cl) => {
+          svg.appendChild(el('line', {
+            x1: cl.x1,
+            y1: cl.y1,
+            x2: cl.x2,
+            y2: cl.y2,
+            stroke: '#B8422B',
+            'stroke-width': '0.58',
+            'stroke-dasharray': '1.6 0.9',
+          }));
+          if (cl.label) {
+            svg.appendChild(el('text', {
+              x: cl.lx ?? (cl.x1 + cl.x2) / 2,
+              y: cl.ly ?? (cl.y1 + cl.y2) / 2 - 0.8,
+              'text-anchor': cl.anchor || 'middle',
+              fill: 'var(--clay)',
+              'font-size': '1.65',
+              'font-weight': '700',
+              'font-family': 'IBM Plex Mono, monospace',
+            }, cl.label));
+          }
+        });
+      }
 
       container.innerHTML = '';
       container.appendChild(svg);
@@ -505,30 +551,62 @@
 
     // Slice Boundary Lines & Headers (Theme-aware contrast!)
     if (Array.isArray(sheet.slices)) {
+      const has2DSlices = sheet.slices.some((sl) => typeof sl.y === 'number' && typeof sl.h === 'number');
       sheet.slices.forEach((sl, idx) => {
         const isSliceFocused = activeSlice === 'all' || String(sl.id) === String(activeSlice);
-        const headerText = `S${sl.id} · ${sl.widthLabel}`;
-        svg.appendChild(el('text', {
-          x: sl.x + sl.w / 2,
-          y: -6.1,
-          'text-anchor': 'middle',
-          fill: isSliceFocused ? 'var(--ink)' : 'var(--ink-muted)',
-          'font-size': fitFontSize(headerText, sl.w, 1.75, 0.62).toFixed(2),
-          'font-weight': '700',
-          'font-family': 'IBM Plex Mono, monospace',
-        }, headerText));
+        if (has2DSlices && typeof sl.y === 'number' && typeof sl.h === 'number') {
+          if (showKerf) {
+            svg.appendChild(el('rect', {
+              x: sl.x,
+              y: sl.y,
+              width: sl.w,
+              height: sl.h,
+              fill: 'none',
+              stroke: isSliceFocused ? '#B8422B' : '#9B8F80',
+              'stroke-width': isSliceFocused ? '0.36' : '0.22',
+              'stroke-dasharray': '1.3 0.7',
+              opacity: isSliceFocused ? '0.85' : '0.3',
+              'pointer-events': 'none',
+            }));
+          }
+          // Place slice pill cleanly inside top-right or bottom-right corner if focused
+          if (String(sl.id) === String(activeSlice)) {
+            const lbl = `SLICE ${sl.id} · ${sl.widthLabel}`;
+            svg.appendChild(el('text', {
+              x: sl.x + sl.w - 0.8,
+              y: sl.y + sl.h - 0.9,
+              'text-anchor': 'end',
+              fill: 'var(--clay)',
+              'font-size': '1.6',
+              'font-weight': '700',
+              'font-family': 'IBM Plex Mono, monospace',
+              'pointer-events': 'none',
+            }, lbl));
+          }
+        } else {
+          const headerText = `S${sl.id} · ${sl.widthLabel}`;
+          svg.appendChild(el('text', {
+            x: sl.x + sl.w / 2,
+            y: -6.1,
+            'text-anchor': 'middle',
+            fill: isSliceFocused ? 'var(--ink)' : 'var(--ink-muted)',
+            'font-size': fitFontSize(headerText, sl.w, 1.75, 0.62).toFixed(2),
+            'font-weight': '700',
+            'font-family': 'IBM Plex Mono, monospace',
+          }, headerText));
 
-        if (showKerf && idx < sheet.slices.length - 1) {
-          const cutX = sl.x + sl.w + kerf / 2;
-          svg.appendChild(el('line', {
-            x1: cutX,
-            y1: -1.4,
-            x2: cutX,
-            y2: H + 0.9,
-            stroke: '#B8422B',
-            'stroke-width': '0.38',
-            'stroke-dasharray': '1.2 0.7',
-          }));
+          if (showKerf && idx < sheet.slices.length - 1) {
+            const cutX = sl.x + sl.w + kerf / 2;
+            svg.appendChild(el('line', {
+              x1: cutX,
+              y1: -1.4,
+              x2: cutX,
+              y2: H + 0.9,
+              stroke: '#B8422B',
+              'stroke-width': '0.38',
+              'stroke-dasharray': '1.2 0.7',
+            }));
+          }
         }
       });
     }

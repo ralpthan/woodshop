@@ -17,6 +17,8 @@
     skirt:   { top: '#D0C8BC', left: '#9D9384', right: '#B7AEA0', stroke: '#544C42', badgeBg: '#EAE4DA', badgeText: '#3A342D' },
     cleat:   { top: '#D7D2C9', left: '#AAA295', right: '#C2BAAF', stroke: '#5E574C', badgeBg: '#EAE6DF', badgeText: '#3E3932' },
     paper:   { top: '#FBF9F5', left: '#DED8CE', right: '#ECE7DF', stroke: '#8D8477', badgeBg: '#F5F2EC', badgeText: '#5C544B' },
+    steel:   { top: '#CFD6DE', left: '#8B97A6', right: '#AEBAC7', stroke: '#324152', badgeBg: '#E4EAF0', badgeText: '#22303F' },
+    bronze:  { top: '#DFBE8C', left: '#AE8244', right: '#C99E62', stroke: '#6E4A16', badgeBg: '#F2E5CF', badgeText: '#56390F' },
   };
 
   /**
@@ -287,6 +289,335 @@
           joinery: 'Top waterfall-grain panel: 1/4" reveal above F2 and 1/4" reveal below top cabinet rail (total 34.75").'
         }
       ]
+    },
+
+    'render-door-pivot': {
+      title: 'Pivot-Roll Right Bookcase — 6-Tier Carcass & Floating Caster Base',
+      subtitle: 'Front-right 3/4 isometric view · 30" W × 9" D × 78-7/8" H · 4× soft-PU casters recessed inside 3/8" floating oak skirt',
+      viewHint: 'FRONT-RIGHT 3/4 VIEW · PIVOT-ROLL RIGHT AXIS →',
+      viewBox: { w: 720, h: 560 },
+      scale: 4.0,
+      origin: { x: 336, y: 404 },
+      parts: [
+        {
+          id: 'C1-4', cutId: null, code: 'C1–4', name: 'Soft-PU Plate Swivel Casters (Left Pair)',
+          dim: '2" soft-PU · 2-1/2" H · 125 lb ea', palette: 'steel',
+          box: [3.0, 2.25, 0.0, 3.0, 2.5, 2.5],
+          explode: [-6.0, 0.0, -7.0],
+          labelPos: [98, 514],
+          joinery: 'Staggered front-left (3-1/4", 2-1/4") & back-left (8-1/4", 5-1/4") inside plinth bay. Bolted into 1-1/2" doubled deck B1+B2 — zero floor drilling!'
+        },
+        {
+          id: 'C4', cutId: null, code: 'C3–4', name: 'Soft-PU Plate Swivel Casters (Pivot Pair)',
+          dim: '2" soft-PU · 2-1/2" H · 125 lb ea', palette: 'steel',
+          box: [24.0, 5.25, 0.0, 3.0, 2.5, 2.5],
+          explode: [8.0, 0.0, -7.0],
+          labelPos: [604, 516],
+          joinery: 'Staggered front-right (20-1/4", 2-1/4") & back-right (25-1/4", 5-1/4") directly supporting the pivot-right weight. +0.30" clear of all skirt walls.'
+        },
+        {
+          id: 'B3', cutId: 'cut-rear-apron', code: 'B3', name: 'Rear Floating Plinth Apron',
+          dim: '28-1/2" W × 2-1/8" H', palette: 'skirt',
+          box: [0.75, 0.25, 0.375, 28.5, 0.75, 2.125],
+          explode: [0.0, -10.0, -4.5],
+          labelPos: [592, 434],
+          joinery: 'Fastens underneath B1 along the rear edge (flush with bottom of S1/S2) to conceal the casters from the hidden-room side.'
+        },
+        {
+          id: 'B1', cutId: 'cut-caster-deck-low', code: 'B1', name: 'Lower Caster Mounting Deck',
+          dim: '28-1/2" W × 8" D', palette: 'deck',
+          box: [0.75, 0.25, 2.5, 28.5, 8.0, 0.75],
+          explode: [0.0, 0.0, -4.0],
+          labelPos: [614, 476],
+          joinery: 'Underside sits 2-1/8" above bottom of S1/S2 (= 2-1/2" off floor for casters). Laminated to B2 for rock-solid 1-1/2" caster bolt grip.'
+        },
+        {
+          id: 'B2', cutId: 'cut-caster-deck-high', code: 'B2', name: 'Upper Caster Deck / Base Floor',
+          dim: '28-1/2" W × 8" D', palette: 'bridge',
+          box: [0.75, 0.25, 3.25, 28.5, 8.0, 0.75],
+          explode: [0.0, 0.0, -1.5],
+          labelPos: [618, 392],
+          joinery: 'Glued & screwed from below directly on top of B1. Top sits at z = 4.00", flush with top of floating solid oak base rail FF-B.'
+        },
+        {
+          id: 'BK1', cutId: 'cut-back-panel', code: 'BK1', name: '1/4" Structural Shear Back',
+          dim: '30" W × 78-7/8" H × 1/4"', palette: 'cleat',
+          box: [0.0, 0.0, 0.375, 30.0, 0.25, 78.875],
+          explode: [0.0, -16.0, 0.0],
+          labelPos: [560, 74],
+          joinery: 'Glue + brad nails & 3/4" pan-head screws every 6" across the rear of S1, S2, T1, SH0, B1/B2 & B3. Locks tall carcass dead square.'
+        },
+        {
+          id: 'S1', cutId: 'cut-side-left', code: 'S1', name: 'Left Tall Carcass Side',
+          dim: '8" D × 78-7/8" H', palette: 'wall',
+          box: [0.0, 0.25, 0.375, 0.75, 8.0, 78.875],
+          explode: [-15.0, 0.0, 0.0],
+          labelPos: [78, 178],
+          joinery: 'Strike-side tall wall (bottom sits 3/8" off floor). Drill 5mm shelf-pin columns before assembly; screw through exterior into T1, SH0 & B1/B2.'
+        },
+        {
+          id: 'S2', cutId: 'cut-side-right', code: 'S2', name: 'Right Tall Carcass Side (Pivot)',
+          dim: '8" D × 78-7/8" H', palette: 'wall',
+          box: [29.25, 0.25, 0.375, 0.75, 8.0, 78.875],
+          explode: [15.0, 0.0, 0.0],
+          labelPos: [622, 232],
+          joinery: 'Pivot-side tall wall. Bears top-right pin doubler T2 and top panel T1; pivot pin centerline sits exactly 1-1/2" inside outer face of S2.'
+        },
+        {
+          id: 'SH0', cutId: 'cut-shelf-fixed', code: 'SH0', name: 'Fixed Middle Structural Shelf',
+          dim: '28-1/2" W × 8" D', palette: 'post',
+          box: [0.75, 0.25, 41.0, 28.5, 8.0, 0.75],
+          explode: [0.0, 0.0, 0.0],
+          labelPos: [618, 304],
+          joinery: 'Glued + pocket-screwed underneath + exterior-screwed into S1/S2 at z = 41.0" to tie the tall sides against bow and racking.'
+        },
+        {
+          id: 'SH1', cutId: 'cut-shelves-adj', code: 'SH1–2', name: 'Lower Adjustable Shelves',
+          dim: '28-3/8" W × 7-3/4" D', palette: 'deck',
+          box: [0.81, 0.35, 16.0, 28.38, 7.75, 0.75],
+          explode: [0.0, 5.5, 0.0],
+          labelPos: [618, 348],
+          joinery: 'Rides on 5mm brass shelf pins; edged with 1/8" solid white oak front strip E1. Load heaviest books here to keep center of gravity low.'
+        },
+        {
+          id: 'SH2', cutId: 'cut-shelves-adj', code: 'SH2', name: 'Adjustable Shelf #2',
+          dim: '28-3/8" W × 7-3/4" D', palette: 'deck',
+          box: [0.81, 0.35, 28.5, 28.38, 7.75, 0.75],
+          explode: [0.0, 5.5, 0.0],
+          labelPos: null,
+          joinery: 'Adjustable book shelf on 5mm brass pins below fixed middle shelf SH0.'
+        },
+        {
+          id: 'SH3', cutId: 'cut-shelves-adj', code: 'SH3–4', name: 'Upper Adjustable Shelves',
+          dim: '28-3/8" W × 7-3/4" D', palette: 'deck',
+          box: [0.81, 0.35, 53.5, 28.38, 7.75, 0.75],
+          explode: [0.0, 5.5, 0.0],
+          labelPos: [614, 152],
+          joinery: 'Upper adjustable shelves above SH0 (1/8" narrower than interior so they slide past face frame stiles effortlessly).'
+        },
+        {
+          id: 'SH4', cutId: 'cut-shelves-adj', code: 'SH4', name: 'Adjustable Shelf #4',
+          dim: '28-3/8" W × 7-3/4" D', palette: 'deck',
+          box: [0.81, 0.35, 66.0, 28.38, 7.75, 0.75],
+          explode: [0.0, 5.5, 0.0],
+          labelPos: null,
+          joinery: 'Top adjustable book shelf on 5mm brass pins.'
+        },
+        {
+          id: 'T2', cutId: 'cut-pin-doubler', code: 'T2', name: 'Top-Right Pin Doubler Block',
+          dim: '8" × 8" × 3/4"', palette: 'post',
+          box: [21.25, 0.25, 77.75, 8.0, 8.0, 0.75],
+          explode: [5.5, -3.5, 5.5],
+          labelPos: [562, 114],
+          joinery: 'Glued & screwed flush underneath T1 tight against S2 & rear edge, providing 1-1/2" solid depth for the retractable top guide pin.'
+        },
+        {
+          id: 'T1', cutId: 'cut-top-panel', code: 'T1', name: 'Top Structural Panel',
+          dim: '28-1/2" W × 8" D', palette: 'bridge',
+          box: [0.75, 0.25, 78.5, 28.5, 8.0, 0.75],
+          explode: [0.0, 0.0, 8.5],
+          labelPos: [348, 48],
+          joinery: 'Flush at top of S1/S2 (z = 79-1/4", leaving 3/4" clearance below 80" doorway header). Retractable 1/2" pin mortises flush at back-right.'
+        },
+        {
+          id: 'FF-B', cutId: 'cut-ff-base', code: 'FF-B', name: 'Floating Solid Oak Base Skirt',
+          dim: '3-5/8" H × 26-1/2" W', palette: 'front',
+          box: [1.75, 8.25, 0.375, 26.5, 0.75, 3.625],
+          explode: [0.0, 15.0, -2.0],
+          labelPos: [116, 456],
+          joinery: 'Pocket-screwed between FF-L & FF-R; hovers 3/8" above the engineered hardwood floor, completely hiding all 4 soft-PU casters.'
+        },
+        {
+          id: 'FF-L', cutId: 'cut-ff-stiles', code: 'FF-L', name: 'Solid Oak Face Frame Left Stile',
+          dim: '1-3/4" W × 78-7/8" H', palette: 'front', translucent: true,
+          box: [0.0, 8.25, 0.375, 1.75, 0.75, 78.875],
+          explode: [-5.5, 15.0, 0.0],
+          labelPos: [82, 294],
+          joinery: 'Flush with outer left edge of S1; overhangs interior by 1" and overlaps room-side oak stop ST-L by 3/8" for zero light leak.'
+        },
+        {
+          id: 'FF-R', cutId: 'cut-ff-stiles', code: 'FF-R', name: 'Solid Oak Face Frame Right Stile',
+          dim: '1-3/4" W × 78-7/8" H', palette: 'front', translucent: true,
+          box: [28.25, 8.25, 0.375, 1.75, 0.75, 78.875],
+          explode: [5.5, 15.0, 0.0],
+          labelPos: [158, 396],
+          joinery: 'Flush with outer right edge of S2; stays behind room-side stop ST-R throughout the entire 0° → 160° swing arc (maxY = -0.086").'
+        },
+        {
+          id: 'FF-T', cutId: 'cut-ff-top', code: 'FF-T', name: 'Solid Oak Face Frame Top Rail',
+          dim: '2-1/4" H × 26-1/2" W', palette: 'front',
+          box: [1.75, 8.25, 76.625, 26.5, 0.75, 2.25],
+          explode: [0.0, 15.0, 3.5],
+          labelPos: [104, 108],
+          joinery: 'Pocket-screwed between FF-L & FF-R; conceals top panel T1 and top-right pin reinforcement block T2 from the front.'
+        }
+      ]
+    },
+
+    'render-top-guide': {
+      title: 'Top-Right Retractable 1/2" Guide Pin & Laminated Header Cleat',
+      subtitle: 'Close-up top-right corner cutaway · Pin centerline 1-1/2" from right, 2-1/4" from back · 3/8" vertical slip',
+      viewHint: 'TOP-RIGHT CORNER CUTAWAY · NON-LOAD-BEARING ANTI-TIP GUIDE',
+      viewBox: { w: 720, h: 480 },
+      scale: 10.2,
+      origin: { x: 182, y: 206 },
+      parts: [
+        {
+          id: 'S2', cutId: 'cut-side-right', code: 'S2', name: 'Right Tall Carcass Side (Top)',
+          dim: '8" D × 3/4" thick (cutaway)', palette: 'wall',
+          box: [29.25, 2.0, 0.0, 0.75, 8.0, 4.75],
+          explode: [2.2, 0.0, -1.8],
+          labelPos: [622, 412],
+          joinery: 'Outer right face of the bookcase. Measure exactly 1-1/2" inward from S2 outer face to locate the top pivot pin centerline.'
+        },
+        {
+          id: 'BK1', cutId: 'cut-back-panel', code: 'BK1', name: '1/4" Structural Back (Top)',
+          dim: '1/4" white oak ply (cutaway)', palette: 'cleat',
+          box: [14.0, 1.75, 0.0, 16.0, 0.25, 4.75],
+          explode: [0.0, -2.8, -1.8],
+          labelPos: [612, 298],
+          joinery: 'Flush across the rear face of the carcass. Measure exactly 2-1/4" forward from BK1 outer face (= 2" from rear of T1) to locate pin centerline.'
+        },
+        {
+          id: 'T2', cutId: 'cut-pin-doubler', code: 'T2', name: 'Top-Right Pin Doubler Block',
+          dim: '8" × 8" × 3/4"', palette: 'post',
+          box: [21.25, 2.0, 3.25, 8.0, 8.0, 0.75],
+          explode: [0.0, 0.0, -1.4],
+          labelPos: [146, 424],
+          joinery: 'Glued & screwed flush underneath T1 tight into the back-right corner, doubling wood depth to 1-1/2" for the pin housing & mounting screws.'
+        },
+        {
+          id: 'T1', cutId: 'cut-top-panel', code: 'T1', name: 'Top Structural Panel',
+          dim: '28-1/2" W × 8" D × 3/4"', palette: 'bridge',
+          box: [14.0, 2.0, 4.0, 15.25, 8.0, 0.75],
+          explode: [0.0, 0.0, 0.0],
+          labelPos: [96, 336],
+          joinery: 'Rout a shallow mortise flush with top of T1 for the stainless retractable pin plate; drill center bore straight into T2 underneath.'
+        },
+        {
+          id: 'PIN', cutId: null, code: 'PIN', name: 'Retractable 1/2" Steel Pivot Pin Plate',
+          dim: 'Flush-mortised stainless · 1/2" pin', palette: 'steel',
+          box: [27.5, 2.5, 4.65, 2.0, 3.5, 0.25],
+          explode: [0.0, 0.0, 1.9],
+          labelPos: [614, 240],
+          joinery: 'Keep pin retracted while rolling the 79-1/4" bookcase upright into the 80" opening, then snap the 1/2" pin ~5/8" upward into BUSH.'
+        },
+        {
+          id: 'SHAFT', cutId: null, code: '1/2"', name: 'Retractable 1/2" Steel Guide Shaft',
+          dim: '1/2" dia · ~3/8" vertical slip', palette: 'steel',
+          box: [28.25, 3.75, 4.9, 0.5, 0.5, 1.4],
+          explode: [0.0, 0.0, 2.3],
+          labelPos: null,
+          joinery: 'Zero vertical weight on this pin — it floats with 3/8" vertical slip inside the bronze bushing so concrete slab dips never bind.'
+        },
+        {
+          id: 'BUSH', cutId: null, code: 'BUSH', name: 'Flush Bronze/Steel Receiver Bushing',
+          dim: '1/2" ID · 1" deep slip bore', palette: 'bronze',
+          box: [28.0, 3.5, 5.5, 1.0, 1.0, 1.1],
+          explode: [0.0, 0.0, 3.8],
+          labelPos: [612, 182],
+          joinery: 'Press-fit flush into underside of H1b at exact world coord: 2-1/2" left of right jamb, 1-1/2" behind inside wall face.'
+        },
+        {
+          id: 'H1b', cutId: 'cut-header-cleat', code: 'H1b', name: 'Header Pivot Cleat (Bottom Ply)',
+          dim: '30" W × 4-1/2" D × 3/4"', palette: 'deck',
+          box: [14.0, 1.5, 5.5, 16.0, 4.5, 0.75],
+          explode: [0.0, 0.0, 4.6],
+          labelPos: [110, 224],
+          joinery: 'Bottom lamination of the 1-1/2" header pivot beam. Sits flush with the 80" doorway header (leaving 3/4" clearance over T1).'
+        },
+        {
+          id: 'H1a', cutId: 'cut-header-cleat', code: 'H1a', name: 'Header Pivot Cleat (Top Ply)',
+          dim: '30" W × 4-1/2" D × 3/4"', palette: 'front',
+          box: [14.0, 1.5, 6.25, 16.0, 4.5, 0.75],
+          explode: [0.0, 0.0, 6.1],
+          labelPos: [114, 156],
+          joinery: 'Glued & screwed face-to-face onto H1b and lagged up into the doorway header & ledger H2 for zero lateral deflection.'
+        },
+        {
+          id: 'H2', cutId: 'cut-header-ledger', code: 'H2', name: 'Inside Wall Header Mounting Ledger',
+          dim: '30" W × 3-1/2" H × 3/4"', palette: 'wall',
+          box: [14.0, 5.25, 7.0, 16.0, 0.75, 3.5],
+          explode: [0.0, 1.5, 7.2],
+          labelPos: [234, 72],
+          joinery: 'Lags directly into structural header studs on the hidden-room wall face with 3" structural screws — 100% invisible from the main room.'
+        }
+      ]
+    },
+
+    'render-door-closed': {
+      title: 'Doorway Camouflage — Zero-Light-Leak Solid Oak Stop Frame',
+      subtitle: '32" × 80" finished opening · Symmetrical 1-3/8" L/R stops + 1-1/2" top stop conceal all swing clearances',
+      viewHint: 'FRONT-RIGHT 3/4 VIEW · ROOM-SIDE OAK STOP CAMOUFLAGE',
+      viewBox: { w: 720, h: 540 },
+      scale: 4.05,
+      origin: { x: 346, y: 408 },
+      parts: [
+        {
+          id: 'JAMB-L', cutId: null, code: 'JAMB-L', name: 'Left Doorway Jamb (Ref)',
+          dim: '5-1/2" wall depth · x = 0"', palette: 'paper', ghost: true,
+          box: [-0.75, 0.0, 0.0, 0.75, 5.5, 80.0],
+          explode: [-9.0, 0.0, 0.0],
+          labelPos: [74, 210],
+          joinery: 'Existing left finished jamb (x = 0"). Bookcase maintains 1" closed margin and +0.21" minimum clearance through the entire swing arc.'
+        },
+        {
+          id: 'JAMB-R', cutId: null, code: 'JAMB-R', name: 'Right Doorway Jamb (Ref)',
+          dim: '5-1/2" wall depth · x = 32"', palette: 'paper', ghost: true,
+          box: [32.0, 0.0, 0.0, 0.75, 5.5, 80.0],
+          explode: [9.0, 0.0, 0.0],
+          labelPos: [622, 226],
+          joinery: 'Existing right finished jamb (x = 32"). Bookcase clears right jamb cleanly all the way to 160° wide open.'
+        },
+        {
+          id: 'T3', cutId: 'cut-latch-block', code: 'T3', name: 'Magnetic Push-Latch Anchor Block',
+          dim: '6" × 8" × 3/4" (trimmed inside jamb)', palette: 'post',
+          box: [0.0, 1.5, 36.0, 1.0, 4.0, 6.0],
+          explode: [-4.5, 0.0, 0.0],
+          labelPos: [86, 336],
+          joinery: 'Anchors the heavy-duty magnetic push-to-open latch inside the left jamb behind stop ST-L. Firm push on left stile pops door open ~1".'
+        },
+        {
+          id: 'DOOR', cutId: 'cut-side-left', code: 'DOOR', name: '30" × 9" × 78-7/8" Bookcase Door',
+          dim: 'Seated 1/4" behind oak stops', palette: 'bridge',
+          box: [1.0, -3.75, 0.375, 30.0, 9.0, 78.875],
+          explode: [0.0, -7.0, 0.0],
+          labelPos: [566, 98],
+          joinery: 'Rests 1/4" behind room-side oak stops on clear/felt damper pads; overlaps both left & right stops by 3/8" for zero light leak.'
+        },
+        {
+          id: 'H1', cutId: 'cut-header-cleat', code: 'H1', name: 'Hidden-Room Header Pivot Cleat',
+          dim: '30" × 4-1/2" × 1-1/2" lam', palette: 'wall',
+          box: [1.0, -2.75, 80.0, 30.0, 4.5, 1.5],
+          explode: [0.0, -5.0, 4.8],
+          labelPos: [336, 48],
+          joinery: 'Lagged on the hidden-room side of the doorway header, completely concealed behind top stop ST-T from the main room.'
+        },
+        {
+          id: 'ST-L', cutId: 'cut-stop-sides', code: 'ST-L', name: 'Left Solid Oak Perimeter Stop',
+          dim: '2-1/4" W × 80" H (1-3/8" overhang)', palette: 'front', translucent: true,
+          box: [-0.875, 5.5, 0.0, 2.25, 0.75, 80.0],
+          explode: [-4.5, 12.0, 0.0],
+          labelPos: [96, 434],
+          joinery: 'Mounts flush with existing solid oak paneling on the room side, overhanging opening by 1-3/8" to seal the left 1" swing gap cleanly.'
+        },
+        {
+          id: 'ST-R', cutId: 'cut-stop-sides', code: 'ST-R', name: 'Right Solid Oak Perimeter Stop',
+          dim: '2-1/4" W × 80" H (1-3/8" overhang)', palette: 'front', translucent: true,
+          box: [30.625, 5.5, 0.0, 2.25, 0.75, 80.0],
+          explode: [4.5, 12.0, 0.0],
+          labelPos: [606, 376],
+          joinery: 'Symmetrical 1-3/8" right overhang matches ST-L for a centered 29-1/4" visible bookcase bay. Zero contact during 0° → 160° swing.'
+        },
+        {
+          id: 'ST-T', cutId: 'cut-stop-top', code: 'ST-T', name: 'Top Solid Oak Header Stop',
+          dim: '2-1/4" H × 32" W (1-1/2" drop)', palette: 'front',
+          box: [0.0, 5.5, 78.5, 32.0, 0.75, 2.25],
+          explode: [0.0, 12.0, 4.8],
+          labelPos: [124, 102],
+          joinery: 'Drops 1-1/2" flush with room-side oak paneling, hiding the 3/4" top clearance gap and retractable steel pin with 3/4" light overlap.'
+        }
+      ]
     }
   };
 
@@ -357,7 +688,7 @@
       'font-size': '11',
       'font-weight': '600',
       'font-family': 'IBM Plex Mono, monospace',
-    }, 'FRONT-RIGHT 3/4 VIEW · OPEN RIGHT SIDE →'));
+    }, asm.viewHint || 'FRONT-RIGHT 3/4 VIEW · OPEN RIGHT SIDE →'));
     svg.appendChild(hintG);
 
     // Compute exploded 3D coordinates & sort back-to-front using centroid depth (x + y + z*0.9)
@@ -467,13 +798,6 @@
         });
       }
 
-      // Compute anchor point on visible top/side surface for leader line
-      const anchor = project(
-        p.x0 + (p.x1 - p.x0) * (p.labelPos[0] > 360 ? 0.78 : 0.28),
-        p.y0 + (p.y1 - p.y0) * (p.labelPos[1] > 280 ? 0.75 : 0.28),
-        p.z0 + (p.z1 - p.z0) * 0.65
-      );
-
       g.addEventListener('click', () => onSelectPart(p));
       g.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -483,6 +807,15 @@
       });
 
       partsLayer.appendChild(g);
+
+      if (!p.labelPos) return;
+
+      // Compute anchor point on visible top/side surface for leader line
+      const anchor = project(
+        p.x0 + (p.x1 - p.x0) * (p.labelPos[0] > 360 ? 0.78 : 0.28),
+        p.y0 + (p.y1 - p.y0) * (p.labelPos[1] > 280 ? 0.75 : 0.28),
+        p.z0 + (p.z1 - p.z0) * 0.65
+      );
 
       // Leader line + Crisp Piece Callout Badge
       const [lx, ly] = p.labelPos;

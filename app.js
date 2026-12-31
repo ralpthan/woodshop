@@ -634,7 +634,7 @@
           <div class="group-header-left">
             <span class="group-dot" style="background:#9F6229"></span>
             <div>
-              <h2 class="group-title">Drawer Blueprints &amp; Renderings</h2>
+              <h2 class="group-title">Component Blueprints &amp; Renderings</h2>
               <div class="group-sub">${effectiveMode === 'blueprint' ? 'Labeled 3D assembly — drag Exploded slider or tap any part badge to inspect joinery' : 'Photorealistic visual reference — tap image to zoom'}</div>
             </div>
           </div>
@@ -768,7 +768,7 @@
 
     $('sheet-subtitle').textContent =
       state.sheetMode === 'rough'
-        ? 'Ask the lumber yard / Home Depot panel saw for these 3 rough cuts (leaves 1" safety trim margin on each slice).'
+        ? (sheet.roughSubtitle || 'Ask the lumber yard / Home Depot panel saw for these rough breakdown cuts (leaves safety trim margin on each slice).')
         : 'Tap any piece on the sheet to inspect dimensions, joinery notes, or mark it cut.';
 
     // Slice Filter Bar (Final mode only)
@@ -787,7 +787,7 @@
       const focused = sheet.slices.find((sl) => String(sl.id) === String(state.activeSlice));
       if (focused) {
         callout.hidden = false;
-        callout.innerHTML = `<strong>Slice ${focused.id} (${escapeHtml(focused.widthLabel)} × 48"):</strong> ${escapeHtml(focused.instruction)}`;
+        callout.innerHTML = `<strong>Slice ${focused.id} (${escapeHtml(focused.dimLabel || `${focused.widthLabel} × 48"`)}):</strong> ${escapeHtml(focused.instruction)}`;
       } else {
         callout.hidden = false;
         callout.innerHTML = `<strong>Kreg ACS Order:</strong> ${escapeHtml(sheet.cutOrderSummary || 'Square one 48" factory edge first, then break into 4 crosscut slices from left to right.')}`;
@@ -867,7 +867,10 @@
   function renderPartInspector(sheet) {
     const inspector = $('part-inspector');
     if (state.sheetMode === 'rough') {
-      inspector.innerHTML = `<p class="inspector-placeholder"><strong>Rough Cut Checklist:</strong> Slice 1 = <span class="mono">26-1/2" × 48"</span> · Slice 2 = <span class="mono">25" × 48"</span> · Slice 3 (Fronts) = <span class="mono">25-1/2" × 48"</span> · Leftover Slice 4 ≈ <span class="mono">18-1/2" × 48"</span>. Inspect veneer grain in person before cutting!</p>`;
+      const summaryItems = (sheet.roughSlices || [])
+        .map((rs) => `${escapeHtml(rs.label)} = <span class="mono">${escapeHtml(rs.roughDim)}</span>`)
+        .join(' · ');
+      inspector.innerHTML = `<p class="inspector-placeholder"><strong>Rough Cut Checklist:</strong> ${summaryItems}. Inspect veneer grain in person before cutting!</p>`;
       return;
     }
 
