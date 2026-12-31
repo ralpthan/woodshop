@@ -34,6 +34,7 @@
   let cutSearch = '';
   let shopSearch = '';
   let selectedPlacementId = null;
+  let activeRenderId = null;
   let editingPriceId = null;
   let collapsedPhases = new Set();
   let openNoteSteps = new Set();
@@ -515,7 +516,7 @@
                         }
                         ${
                           onSheet
-                            ? `<button class="sheet-jump-btn" type="button" data-action="jump-sheet" data-cut-id="${escapeHtml(item.id)}">Sheet Map →</button>`
+                            ? `<button class="sheet-jump-btn" type="button" data-action="jump-sheet" data-cut-id="${escapeHtml(item.id)}">Blueprint →</button>`
                             : ''
                         }
                       </div>
@@ -529,10 +530,96 @@
   }
 
   // --------------------------------------------------------------------------
-  // Tab 2: 2D Sheet Cut-Layout Visualizer
+  // Tab 2: Blueprints (Component Renderings + 2D Sheet Cut-Layout Visualizer)
   // --------------------------------------------------------------------------
 
+  function renderComponentRenders() {
+    const container = $('component-renders-container');
+    if (!container) return;
+
+    const renders = activeProject?.renderings || [];
+    if (!renders.length) {
+      container.innerHTML = '';
+      return;
+    }
+
+    if (!renders.some((r) => r.id === activeRenderId)) {
+      activeRenderId = renders[0].id;
+    }
+
+    const active = renders.find((r) => r.id === activeRenderId) || renders[0];
+    const sheet = getActiveSheet();
+    const sheetCutIds = new Set((sheet?.placements || []).map((pl) => pl.cutId));
+    const cutMap = new Map((activeProject.cutList || []).map((c) => [c.id, c]));
+
+    const partChips = (active.cutIds || [])
+      .map((cid) => cutMap.get(cid))
+      .filter(Boolean)
+      .map((c) => {
+        const onSheet = sheetCutIds.has(c.id);
+        return `<button class="render-part-chip" type="button" data-action="render-jump-part" data-cut-id="${escapeHtml(c.id)}" title="${onSheet ? 'Highlight on 2D sheet map below' : 'Jump to cut list'}"><span>${escapeHtml(c.code)}</span><span>·</span><span>${escapeHtml(c.cutSize.split('(')[0].trim())}</span></button>`;
+      })
+      .join('');
+
+    container.innerHTML = `
+      <article class="group-card">
+        <div class="group-header">
+          <div class="group-header-left">
+            <span class="group-dot" style="background:#9F6229"></span>
+            <div>
+              <h2 class="group-title">Component Renderings</h2>
+              <div class="group-sub">Visual reference for each drawer sled &amp; finished cabinet · tap image to zoom</div>
+            </div>
+          </div>
+          <span class="group-count">${renders.length} views</span>
+        </div>
+
+        <div class="render-tabs" role="tablist" aria-label="Component renderings">
+          ${renders
+            .map(
+              (r) => `
+              <button class="render-tab-btn${r.id === active.id ? ' active' : ''}" type="button" role="tab" aria-selected="${r.id === active.id}" data-action="select-render" data-render-id="${escapeHtml(r.id)}">
+                ${escapeHtml(r.tabLabel || r.title)}
+              </button>`
+            )
+            .join('')}
+        </div>
+
+        <div class="render-stage">
+          <button class="render-media-btn" type="button" data-action="open-lightbox" data-render-id="${escapeHtml(active.id)}" aria-label="Zoom ${escapeHtml(active.title)}">
+            <img class="render-img" src="${escapeHtml(active.image)}" alt="${escapeHtml(active.title)}" loading="eager">
+            <span class="render-zoom-pill">Tap to Zoom ⤢</span>
+          </button>
+
+          <div class="render-details">
+            <div class="render-head-row">
+              <h3 class="render-title">${escapeHtml(active.title)}</h3>
+              ${active.dims ? `<span class="mono-tag">${escapeHtml(active.dims)}</span>` : ''}
+            </div>
+            ${active.description ? `<p class="render-desc">${escapeHtml(active.description)}</p>` : ''}
+            ${
+              active.highlights?.length
+                ? `<ul class="render-highlights">
+                    ${active.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
+                  </ul>`
+                : ''
+            }
+            ${
+              partChips
+                ? `<div class="render-parts-block">
+                    <div class="render-parts-label">Key Parts (Tap to Highlight on 2D Sheet)</div>
+                    <div class="render-parts-row">${partChips}</div>
+                  </div>`
+                : ''
+            }
+          </div>
+        </div>
+      </article>`;
+  }
+
   function renderSheetTab() {
+    renderComponentRenders();
+
     const sheet = getActiveSheet();
     const stage = $('sheet-svg-stage');
 
@@ -887,6 +974,8 @@
           saveState();
           renderSheetTab();
           applyActiveTab('sheet');
+          const anchor = $('sheet-map-anchor');
+          if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
       }
     } else {
@@ -1255,9 +1344,59 @@
           saveState();
           renderSheetTab();
           applyActiveTab('sheet');
+          const anchor = $('sheet-map-anchor');
+          if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
       }
     });
+
+    // Component Renderings controls & zoom lightbox
+    const lightbox = $('render-lightbox');
+    $('component-renders-container').addEventListener('click', (e) => {
+      const target = e.target.closest('[data-action]');
+      if (!target || !activeProject) return;
+      const action = target.dataset.action;
+
+      if (action === 'select-render') {
+        activeRenderId = target.dataset.renderId;
+        renderComponentRenders();
+      } else if (action === 'open-lightbox') {
+        const r = (activeProject.renderings || []).find((item) => item.id === target.dataset.renderId);
+        if (r && lightbox) {
+          $('lightbox-title').textContent = r.title;
+          $('lightbox-dims').textContent = r.dims || '';
+          $('lightbox-img').src = r.image;
+          $('lightbox-img').alt = r.title;
+          $('lightbox-caption').textContent = r.description || '';
+          lightbox.showModal();
+        }
+      } else if (action === 'render-jump-part') {
+        const cid = target.dataset.cutId;
+        const sheet = getActiveSheet();
+        const pl = sheet?.placements?.find((p) => p.cutId === cid);
+        if (pl) {
+          state.sheetMode = 'final';
+          state.activeSlice = 'all';
+          selectedPlacementId = pl.placementId;
+          saveState();
+          renderSheetTab();
+          const anchor = $('sheet-map-anchor');
+          if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          showToast(`Highlighted ${pl.code} on 2D sheet`);
+        } else {
+          applyActiveTab('cuts');
+          const row = document.querySelector(`[data-cut-id="${CSS.escape(cid)}"]`);
+          if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    });
+
+    if (lightbox) {
+      $('close-lightbox-btn').addEventListener('click', () => lightbox.close());
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) lightbox.close();
+      });
+    }
 
     // Sheet visualizer controls
     document.querySelectorAll('[data-sheet-mode]').forEach((btn) => {

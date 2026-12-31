@@ -662,14 +662,13 @@
           'font-family': 'IBM Plex Mono, monospace',
         }, dimTxt));
         g.appendChild(tg);
-      } else if (p.w >= 8 && p.h >= 0.4) {
-        // Thin 1/2" runner skirt strip — keep clean & uncluttered; add subtle code tag on left
+      } else if (p.w >= 8 && p.h > 0.6) {
         g.appendChild(el('text', {
           x: p.x + 0.6,
-          y: cy + 0.18,
+          y: cy + 0.25,
           'text-anchor': 'start',
           fill: style.text,
-          'font-size': '0.46',
+          'font-size': '0.55',
           'font-weight': '700',
           'font-family': 'IBM Plex Mono, monospace',
           'pointer-events': 'none',

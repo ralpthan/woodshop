@@ -2,10 +2,79 @@
   "id": "printer-cabinet",
   "title": "Printer Cabinet",
   "subtitle": "2-Drawer White Oak Sleds — Combined PRO-200 + Hidden 13×19\" Photo Paper Stand (1-Sheet Kreg ACS)",
-  "revision": "v2.0",
+  "revision": "v2.1",
   "updatedAt": "2026-12-31",
   "sourceUrl": "https://share.gemini.google/Utphh9X09fRy",
   "budgetNote": "2-drawer layout drops 1 pair of slides (saves ~$75); tap any price pill to log actual receipts",
+  "renderings": [
+    {
+      "id": "render-pixma-sled",
+      "tabLabel": "Top Sled (PRO-200 + Paper)",
+      "title": "Top Sled — Canon PRO-200 + Hidden 13\"×19\" Photo Paper Stand",
+      "dims": "18-1/2\" H × 24-3/4\" W · ~64 lb loaded",
+      "image": "assets/printer-cabinet/pixma-sled.jpg",
+      "description": "Two-level 3/4\" white oak plywood sled opening toward the right (away from the left wall). The Canon PRO-200 sits on a direct-bearing upper bridge shelf while 3–4 flat 13\"×19\" photo paper boxes hide directly underneath behind the single tall white oak front.",
+      "highlights": [
+        "Open-right paper cubby (4-1/4\" H × 20-1/2\" W) framed by two 1-3/4\" corner posts (T7a/b) for zero sag",
+        "Full 25-1/2\" unobstructed printer bridge depth (T6) sits directly on top of T5a, T4, T8 & T7a/b",
+        "6-1/4\" hidden left bay (T3 → T8) stores ink/5\"×7\" paper, routes cords & anchors upper-left front sub-panel T5b",
+        "Concealed 24\" Salice Progressa+ 19mm undermount slides ride on 1/2\" under-deck runner skirts (SKW 23-1/8\")"
+      ],
+      "cutIds": [
+        "cut-front-top",
+        "cut-top-deck",
+        "cut-top-bridge",
+        "cut-top-left-wall",
+        "cut-top-divider",
+        "cut-top-front-sub",
+        "cut-top-upper-sub",
+        "cut-top-back-wall",
+        "cut-top-posts",
+        "cut-top-skirts"
+      ]
+    },
+    {
+      "id": "render-brother-sled",
+      "tabLabel": "Bottom Sled (Brother)",
+      "title": "Bottom Sled — Brother HL-2280DW + Sideways Letter Paper",
+      "dims": "15-1/2\" H × 24-3/4\" W · ~35 lb loaded",
+      "image": "assets/printer-cabinet/brother-sled.jpg",
+      "description": "Single-level 3/4\" white oak plywood L-tray sled with 5-1/4\" structural walls on the left, back, and behind the oak front—leaving the entire right side open for paper tray access and output.",
+      "highlights": [
+        "Brother HL-2280DW rotated 90° facing right on a non-slip silicone mat (~4.15\" top clearance)",
+        "~8\" open rear shelf behind the printer stores 2–3 reams of 8.5\"×11\" letter paper stacked sideways",
+        "Printer placed toward the right edge leaves ~7\"–8\" left clearance so the flatbed scanner lid opens cleanly",
+        "Identical 24\" Salice Progressa+ 19mm undermount slides & 1/2\" under-deck skirts (SKW 23-1/8\")"
+      ],
+      "cutIds": [
+        "cut-front-mid",
+        "cut-mid-deck",
+        "cut-mid-left-wall",
+        "cut-mid-back-wall",
+        "cut-mid-front-sub",
+        "cut-mid-skirts"
+      ]
+    },
+    {
+      "id": "render-cabinet-closed",
+      "tabLabel": "Full Cabinet (Closed)",
+      "title": "Finished 2-Drawer Built-In Cabinet — Waterfall Grain Fronts",
+      "dims": "34-3/4\" H × 25\" W × 27\" D · 5\" off floor",
+      "image": "assets/printer-cabinet/cabinet-front.jpg",
+      "description": "Inset 3/4\" rift-cut white oak drawer fronts (F1 & F2) ripped sequentially from Slice 3 for continuous horizontal grain matching, edged with 1/8\" solid white oak strips and sealed in raw matte hardwax oil.",
+      "highlights": [
+        "Exact vertical math: 18-1/2\" top + 15-1/2\" bottom + three 1/4\" reveals = 34-3/4\" opening",
+        "1/8\" side gaps inside the 25.0\" face-frame opening (finished front width = 24-3/4\")",
+        "Completely handleless push-to-open faces conceal both printers and all photo/letter paper",
+        "Four hidden 1/2\" spacer cleats (C1) bring the 26.0\" interior cavity flush to 25.0\" behind stiles"
+      ],
+      "cutIds": [
+        "cut-front-top",
+        "cut-front-mid",
+        "cut-cleats"
+      ]
+    }
+  ],
   "specs": [
     {
       "label": "Face-Frame Opening",

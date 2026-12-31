@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'woodshop-shell-v4';
+const SHELL_CACHE = 'woodshop-shell-v5';
 const DATA_CACHE = 'woodshop-data-v1';
 
 const SHELL_ASSETS = [
@@ -51,6 +51,25 @@ self.addEventListener('fetch', (event) => {
           return response;
         })
         .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // Cache component rendering images for fast offline viewing in the shop
+  if (url.pathname.includes('/assets/')) {
+    event.respondWith(
+      caches.match(event.request).then((cached) => {
+        const networkFetch = fetch(event.request)
+          .then((response) => {
+            if (response && response.status === 200) {
+              const copy = response.clone();
+              caches.open(DATA_CACHE).then((cache) => cache.put(event.request, copy));
+            }
+            return response;
+          })
+          .catch(() => cached);
+        return cached || networkFetch;
+      })
     );
     return;
   }
