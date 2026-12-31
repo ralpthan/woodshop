@@ -1,0 +1,625 @@
+{
+  "id": "laundry-rack-cabinet",
+  "title": "9\" Universal Laundry Bay Cabinet",
+  "subtitle": "Freestanding White Oak Docking Housing for Twin Drying Rack · 36\"–37\" Adj. H × 26-1/2\" D · Fits Any Machine Size",
+  "revision": "v1.0",
+  "updatedAt": "2026-12-31",
+  "budgetNote": "1-sheet rift white oak ply housing + flush front + quick-release guide slide & adjustable tether (~$260 est. total)",
+  "renderings": [
+    {
+      "id": "render-rack-bay",
+      "tabLabel": "9\" Universal Bay (Closed)",
+      "title": "Freestanding 9\" Rift-Cut White Oak Washer/Dryer Docking Bay — Multi-Machine Universal Fit",
+      "dims": "9\" W × 36\"–37\" Adj. H × 26-1/2\" D · 7-1/2\" open-floor bay · 0\"–8\" wall tether",
+      "image": "assets/laundry-drying-rack/rack-closed-bay.jpg",
+      "description": "Companion freestanding white oak cabinet engineered to garage Project #3 (Pull-Out Twin Drying Rack) flush between virtually any washer and dryer. Features an open zero-threshold floor, 4 adjustable leveling glides (36\"–37\" H), a 0\"–8\" adjustable rear steel anti-tip wall tether, a 24\" overhead quick-release guide slide, and a seamless flush oak front panel (FP1).",
+      "highlights": [
+        "Fits compact 27\"-deep, standard 30\"-deep, jumbo 34\"-deep, top-load, and pedestal machines — never rebuild when upgrading appliances!",
+        "Zero bottom threshold: full-height 3/4\" rear shear panel (H-BK) keeps the floor wide open so Project #3's casters roll straight in",
+        "24\" flat ceiling guide slide + 1\" vertical-slip quick-release stainless clevis pin keeps pull-outs laser-straight (pop 1 pin to roll rack anywhere!)",
+        "Single-sheet 3/4\" rift white oak ply build (9 pieces, 2 easy 35-3/4\" rough cuts) leaving 8.7 sq ft of bonus oak plywood!"
+      ],
+      "cutIds": [
+        "cut-housing-left",
+        "cut-housing-right",
+        "cut-housing-top",
+        "cut-housing-back",
+        "cut-front-panel",
+        "cut-track-cleat",
+        "cut-wall-cleat",
+        "cut-guide-strips"
+      ]
+    }
+  ],
+  "specs": [
+    {
+      "label": "Universal Outer Size",
+      "value": "9.0\" W × 36\"–37\" Adj. H × 26-1/2\" D",
+      "note": "Fits any 9-1/2\"+ washer/dryer gap (leaves 1/4\" anti-vibration gap/side)"
+    },
+    {
+      "label": "Open-Floor Clear Bay",
+      "value": "7-1/2\" W × 34\" H × 25-3/4\" D",
+      "note": "+1-1/8\" clear per side around Project #3's 5-1/4\" folded stack · zero threshold"
+    },
+    {
+      "label": "Height Adjustment",
+      "value": "4× Heavy-Duty 3/8\"-16 Leveling Glides",
+      "note": "Spans 36.0\"–37.0\" H · levels on uneven floors or tucks under 38\"–40\" counters"
+    },
+    {
+      "label": "Wall Anti-Tip Tether",
+      "value": "Adjustable Steel Strap (0\"–8\" Standoff)",
+      "note": "Anchors to a rear stud flush against the wall OR pulled forward with deep machines"
+    },
+    {
+      "label": "Overhead Quick Guide",
+      "value": "24\" Flat Slide + Quick-Release Clevis Pin",
+      "note": "1\" vertical-slip slot adapts to glide height · pull 1 pin to undock rack!"
+    },
+    {
+      "label": "Sheet Requirement",
+      "value": "1× 48\" × 96\" · 3/4\" Rift White Oak Ply",
+      "note": "Only 2 rough store crosscuts (35-3/4\" × 48\") · 8.7 sq ft spare oak left over"
+    }
+  ],
+  "tierStack": [
+    {
+      "tier": "Compact / Closet Front-Loaders (26\"–28\" D · 36\"–38\" H)",
+      "allocation": "0\"–1\" standoff",
+      "elevation": "36.0\"–36.5\" H",
+      "setup": "Cabinet sits near back wall flush with machine fronts; leveling glides at 1/2\"–1\"; tether clipped tight to rear stud"
+    },
+    {
+      "tier": "Standard Front-Loaders (29\"–32\" D · 38\"–39\" H)",
+      "allocation": "2\"–5\" standoff",
+      "elevation": "36.5\"–37.0\" H",
+      "setup": "Pull housing forward flush with machine doors (leaves generous rear dryer vent space!); steel tether spans cleanly to stud"
+    },
+    {
+      "tier": "Top-Loaders or Pedestal Sets (30\"–34\" D · 42\"–54\" H)",
+      "allocation": "3\"–7\" standoff",
+      "elevation": "36.5\"–37.0\" H",
+      "setup": "Freestanding 37\" counter-height oak tower sits safely below top-load lids and beside pedestals, doubling as a detergent shelf!"
+    },
+    {
+      "tier": "Under Shared Laundry Countertop (36\"–40\" H)",
+      "allocation": "Fits beneath",
+      "elevation": "35.5\"–37.0\" H",
+      "setup": "Dial leveling glides beneath existing counter (or omit H-TOP and bolt H-TRK directly under the shared countertop!)"
+    }
+  ],
+  "cutAlerts": [
+    {
+      "title": "Companion Housing for Project #3 (Pull-Out Twin Drying Rack)",
+      "body": "Designed specifically to garage Project #3's 5-1/4\" × 25-1/2\" × 33-1/2\" folded twin rack with +1-1/8\" clearance per side and zero floor threshold. Flush Oak Front FP1 mounts permanently to Project #3's Left Wing (W-L) with a rare-earth magnet catching Right Wing (W-R)."
+    },
+    {
+      "title": "Never Skip the Adjustable Rear Wall Tether!",
+      "body": "Even though this 9\" oak cabinet is completely freestanding on 4 leveling glides, always clip the steel anti-tip tether to a rear wall stud before docking and unfurling heavy wet laundry on Project #3."
+    }
+  ],
+  "cutList": [
+    {
+      "id": "cut-housing-left",
+      "code": "H-L",
+      "name": "Universal Housing Left Side Panel",
+      "subassembly": "9\" Universal Oak Housing",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 34.75,
+      "h": 26.5,
+      "cutSize": "34-3/4\" H × 26-1/2\" D",
+      "finishedSize": "34-3/4\" H × 26-1/2\" D (vertical grain)",
+      "slice": 1,
+      "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "grain": "horizontal",
+      "notes": "Bottom edge receives 2× threaded leveling glides (0.5\"–1.5\" adjust → 36\"–37\" total height). Edge-band exposed front 34-3/4\" edge."
+    },
+    {
+      "id": "cut-housing-right",
+      "code": "H-R",
+      "name": "Universal Housing Right Side Panel",
+      "subassembly": "9\" Universal Oak Housing",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 34.75,
+      "h": 26.5,
+      "cutSize": "34-3/4\" H × 26-1/2\" D",
+      "finishedSize": "34-3/4\" H × 26-1/2\" D (vertical grain)",
+      "slice": 2,
+      "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "horizontal",
+      "notes": "Cut identically to H-L with locked ACS stop. Install 2× matching leveling glides in bottom edge."
+    },
+    {
+      "id": "cut-front-panel",
+      "code": "FP1",
+      "name": "Flush Vertical-Grain White Oak Front Panel",
+      "subassembly": "Docking Front & Pull",
+      "group": "fronts",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 34.25,
+      "h": 8.75,
+      "cutSize": "34-1/4\" H × 8-3/4\" W",
+      "finishedSize": "34-1/4\" H × 8-3/4\" W (1/8\" perimeter shadow reveal)",
+      "slice": 1,
+      "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "grain": "horizontal",
+      "notes": "Fastens from behind to Left Wing W-L of Project #3 (bottom 3/4\" off floor to clear glides/rugs); right half holds W-R flush via rare-earth magnet. Add brushed aluminum top pull."
+    },
+    {
+      "id": "cut-housing-back",
+      "code": "H-BK",
+      "name": "Housing Full-Height Rear Shear Panel",
+      "subassembly": "9\" Universal Oak Housing",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 34.75,
+      "h": 7.5,
+      "cutSize": "34-3/4\" H × 7-1/2\" W",
+      "finishedSize": "34-3/4\" H × 7-1/2\" W",
+      "slice": 1,
+      "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "grain": "horizontal",
+      "notes": "Mounts flush between H-L & H-R at the rear edge — keeps the entire floor open with zero threshold for Project #3's rolling casters."
+    },
+    {
+      "id": "cut-housing-top",
+      "code": "H-TOP",
+      "name": "Housing Countertop Deck",
+      "subassembly": "9\" Universal Oak Housing",
+      "group": "decks",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 26.5,
+      "h": 9.0,
+      "cutSize": "26-1/2\" D × 9\" W",
+      "finishedSize": "26-1/2\" D × 9\" W (finished 3-sided oak edge)",
+      "slice": 2,
+      "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "horizontal",
+      "notes": "Caps H-L, H-R & H-BK into a sleek freestanding detergent/folding shelf (36\"–37\" adj. H). Edge-band front, left & right edges so it looks finished beside any machine."
+    },
+    {
+      "id": "cut-track-cleat",
+      "code": "H-TRK",
+      "name": "Overhead 24\" Guide Slide Mounting Cleat",
+      "subassembly": "Overhead Quick-Release Guide",
+      "group": "header",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 25.5,
+      "h": 4.0,
+      "cutSize": "25-1/2\" D × 4\" W",
+      "finishedSize": "25-1/2\" D × 4\" W",
+      "slice": 2,
+      "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "none",
+      "notes": "Glued & screwed centered along underside of H-TOP; mounts the flat 24\" ball-bearing guide slide cleanly above Project #3."
+    },
+    {
+      "id": "cut-wall-cleat",
+      "code": "H-CL",
+      "name": "Rear Adjustable Wall-Tether Anchor Cleat",
+      "subassembly": "9\" Universal Oak Housing",
+      "group": "header",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 7.5,
+      "h": 4.0,
+      "cutSize": "7-1/2\" W × 4\" H",
+      "finishedSize": "7-1/2\" W × 4\" H",
+      "slice": 2,
+      "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "none",
+      "notes": "Reinforces top-rear of H-BK for the adjustable steel anti-tip wall tether — anchors cleanly to a stud at ANY 0\"–8\" standoff!"
+    },
+    {
+      "id": "cut-guide-strips",
+      "code": "G1–2",
+      "name": "Floor-Level Bay Alignment Rub Strips (L & R)",
+      "subassembly": "9\" Universal Oak Housing",
+      "group": "shelves",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 2,
+      "w": 24.0,
+      "h": 1.5,
+      "cutSize": "2× 24\" D × 1-1/2\" H",
+      "finishedSize": "2× 24\" D × 1-1/2\" H (w/ slick UHMW tape)",
+      "slice": 2,
+      "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "none",
+      "notes": "Screw flush inside bottom edges of H-L & H-R + line with slick UHMW tape (leaves 6\" clear between rub strips around Project #3's 5-1/4\" folded stack)."
+    }
+  ],
+  "sheets": [
+    {
+      "id": "sheet-oak-34-laundry",
+      "name": "3/4\" Rift-Cut White Oak Plywood (48\" × 96\")",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "width": 96,
+      "height": 48,
+      "kerf": 0.125,
+      "factorySkim": 0,
+      "cutOrderSummary": "Make just 2 clean crosscuts at 34-3/4\" and 69-3/4\" (Slices 1 & 2) — all 9 cabinet & flush front parts come from two compact 34-3/4\" × 48\" panels, leaving a huge 26\" × 48\" (8.7 sq ft!) bonus white oak panel!",
+      "roughSubtitle": "Ask the lumber yard for ONLY 2 rough crosscuts at 35-3/4\" & 71-1/2\" (+1\" trim margin on both slices — fits effortlessly in any SUV or trunk!).",
+      "roughNote": "Only 2 simple crosscuts at the yard: Slice 1 = 35-3/4\" × 48\" (+1\" margin), Slice 2 = 35-3/4\" × 48\" (+1\" margin), Leftover Slice 3 ≈ 24-1/2\" × 48\" (bonus oak ply!). Every slice fits flat in an SUV or hatchback.",
+      "slices": [
+        {
+          "id": 1,
+          "x": 0.0,
+          "w": 34.75,
+          "widthLabel": "34-3/4\"",
+          "instruction": "Rip 26-1/2\" for Left Housing Side (H-L: 34-3/4\" × 26-1/2\"), then rip 8-3/4\" for Flush Oak Front Panel (FP1, trim to 34-1/4\" H), and rip 7-1/2\" for Full-Height Rear Shear Back (H-BK: 34-3/4\" × 7-1/2\")."
+        },
+        {
+          "id": 2,
+          "x": 35.0,
+          "w": 34.75,
+          "widthLabel": "34-3/4\"",
+          "instruction": "Rip 26-1/2\" for Right Housing Side (H-R: 34-3/4\" × 26-1/2\"). From the remaining ~21-3/8\" × 34-3/4\" panel, rip Countertop H-TOP (26-1/2\" × 9\"), Track Cleat H-TRK (25-1/2\" × 4\"), Wall Tether Cleat H-CL (7-1/2\" × 4\"), and Bay Guides G1/G2 (2× 24\" × 1-1/2\")."
+        },
+        {
+          "id": 3,
+          "x": 70.0,
+          "w": 26.0,
+          "widthLabel": "~26\" Spare",
+          "instruction": "Massive 26\" × 48\" (8.7 sq ft) clean rift-cut white oak backup panel — enough for matching laundry shelves or a detergent box!"
+        }
+      ],
+      "roughSlices": [
+        {
+          "label": "Rough Slice 1 (L Side + Front)",
+          "width": 35.75,
+          "trimMargin": 1.0,
+          "roughDim": "35-3/4\" × 48\"",
+          "finalNote": "Final ACS: 34-3/4\" (H-L, FP1, H-BK)"
+        },
+        {
+          "label": "Rough Slice 2 (R Side + Top)",
+          "width": 35.75,
+          "trimMargin": 1.0,
+          "roughDim": "35-3/4\" × 48\"",
+          "finalNote": "Final ACS: 34-3/4\" (H-R, H-TOP, H-TRK)"
+        },
+        {
+          "label": "Leftover Slice 3 (Bonus)",
+          "width": 24.5,
+          "trimMargin": 0,
+          "roughDim": "~24-1/2\" × 48\"",
+          "finalNote": "Uncut spare oak ply panel"
+        }
+      ],
+      "placements": [
+        {
+          "placementId": "HL#0",
+          "cutId": "cut-housing-left",
+          "instanceIndex": 0,
+          "code": "H-L",
+          "name": "Universal Housing Left Side Panel",
+          "shortName": "Left Housing Side",
+          "dimLabel": "34-3/4\" × 26-1/2\"",
+          "group": "sides",
+          "slice": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "w": 34.75,
+          "h": 26.5
+        },
+        {
+          "placementId": "FP1#0",
+          "cutId": "cut-front-panel",
+          "instanceIndex": 0,
+          "code": "FP1",
+          "name": "Flush Vertical-Grain White Oak Front Panel",
+          "shortName": "Flush Oak Front",
+          "dimLabel": "34-1/4\" × 8-3/4\"",
+          "group": "fronts",
+          "slice": 1,
+          "grainMatch": true,
+          "x": 0.0,
+          "y": 26.625,
+          "w": 34.25,
+          "h": 8.75
+        },
+        {
+          "placementId": "HBK#0",
+          "cutId": "cut-housing-back",
+          "instanceIndex": 0,
+          "code": "H-BK",
+          "name": "Housing Full-Height Rear Shear Panel",
+          "shortName": "Rear Shear Back",
+          "dimLabel": "34-3/4\" × 7-1/2\"",
+          "group": "sides",
+          "slice": 1,
+          "x": 0.0,
+          "y": 35.5,
+          "w": 34.75,
+          "h": 7.5
+        },
+        {
+          "placementId": "HR#0",
+          "cutId": "cut-housing-right",
+          "instanceIndex": 0,
+          "code": "H-R",
+          "name": "Universal Housing Right Side Panel",
+          "shortName": "Right Housing Side",
+          "dimLabel": "34-3/4\" × 26-1/2\"",
+          "group": "sides",
+          "slice": 2,
+          "x": 35.0,
+          "y": 0.0,
+          "w": 34.75,
+          "h": 26.5
+        },
+        {
+          "placementId": "HTOP#0",
+          "cutId": "cut-housing-top",
+          "instanceIndex": 0,
+          "code": "H-TOP",
+          "name": "Housing Countertop Deck",
+          "shortName": "Countertop Deck",
+          "dimLabel": "26-1/2\" × 9\"",
+          "group": "decks",
+          "slice": 2,
+          "x": 35.0,
+          "y": 26.625,
+          "w": 26.5,
+          "h": 9.0
+        },
+        {
+          "placementId": "HCL#0",
+          "cutId": "cut-wall-cleat",
+          "instanceIndex": 0,
+          "code": "H-CL",
+          "name": "Rear Adjustable Wall-Tether Anchor Cleat",
+          "shortName": "Tether Cleat",
+          "dimLabel": "7-1/2\" × 4\"",
+          "group": "header",
+          "slice": 2,
+          "x": 61.625,
+          "y": 26.625,
+          "w": 7.5,
+          "h": 4.0
+        },
+        {
+          "placementId": "HTRK#0",
+          "cutId": "cut-track-cleat",
+          "instanceIndex": 0,
+          "code": "H-TRK",
+          "name": "Overhead 24\" Guide Slide Mounting Cleat",
+          "shortName": "Track Cleat",
+          "dimLabel": "25-1/2\" × 4\"",
+          "group": "header",
+          "slice": 2,
+          "x": 35.0,
+          "y": 35.75,
+          "w": 25.5,
+          "h": 4.0
+        },
+        {
+          "placementId": "G1#0",
+          "cutId": "cut-guide-strips",
+          "instanceIndex": 0,
+          "code": "G1",
+          "name": "Left Bay Alignment Guide Strip",
+          "shortName": "Guide L",
+          "dimLabel": "24\" × 1-1/2\"",
+          "group": "shelves",
+          "slice": 2,
+          "x": 35.0,
+          "y": 39.875,
+          "w": 24.0,
+          "h": 1.5
+        },
+        {
+          "placementId": "G2#0",
+          "cutId": "cut-guide-strips",
+          "instanceIndex": 1,
+          "code": "G2",
+          "name": "Right Bay Alignment Guide Strip",
+          "shortName": "Guide R",
+          "dimLabel": "24\" × 1-1/2\"",
+          "group": "shelves",
+          "slice": 2,
+          "x": 35.0,
+          "y": 41.5,
+          "w": 24.0,
+          "h": 1.5
+        }
+      ],
+      "offcuts": [
+        {
+          "label": "Spare White Oak Panel",
+          "slice": 3,
+          "x": 70.0,
+          "y": 0.0,
+          "w": 26.0,
+          "h": 48.0
+        }
+      ]
+    }
+  ],
+  "shoppingList": [
+    {
+      "id": "shop-cab-ply-34",
+      "category": "Sheet Goods & Edging",
+      "name": "3/4\" Rift-Cut White Oak Plywood (4' × 8') + 7/8\" Oak Veneer Tape",
+      "qty": "1 sheet + 1 roll (25 ft) tape",
+      "spec": "Veneer core · straight grain",
+      "estCost": 160,
+      "notes": "Yields all 9 cabinet + flush front parts with 8.7 sq ft of clean white oak ply left over! Iron-on oak veneer tape finishes all exposed edges."
+    },
+    {
+      "id": "shop-cab-top-slide",
+      "category": "Docking & Universal Hardware",
+      "name": "24\" Heavy-Duty Ball-Bearing Slide + 1\" Slotted Quick-Release Clevis Pin",
+      "qty": "1 slide + steel L-bracket + 1/4\" SS clevis pin",
+      "spec": "Mounted flat overhead under H-TRK · 1\" vertical-slip slot",
+      "estCost": 32,
+      "notes": "Links overhead track to Project #3's Rear Spine SP1 while keeping 100% of load on floor casters; pop 1 pin to roll Project #3 anywhere!"
+    },
+    {
+      "id": "shop-cab-glides-tether",
+      "category": "Docking & Universal Hardware",
+      "name": "4× Heavy-Duty Threaded Leveling Glides + Adjustable Steel Wall Tether",
+      "qty": "4 glides (3/8\"-16) + 1 steel cable/strap anti-tip kit",
+      "spec": "0.5\"–1.5\" height adjust (36\"–37\" H) · 0\"–8\" wall standoff",
+      "estCost": 26,
+      "notes": "Makes the 9\" cabinet 100% machine-agnostic: levels on uneven floors and anchors cleanly to a stud behind shallow or deep machines."
+    },
+    {
+      "id": "shop-cab-pull-uhmw",
+      "category": "Docking & Universal Hardware",
+      "name": "Brushed Aluminum Edge Pull + Rare-Earth Catch Magnet + UHMW Slick Tape",
+      "qty": "1 pull (4\"–6\") + 1/2\" cup magnet + 1\" UHMW tape",
+      "spec": "Top edge finger pull for FP1 + low-friction bay rub strips",
+      "estCost": 24,
+      "notes": "Magnet catches Project #3's Right Wing W-R flush behind FP1; UHMW tape lines alignment strips G1/G2."
+    },
+    {
+      "id": "shop-cab-finish",
+      "category": "Fasteners & Finishing",
+      "name": "1-1/4\" Pocket & Cabinet Screws, Wood Glue & Matte Hardwax Oil",
+      "qty": "Fasteners + glue + finish (shared w/ Project #3)",
+      "spec": "Matches Project #3 white oak matte tone",
+      "estCost": 18,
+      "notes": "If already buying finish for Project #3, reuse the same Rubio/Osmo or matte waterborne poly so cabinet and rack match identically!"
+    }
+  ],
+  "transportChecklist": [
+    {
+      "id": "tr-cab-cargo",
+      "title": "Verify 36\" × 49\" cargo bay (SUV / hatchback)",
+      "detail": "Only 2 rough panel-saw crosscuts yield two compact 35-3/4\" × 48\" panels + one 24-1/2\" × 48\" spare — stacks flat in almost any vehicle.",
+      "tag": "Vehicle fit"
+    },
+    {
+      "id": "tr-cab-cuts",
+      "title": "Ask lumber yard for ONLY 2 rough crosscuts",
+      "detail": "Cut 1 at 35-3/4\", Cut 2 at 71-1/2\" (+1\" safety trim margin on both main panels).",
+      "tag": "At yard"
+    },
+    {
+      "id": "tr-cab-blanket",
+      "title": "Pack moving blanket & tie-down straps",
+      "detail": "Stack slices good oak face-to-face to protect thin veneer on the drive home, then acclimate flat indoors 24–48 hrs.",
+      "tag": "Protection"
+    }
+  ],
+  "transportNotes": [
+    {
+      "title": "Super Easy 2-Cut Sheet Breakdown",
+      "badge": "Max 35-3/4\" × 48\"",
+      "body": "Two simple panel-saw crosscuts at 35-3/4\" and 71-1/2\" turn the 4'×8' oak sheet into two compact 35-3/4\" × 48\" slices plus a huge 24-1/2\" × 48\" bonus sheet — fits flat in virtually any SUV or hatchback."
+    }
+  ],
+  "suppliers": [
+    {
+      "name": "Peach State Lumber Products Inc",
+      "rating": "4.7 ★",
+      "location": "Kennesaw, GA",
+      "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8–11:30 AM (Closed Sun)",
+      "notes": "Stocks 3/4\" rift-cut white oak plywood and pre-glued oak edge banding."
+    },
+    {
+      "name": "Georgia Hardwoods",
+      "rating": "4.5 ★",
+      "location": "Buford, GA",
+      "hours": "Mon–Fri 8 AM–5 PM · Sat 8:30 AM–1 PM (Closed Sun)",
+      "notes": "Veneer-core white oak plywood sheets."
+    },
+    {
+      "name": "Suwanee Lumber Co Inc",
+      "rating": "4.4 ★",
+      "location": "Suwanee, GA",
+      "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8 AM–1 PM (Closed Sun)",
+      "notes": "Call ahead to confirm rift-cut sheet availability."
+    }
+  ],
+  "tools": [
+    { "id": "tool-cab-acs", "name": "Kreg ACS Track Saw" },
+    { "id": "tool-cab-pocket", "name": "Pocket-Hole Jig (3/4\" setting)" },
+    { "id": "tool-cab-drill", "name": "Drill / Driver + Countersink" },
+    { "id": "tool-cab-iron", "name": "Household Iron (Oak Veneer Tape)" },
+    { "id": "tool-cab-stud", "name": "Stud Finder + 4' Level" }
+  ],
+  "phases": [
+    {
+      "id": "phase-cb1",
+      "title": "Gap Check & 2-Slice Kreg ACS Breakdown",
+      "summary": "Verify >= 9-1/2\" gap, cut all 9 oak ply parts cleanly, and edge-band exposed fronts",
+      "steps": [
+        {
+          "id": "step-cb1-gap",
+          "title": "Confirm >= 9-1/2\" Gap Width & Locate Rear Wall Stud",
+          "body": "Confirm at least 9-1/2\" clear width between washer & dryer (1/4\" anti-vibration breathing gap per side) and mark a rear wall stud behind the gap for the adjustable 0\"–8\" anti-tip tether.",
+          "measurements": ["Housing = 9.0\" W × 36\"–37\" Adj. H × 26-1/2\" D", "Min gap = 9-1/2\""]
+        },
+        {
+          "id": "step-cb1-cuts",
+          "title": "Break Down Slices 1 & 2 (9 Parts) & Apply Oak Edge Banding",
+          "body": "Trim Slices 1 & 2 to 34-3/4\" width on Kreg ACS. Cut H-L & H-R identically (34-3/4\" × 26-1/2\"), Flush Oak Front FP1 (34-1/4\" × 8-3/4\"), Rear Shear Back H-BK (34-3/4\" × 7-1/2\"), Countertop H-TOP (26-1/2\" × 9\"), Track Cleat H-TRK (25-1/2\" × 4\"), Wall Tether Cleat H-CL (7-1/2\" × 4\"), and Bay Guides G1/G2 (2× 24\" × 1-1/2\"). Iron on 7/8\" white oak veneer banding along exposed front edges and all 3 visible edges of H-TOP.",
+          "measurements": ["H-L & H-R: 34-3/4\" × 26-1/2\"", "Interior clear width = 7-1/2\" exact"]
+        }
+      ]
+    },
+    {
+      "id": "phase-cb2",
+      "title": "Open-Floor Cabinet Assembly, Glides & Overhead Slide",
+      "summary": "Build dead-square zero-threshold housing, install leveling glides, and bolt 24\" ceiling slide",
+      "steps": [
+        {
+          "id": "step-cb2-glides",
+          "title": "Install 4× Threaded Leveling Glides in H-L & H-R Bottom Edges",
+          "body": "Drill centered bores into the bottom edges of H-L and H-R (3\" from front & back), seat threaded inserts/T-nuts, and thread in 4× heavy-duty leveling glides (set initially to 1/2\" lift = 36.0\" total cabinet height).",
+          "measurements": ["36.0\"–37.0\" adjustable height"]
+        },
+        {
+          "id": "step-cb2-box",
+          "title": "Assemble Housing Box, Track Cleat H-TRK, 24\" Slide & Guides G1/G2",
+          "body": "Glue & screw H-BK flush between H-L & H-R at the rear edge (keeping floor 100% open!). Mount Wall Tether Cleat H-CL inside top-rear, cap with Countertop H-TOP (or skip H-TOP if tucking under a shared laundry counter), and glue/screw Track Cleat H-TRK dead-center underneath H-TOP. Bolt the 24\" heavy-duty ball-bearing slide flat onto H-TRK, fasten Guide Strips G1/G2 inside bottom edges, apply slick UHMW tape, and finish all visible oak surfaces to match Project #3!",
+          "measurements": ["Exact 7-1/2\" clear width front & back", "6\" clear between UHMW guide strips"]
+        }
+      ]
+    },
+    {
+      "id": "phase-cb3",
+      "title": "Universal Placement, Wall Tether & Docking Project #3",
+      "summary": "Level cabinet between any machines, clip rear tether, mount FP1 & pin Project #3 to guide slide",
+      "steps": [
+        {
+          "id": "step-cb3-place",
+          "title": "Slide Into Gap, Dial Leveling Glides & Clip Adjustable Wall Tether",
+          "body": "Position the 9\" oak cabinet between your washer & dryer (flush with shallow 27\" fronts OR pulled forward up to 8\" flush with deep 34\" fronts!), level dead plumb with the 4 glides, and anchor the adjustable steel anti-tip tether between Wall Cleat H-CL and a rear wall stud.",
+          "measurements": ["0\"–8\" adjustable wall standoff", "1/4\" anti-vibration gap beside machines"],
+          "warning": "Always clip the steel anti-tip tether snug before docking and unfurling Project #3."
+        },
+        {
+          "id": "step-cb3-dock",
+          "title": "Attach Flush Front FP1 to Project #3 & Pin Spine SP1 to 24\" Slide",
+          "body": "Center Flush Oak Front FP1 (8-3/4\" × 34-1/4\") across the folded front of Project #3 (bottom 3/4\" off floor) and screw permanently from behind into Left Wing W-L only; recess a 1/2\" rare-earth magnet on the back-right of FP1 catching Right Wing W-R, and screw the brushed aluminum top pull to FP1. Roll Project #3 to the bay opening and drop the 1/4\" stainless quick-release clevis pin through the 1\" vertical-slip L-bracket linking the 24\" ceiling slide to Rear Spine SP1!",
+          "measurements": ["1/8\" flush reveal around FP1", "Pop 1 clevis pin anytime to roll Project #3 freely!"]
+        }
+      ]
+    }
+  ],
+  "operationalNotes": [
+    "Built to outlast multiple sets of washers & dryers: unclip the rear steel tether, slide into any new 9-1/2\"+ gap, re-level the 4 glides (36\"–37\" H), and re-clip!",
+    "Keep at least 1/4\" breathing space beside the washer so heavy spin-cycle vibration never rattles the oak cabinet.",
+    "Pop the single 1/4\" quick-release clevis pin at the top of Rear Spine SP1 anytime you want to undock Project #3 and roll it to another room or patio."
+  ]
+}

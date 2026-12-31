@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2.8">
+  <link rel="stylesheet" href="styles.css?v=2.9">
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -180,7 +180,8 @@
         <!-- Component Renderings Gallery -->
         <div id="component-renders-container" class="renders-wrap"></div>
 
-        <!-- 2D Sheet Cut-Layout Section -->
+        <!-- 2D Sheet Cut-Layout Section (hidden automatically on non-sheet projects) -->
+        <div id="sheet-map-section">
         <div id="sheet-map-anchor" class="section-divider-head">
           <h2 class="section-divider-title">2D Plywood Sheet Cut Map</h2>
           <span class="section-divider-sub">Exact kerf-adjusted layout · tap any piece to mark cut</span>
@@ -238,6 +239,7 @@
 
         <!-- Sheet Utilization Metrics -->
         <div id="sheet-metrics" class="metrics-strip"></div>
+        </div>
       </section>
 
       <!-- TAB 3: SHOPPING LIST -->
@@ -349,8 +351,8 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="cut-visualizer.js?v=2.8"></script>
-  <script src="assembly-blueprints.js?v=2.8"></script>
-  <script src="app.js?v=2.8"></script>
+  <script src="cut-visualizer.js?v=2.9"></script>
+  <script src="assembly-blueprints.js?v=2.9"></script>
+  <script src="app.js?v=2.9"></script>
 </body>
 </html>

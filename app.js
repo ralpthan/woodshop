@@ -744,11 +744,13 @@
     renderComponentRenders();
 
     const sheet = getActiveSheet();
+    const sheetSection = $('sheet-map-section');
     const stage = $('sheet-svg-stage');
     stage.classList.toggle('is-fit', sheetFit);
 
+    if (sheetSection) sheetSection.hidden = !sheet;
     if (!sheet) {
-      stage.innerHTML = '<div class="empty-state">This project does not include a plywood sheet layout.</div>';
+      stage.innerHTML = '';
       return;
     }
 

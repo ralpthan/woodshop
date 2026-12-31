@@ -755,22 +755,14 @@
           explode: [9.0, 0.0, 2.6],
           labelPos: [608, 306],
           joinery: 'Mortised on outer faces across the horizontal seam; stainless slide barrel lock-bolts lock flipped-up wings dead rigid vertically.'
-        },
-        {
-          id: 'FP1', cutId: 'cut-front-panel', code: 'FP1', name: 'Flush Rift-Oak Front Panel',
-          dim: '34-1/4" H × 8-3/4" W × 3/4"', palette: 'front', translucent: true,
-          box: [0.125, 27.5, 0.5, 9.75, 0.75, 36.75],
-          explode: [0.0, 12.0, -1.0],
-          labelPos: [242, 514],
-          joinery: 'Screwed permanently from behind to W-L (3/4\" off floor); overlaps W-R with a rare-earth magnet catch for a single seamless oak face.'
         }
       ]
     },
 
     'render-rack-hinge': {
-      title: 'Flip-Up Joint, Rod Socket & Quick-Release Ceiling Guide Cutaway',
-      subtitle: 'Macro woodworking cutaway · 5/4 (1") oak stiles · 1/2" blind rod sockets · 1" vertical-slip quick-release pin',
-      viewHint: 'MACRO JOINT CUTAWAY · LOCKING FLIP-UP SEAM & QUICK-RELEASE GUIDE',
+      title: 'Flip-Up Joint, Rod Socket & Optional Ceiling Guide Cutaway',
+      subtitle: 'Macro woodworking cutaway · 5/4 (1") oak stiles · 1/2" blind rod sockets · 180° SS hinge + barrel lock',
+      viewHint: 'MACRO JOINT CUTAWAY · LOCKING FLIP-UP SEAM & ROD SOCKETS',
       viewBox: { w: 720, h: 480 },
       scale: 16.0,
       origin: { x: 346, y: 268 },
@@ -840,12 +832,12 @@
           joinery: 'Mounted on front & rear stile edges across the fold seam; slide up to lock the 58" upper wing dead rigid vertically.'
         },
         {
-          id: 'GLIDE', cutId: 'cut-track-cleat', code: 'PIN-SL', name: '24" Overhead Slide + Quick-Release Clevis Pin',
-          dim: 'Flat-mounted under H-TRK · 1" vertical slip', palette: 'post',
+          id: 'GLIDE', cutId: null, code: 'DOCK', name: 'Optional Overhead Dock (Project #4 Ref)',
+          dim: 'Quick-release clevis pin · 1" slip', palette: 'paper', ghost: true,
           box: [4.5, -2.5, 9.0, 2.0, 11.0, 0.75],
           explode: [3.5, -2.0, 3.0],
           labelPos: [338, 62],
-          joinery: '1" vertical-slip slot adapts to any 36"–37" leveling-foot height; pull 1 stainless clevis pin to roll the twin rack anywhere!'
+          joinery: 'Optional docking point for Project #4 (9" Universal Laundry Bay Cabinet): drop 1 stainless clevis pin to tether, or leave unpinned to roll solo!'
         }
       ]
     },
@@ -896,7 +888,7 @@
           box: [0.75, 1.5, 0.0, 0.75, 26.0, 1.5],
           explode: [-6.5, 0.0, -2.5],
           labelPos: [94, 412],
-          joinery: 'Screwed flush inside bottom-left edge + lined with slick UHMW tape to gently center the 5-1/4" folded stack.'
+          joinery: 'Screwed flush inside bottom-left edge + lined with slick UHMW tape to gently center Project #3\'s 5-1/4" folded stack.'
         },
         {
           id: 'G2', cutId: 'cut-guide-strips', code: 'G2', name: 'Right Bay Alignment Guide Strip',
@@ -907,12 +899,12 @@
           joinery: 'Matches G1 along inside bottom-right edge; keeps casters & folded upper wings centered with +1-1/8" side clearance.'
         },
         {
-          id: 'CART', cutId: 'cut-wing-stiles', code: 'STACK', name: 'Folded 5-1/4" Twin-Wing Cart (Ref)',
+          id: 'CART', cutId: null, code: 'RACK', name: 'Project #3: Pull-Out Twin Drying Rack (Ref)',
           dim: '5-1/4" W × 25-1/2" D × 33-1/2" H', palette: 'paper', ghost: true,
           box: [2.375, 1.25, 0.0, 5.25, 26.75, 35.75],
           explode: [0.0, 6.0, 0.0],
           labelPos: [588, 250],
-          joinery: 'All 4 folding oak wings + 14× 21" aluminum rods nest to just 5-1/4" wide inside the 7-1/2" clear bay!'
+          joinery: 'Companion Project #3 rolls directly onto the open laundry floor inside this 7-1/2" clear bay and pins to the 24" overhead guide!'
         },
         {
           id: 'H-TRK', cutId: 'cut-track-cleat', code: 'H-TRK', name: 'Overhead 24" Slide Mount Cleat',
@@ -936,7 +928,7 @@
           box: [0.125, 28.25, 0.5, 9.75, 0.75, 36.75],
           explode: [0.0, 14.0, 0.0],
           labelPos: [178, 464],
-          joinery: 'Conceals the folded rack flush between ANY washer & dryer behind a clean 1/8" shadow reveal and top brushed aluminum finger pull.'
+          joinery: 'Screws from behind onto Left Wing W-L of Project #3 with a rare-earth catch magnet holding W-R flush behind a clean 1/8" shadow reveal.'
         }
       ]
     }
