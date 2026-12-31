@@ -718,19 +718,24 @@
       svg.appendChild(g);
     });
 
-    // Clean summary annotation below Slice 3 for the 4 thin 1/2" runner skirts
-    const hasThinSkirts = placements.some((p) => p.h <= 0.6 && p.slice === 3);
-    if (hasThinSkirts && (activeSlice === 'all' || String(activeSlice) === '3')) {
-      svg.appendChild(el('text', {
-        x: 62.25,
-        y: 47.45,
-        'text-anchor': 'middle',
-        fill: '#5E5346',
-        'font-size': '0.92',
-        'font-weight': '600',
-        'font-family': 'IBM Plex Mono, monospace',
-        'pointer-events': 'none',
-      }, '4× 1/2"×24" Skirts (T2a/b, M2a/b)'));
+    // Clean summary annotation below whichever slice holds the thin 1/2" runner skirts
+    const thinSkirts = placements.filter((p) => p.h <= 0.6);
+    if (thinSkirts.length) {
+      const skirtSliceId = thinSkirts[0].slice;
+      const slObj = (sheet.slices || []).find((s) => String(s.id) === String(skirtSliceId));
+      if (slObj && (activeSlice === 'all' || String(activeSlice) === String(skirtSliceId))) {
+        const maxSkirtY = Math.max(...thinSkirts.map((p) => p.y + p.h));
+        svg.appendChild(el('text', {
+          x: slObj.x + slObj.w / 2,
+          y: Math.min(H - 0.6, maxSkirtY + 1.7),
+          'text-anchor': 'middle',
+          fill: '#5E5346',
+          'font-size': '0.95',
+          'font-weight': '600',
+          'font-family': 'IBM Plex Mono, monospace',
+          'pointer-events': 'none',
+        }, `${thinSkirts.length}× 1/2"×24" Skirts (${thinSkirts.map((p) => p.code).join(', ')})`));
+      }
     }
 
     container.innerHTML = '';

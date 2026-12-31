@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'woodshop-shell-v3';
+const SHELL_CACHE = 'woodshop-shell-v4';
 const DATA_CACHE = 'woodshop-data-v1';
 
 const SHELL_ASSETS = [

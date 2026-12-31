@@ -1,11 +1,11 @@
 {
   "id": "printer-cabinet",
   "title": "Printer Cabinet",
-  "subtitle": "3-Tier Inset White Oak Sleds & 13×19\" Photo Paper Drawer — Zero-Rabbet 1-Sheet Kreg ACS Build",
-  "revision": "v1.2",
+  "subtitle": "2-Drawer White Oak Sleds — Combined PRO-200 + Hidden 13×19\" Photo Paper Stand (1-Sheet Kreg ACS)",
+  "revision": "v2.0",
   "updatedAt": "2026-12-31",
   "sourceUrl": "https://share.gemini.google/Utphh9X09fRy",
-  "budgetNote": "Est. retail baseline (~$140 ply + slides/edging/supplies); tap any price to log receipts",
+  "budgetNote": "2-drawer layout drops 1 pair of slides (saves ~$75); tap any price pill to log actual receipts",
   "specs": [
     {
       "label": "Face-Frame Opening",
@@ -15,82 +15,76 @@
     {
       "label": "Interior Cavity",
       "value": "26.0\" W (1/2\" overhang/side)",
-      "note": "Shim 6× 1/2\" spacer cleats flush behind stiles"
+      "note": "Shim 4× 1/2\" spacer cleats flush behind stiles (2 tiers)"
     },
     {
-      "label": "Target Slides",
+      "label": "Slides (2 Pairs)",
       "value": "Salice Progressa+ 19mm (24\")",
-      "note": "SKW = 23-1/8\" inside · 24-5/8\" outside w/ 3/4\" walls"
+      "note": "170 lb rating · SKW = 23-1/8\" inside · 24-5/8\" outside"
     },
     {
       "label": "Primary Sheet",
       "value": "1× 48\" × 96\" · 3/4\" Rift White Oak",
-      "note": "Zero rabbets, zero dadoes — 100% straight Kreg ACS cuts"
+      "note": "19 straight Kreg ACS cuts · zero rabbets, zero dadoes"
     },
     {
-      "label": "Front Reveals",
-      "value": "1/8\" sides · 1/4\" vertical gaps",
-      "note": "Inset fronts: 24-3/4\" W after 1/8\" oak edging"
+      "label": "Front Reveals (2 Tiers)",
+      "value": "1/8\" sides · three 1/4\" vertical gaps",
+      "note": "18-1/2\" Top + 15-1/2\" Bottom + 0.75\" reveals = 34.75\""
     },
     {
-      "label": "Printer Orientation",
-      "value": "Both rotated 90° facing RIGHT",
-      "note": "Open right sled sides — eliminates flip-down fronts"
+      "label": "Hidden Paper Stand",
+      "value": "4-1/4\" H × 20-1/2\" W × 16-3/4\" D",
+      "note": "Open right cubby under PRO-200 bridge + 6-1/4\" left cable/ink bay"
     }
   ],
   "tierStack": [
     {
-      "tier": "Top — Canon PIXMA PRO-200 (32 lb)",
-      "allocation": "13.25\"",
-      "elevation": "26.25\" → 39.50\"",
-      "setup": "3/4\" sled + 7.90\" printer · 4.60\" clearance above · 25-1/2\" deck overhangs 1-1/2\" behind 24\" slide"
+      "tier": "Top — Canon PRO-200 + Hidden 13×19\" Paper Stand (~64 lb loaded)",
+      "allocation": "18.50\"",
+      "elevation": "21.00\" → 39.50\"",
+      "setup": "0.75\" deck + 4.25\" photo paper cubby (3–4 flat boxes) + 0.75\" printer bridge + 7.90\" PRO-200 · 4.85\" headroom"
     },
     {
-      "tier": "Middle — Brother HL-2280DW (22.7 lb)",
+      "tier": "Bottom — Brother HL-2280DW Sled (~35 lb loaded)",
       "allocation": "15.50\"",
-      "elevation": "10.50\" → 26.00\"",
-      "setup": "3/4\" sled + 10.60\" printer · 4.15\" clearance above · ~8\" behind printer for sideways letter paper"
-    },
-    {
-      "tier": "Bottom — 13\"×19\" Photo Paper Drawer",
-      "allocation": "5.00\"",
-      "elevation": "5.25\" → 10.25\"",
-      "setup": "4-sided box (~4.25\" usable inside height) · fits 3–4 flat 13.5\"×19.5\" photo paper boxes"
+      "elevation": "5.25\" → 20.75\"",
+      "setup": "0.75\" deck + 10.60\" Brother printer · 4.15\" headroom · ~8\" open rear shelf for sideways 8.5\"×11\" letter paper"
     }
   ],
   "cutAlerts": [
     {
       "title": "Slide-Width Tolerance Check",
-      "body": "Cut list is sized for Salice Progressa+ 19 mm (3/4\") Push-to-Open 24\" slides (SKW = 23-1/8\", outside = 24-5/8\"). If ordering Grass DynaPro 3D 19 (24\") instead, trim 3/32\" off all 23-1/8\" and 24-5/8\" widths (SKW = 23-1/32\")."
+      "body": "Sized for 2 pairs of Salice Progressa+ 19 mm (3/4\") Push-to-Open 24\" slides (SKW = 23-1/8\", outside = 24-5/8\"). If switching to Grass DynaPro 3D 19 (24\"), trim 3/32\" off all 23-1/8\" and 24-5/8\" widths."
     },
     {
-      "title": "Grain-Match Rule",
-      "body": "Inspect the 4'×8' white oak sheet before crosscutting so your calmest straight-grain section lands on Slice 3 (Drawer Fronts). Keep Slice 3 intact until you rip all 3 fronts sequentially."
+      "title": "Grain-Match & Rough-Cut Fit",
+      "body": "Both tall drawer fronts (F1: 18-1/4\" + F2: 15-1/4\") cut sequentially from Slice 3 for continuous horizontal grain. The 17-1/2\" wide printer bridge (T6) fits cleanly inside the ~18-1/2\" rough transport leftover Slice 4 with a full +1\" trim margin."
     }
   ],
   "cutList": [
     {
       "id": "cut-front-top",
       "code": "F1",
-      "name": "Top Drawer Front Core (PRO-200)",
+      "name": "Top Drawer Front Core (PRO-200 + Paper Stand)",
       "subassembly": "Drawer Fronts",
       "group": "fronts",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 24.5,
-      "h": 13.0,
-      "cutSize": "13\" H × 24-1/2\" W",
-      "finishedSize": "13-1/4\" H × 24-3/4\" W (after 1/8\" strips)",
+      "h": 18.25,
+      "cutSize": "18-1/4\" H × 24-1/2\" W",
+      "finishedSize": "18-1/2\" H × 24-3/4\" W (after 1/8\" strips)",
       "slice": 3,
-      "sliceTitle": "24-1/2\" × 48\" (Fronts & Tall Walls)",
+      "sliceTitle": "24-1/2\" × 48\" (Grain-Matched Fronts & Posts)",
       "grain": "horizontal",
-      "notes": "Rip 1st from Slice 3. Label top edge & order in pencil immediately for continuous grain match."
+      "notes": "Rip 1st from Slice 3 with blue tape on cut line. Hides both the PRO-200 and the 4-1/4\" photo paper cubby underneath."
     },
     {
       "id": "cut-front-mid",
       "code": "F2",
-      "name": "Middle Drawer Front Core (Brother)",
+      "name": "Bottom Drawer Front Core (Brother Sled)",
       "subassembly": "Drawer Fronts",
       "group": "fronts",
       "material": "3/4\" Rift-Cut White Oak Ply",
@@ -101,33 +95,15 @@
       "cutSize": "15-1/4\" H × 24-1/2\" W",
       "finishedSize": "15-1/2\" H × 24-3/4\" W (after 1/8\" strips)",
       "slice": 3,
-      "sliceTitle": "24-1/2\" × 48\" (Fronts & Tall Walls)",
+      "sliceTitle": "24-1/2\" × 48\" (Grain-Matched Fronts & Posts)",
       "grain": "horizontal",
-      "notes": "Rip 2nd directly below F1 from Slice 3 with track fence locked; tape cut line to prevent veneer tear-out."
-    },
-    {
-      "id": "cut-front-bot",
-      "code": "F3",
-      "name": "Bottom Drawer Front Core (Paper)",
-      "subassembly": "Drawer Fronts",
-      "group": "fronts",
-      "material": "3/4\" Rift-Cut White Oak Ply",
-      "thickness": "3/4\"",
-      "qty": 1,
-      "w": 24.5,
-      "h": 4.75,
-      "cutSize": "4-3/4\" H × 24-1/2\" W",
-      "finishedSize": "5\" H × 24-3/4\" W (after 1/8\" strips)",
-      "slice": 3,
-      "sliceTitle": "24-1/2\" × 48\" (Fronts & Tall Walls)",
-      "grain": "horizontal",
-      "notes": "Rip 3rd directly below F2 from Slice 3 to finish the continuous waterfall grain sequence."
+      "notes": "Rip 2nd directly below F1 from Slice 3 with fence locked; pencil-label top edges immediately for waterfall grain match."
     },
     {
       "id": "cut-top-deck",
       "code": "T1",
-      "name": "PRO-200 Bottom Deck",
-      "subassembly": "Top Sled (PRO-200)",
+      "name": "PRO-200 Lower Sled Deck (Paper Cubby Floor)",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
       "group": "top",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
@@ -137,15 +113,33 @@
       "cutSize": "24-1/2\" W × 25-1/2\" D",
       "finishedSize": "24-5/8\" W × 25-1/2\" D (w/ 1/8\" right strip)",
       "slice": 1,
-      "sliceTitle": "25-1/2\" × 48\" (PRO-200 Deck & Paper Floor)",
+      "sliceTitle": "25-1/2\" × 48\" (PRO-200 Lower Deck & Cubby Walls)",
       "grain": "none",
-      "notes": "Overhangs 1-1/2\" past rear of 24\" slide to support 25.2\" Canon PRO-200. Apply 1/8\" oak strip on exposed right edge."
+      "notes": "Main sled base riding on Salice slides; overhangs 1-1/2\" behind 24\" slide. Apply 1/8\" solid oak strip on exposed right edge."
+    },
+    {
+      "id": "cut-top-bridge",
+      "code": "T6",
+      "name": "PRO-200 Upper Printer Bridge Shelf",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
+      "group": "top",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 17.5,
+      "h": 25.5,
+      "cutSize": "17-1/2\" W × 25-1/2\" D",
+      "finishedSize": "17-5/8\" W × 25-1/2\" D (w/ 1/8\" right strip)",
+      "slice": 4,
+      "sliceTitle": "~21-3/8\" × 48\" (Printer Bridge & Backup Stock)",
+      "grain": "none",
+      "notes": "Sits directly ON TOP of T5a, T4, T8, and T7a/b (100% wood-to-wood bearing for 32 lb PRO-200). Full 25-1/2\" unobstructed depth; leaves 6-1/4\" open cable/ink bay on left."
     },
     {
       "id": "cut-top-skirts",
       "code": "T2",
       "name": "PRO-200 Under-Deck Runner Skirts",
-      "subassembly": "Top Sled (PRO-200)",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
       "group": "top",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
@@ -153,67 +147,118 @@
       "w": 24.0,
       "h": 0.5,
       "cutSize": "1/2\" H × 3/4\" W × 24\" D",
-      "slice": 3,
-      "sliceTitle": "24-1/2\" × 48\" (Fronts & Tall Walls)",
+      "slice": 2,
+      "sliceTitle": "24\" × 48\" (Brother Sled & Runner Skirts)",
       "grain": "none",
-      "notes": "Straight rip using sacrificial push strip / zero-clearance support on ACS. Glue + countersunk screws flush under left & right deck edges (SKW = 23-1/8\" between)."
+      "notes": "Rip carefully with zero-clearance push strip. Glue + countersunk screws flush under left & right edges of T1 (SKW = 23-1/8\" between)."
     },
     {
       "id": "cut-top-left-wall",
       "code": "T3",
-      "name": "PRO-200 Left Structural Wall",
-      "subassembly": "Top Sled (PRO-200)",
+      "name": "PRO-200 Full-Height Left Structural Wall",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
       "group": "top",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
       "qty": 1,
-      "w": 4.25,
-      "h": 24.0,
-      "cutSize": "4-1/4\" H × 24\" D",
-      "slice": 4,
-      "sliceTitle": "~21-3/8\" × 48\" (Side Walls & Backup Stock)",
+      "w": 25.5,
+      "h": 8.5,
+      "cutSize": "8-1/2\" H × 25-1/2\" D",
+      "slice": 1,
+      "sliceTitle": "25-1/2\" × 48\" (PRO-200 Lower Deck & Cubby Walls)",
       "grain": "none",
-      "notes": "Sits on top of deck (left wall side). Glue + 90° countersunk screws up from underneath."
+      "notes": "Continuous wall along far-left edge of T1; frames the 6-1/4\" left cable/ink bay and stiffens the tall 18-1/2\" oak front via pocket holes into T5a & T5b."
     },
     {
       "id": "cut-top-back-wall",
       "code": "T4",
-      "name": "PRO-200 Back Wall",
-      "subassembly": "Top Sled (PRO-200)",
+      "name": "PRO-200 Lower Cubby Back Wall",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
       "group": "top",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
       "qty": 1,
-      "w": 4.25,
-      "h": 23.125,
-      "cutSize": "4-1/4\" H × 23-1/8\" W",
-      "slice": 2,
-      "sliceTitle": "24\" × 48\" (Brother Deck & 23-1/8\" Walls)",
+      "w": 23.75,
+      "h": 4.25,
+      "cutSize": "4-1/4\" H × 23-3/4\" W",
+      "slice": 1,
+      "sliceTitle": "25-1/2\" × 48\" (PRO-200 Lower Deck & Cubby Walls)",
       "grain": "none",
-      "notes": "Sits on top of deck. Cut a 2\" × 2\" notch at left corner for power cord clearance."
+      "notes": "Sits flush at rear of T1 from T3 to right edge; supports back of bridge T6. Cut a 2\" × 2\" cord notch at bottom-left corner."
     },
     {
       "id": "cut-top-front-sub",
-      "code": "T5",
-      "name": "PRO-200 Front Sub-Panel",
-      "subassembly": "Top Sled (PRO-200)",
+      "code": "T5a",
+      "name": "PRO-200 Lower Front Cubby Wall",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
       "group": "top",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
       "qty": 1,
-      "w": 4.25,
-      "h": 23.125,
-      "cutSize": "4-1/4\" H × 23-1/8\" W",
-      "slice": 2,
-      "sliceTitle": "24\" × 48\" (Brother Deck & 23-1/8\" Walls)",
+      "w": 23.75,
+      "h": 4.25,
+      "cutSize": "4-1/4\" H × 23-3/4\" W",
+      "slice": 1,
+      "sliceTitle": "25-1/2\" × 48\" (PRO-200 Lower Deck & Cubby Walls)",
       "grain": "none",
-      "notes": "Sits on top of deck behind F1 oak front. Pocket-hole to T3/T4 corners; mount oak front with 1-1/4\" pan-head screws."
+      "notes": "Sits flush at front of T1 from T3 to right edge; supports front of bridge T6 and holds lower 4× pan-head screws into oak front F1."
+    },
+    {
+      "id": "cut-top-divider",
+      "code": "T8",
+      "name": "Paper Cubby Left Divider / Bridge Support Wall",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
+      "group": "top",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 24.0,
+      "h": 4.25,
+      "cutSize": "4-1/4\" H × 24\" D",
+      "slice": 1,
+      "sliceTitle": "25-1/2\" × 48\" (PRO-200 Lower Deck & Cubby Walls)",
+      "grain": "none",
+      "notes": "Fits between T5a and T4, positioned 6-1/4\" inside T3 (flush under left edge of bridge T6). Separates the 13\"×19\" paper cubby from the left cable/ink bay."
+    },
+    {
+      "id": "cut-top-upper-sub",
+      "code": "T5b",
+      "name": "PRO-200 Upper-Left Front Sub-Panel",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
+      "group": "top",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 6.25,
+      "h": 6.0,
+      "cutSize": "6\" H × 6-1/4\" W",
+      "slice": 3,
+      "sliceTitle": "24-1/2\" × 48\" (Grain-Matched Fronts & Posts)",
+      "grain": "none",
+      "notes": "Stacks on top of T5a inside the 6-1/4\" left bay (beside the printer, never steals depth from PRO-200!). Gives rock-solid upper screw anchors at 9\"–10\" height into F1."
+    },
+    {
+      "id": "cut-top-posts",
+      "code": "T7",
+      "name": "Front-Right & Back-Right Bridge Support Posts",
+      "subassembly": "Top Sled (PRO-200 + Paper)",
+      "group": "top",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 2,
+      "w": 1.75,
+      "h": 4.25,
+      "cutSize": "4-1/4\" H × 1-3/4\" W × 3/4\" T",
+      "slice": 3,
+      "sliceTitle": "24-1/2\" × 48\" (Grain-Matched Fronts & Posts)",
+      "grain": "none",
+      "notes": "Glue + screw flush at front-right (against T5a) and back-right (against T4) corners under bridge T6. Creates a sag-free 20-1/2\" wide × 4-1/4\" tall side cubby for 19.5\" paper boxes."
     },
     {
       "id": "cut-mid-deck",
       "code": "M1",
       "name": "Brother Bottom Deck",
-      "subassembly": "Middle Sled (Brother)",
+      "subassembly": "Bottom Sled (Brother)",
       "group": "middle",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
@@ -223,15 +268,15 @@
       "cutSize": "24-1/2\" W × 24\" D",
       "finishedSize": "24-5/8\" W × 24\" D (w/ 1/8\" right strip)",
       "slice": 2,
-      "sliceTitle": "24\" × 48\" (Brother Deck & 23-1/8\" Walls)",
+      "sliceTitle": "24\" × 48\" (Brother Sled & Runner Skirts)",
       "grain": "none",
-      "notes": "Leaves ~8\" open shelf behind Brother HL-2280DW for sideways letter paper. Edge-band right edge with 1/8\" solid oak strip."
+      "notes": "Leaves ~8\" open shelf behind Brother HL-2280DW for sideways 8.5\"×11\" letter paper. Apply 1/8\" solid oak strip on exposed right edge."
     },
     {
       "id": "cut-mid-skirts",
       "code": "M2",
       "name": "Brother Under-Deck Runner Skirts",
-      "subassembly": "Middle Sled (Brother)",
+      "subassembly": "Bottom Sled (Brother)",
       "group": "middle",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
@@ -239,16 +284,16 @@
       "w": 24.0,
       "h": 0.5,
       "cutSize": "1/2\" H × 3/4\" W × 24\" D",
-      "slice": 3,
-      "sliceTitle": "24-1/2\" × 48\" (Fronts & Tall Walls)",
+      "slice": 2,
+      "sliceTitle": "24\" × 48\" (Brother Sled & Runner Skirts)",
       "grain": "none",
-      "notes": "Straight rip! Glue + countersunk screws flush under left & right deck edges (hold SKW = 23-1/8\" between skirts)."
+      "notes": "Straight rip! Glue + countersunk screws flush under left & right edges of M1 (hold SKW = 23-1/8\" between skirts)."
     },
     {
       "id": "cut-mid-left-wall",
       "code": "M3",
       "name": "Brother Left Structural Wall",
-      "subassembly": "Middle Sled (Brother)",
+      "subassembly": "Bottom Sled (Brother)",
       "group": "middle",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
@@ -256,33 +301,16 @@
       "w": 24.0,
       "h": 5.25,
       "cutSize": "5-1/4\" H × 24\" D",
-      "slice": 3,
-      "sliceTitle": "24-1/2\" × 48\" (Fronts & Tall Walls)",
+      "slice": 2,
+      "sliceTitle": "24\" × 48\" (Brother Sled & Runner Skirts)",
       "grain": "none",
-      "notes": "Sits on top of deck. Glue + 90° countersunk screws up from underneath."
+      "notes": "Sits on top of deck M1; glue + 90° countersunk screws straight up from underneath."
     },
     {
       "id": "cut-mid-back-wall",
       "code": "M4",
       "name": "Brother Back Wall",
-      "subassembly": "Middle Sled (Brother)",
-      "group": "middle",
-      "material": "3/4\" Rift-Cut White Oak Ply",
-      "thickness": "3/4\"",
-      "qty": 1,
-      "w": 5.25,
-      "h": 23.125,
-      "cutSize": "5-1/4\" H × 23-1/8\" W",
-      "slice": 2,
-      "sliceTitle": "24\" × 48\" (Brother Deck & 23-1/8\" Walls)",
-      "grain": "none",
-      "notes": "Sits on top of deck. Cut a 2\" × 2\" notch at left corner for power cord clearance."
-    },
-    {
-      "id": "cut-mid-front-sub",
-      "code": "M5",
-      "name": "Brother Front Sub-Panel",
-      "subassembly": "Middle Sled (Brother)",
+      "subassembly": "Bottom Sled (Brother)",
       "group": "middle",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
@@ -290,74 +318,40 @@
       "w": 23.125,
       "h": 5.25,
       "cutSize": "5-1/4\" H × 23-1/8\" W",
-      "slice": 3,
-      "sliceTitle": "24-1/2\" × 48\" (Fronts & Tall Walls)",
-      "grain": "none",
-      "notes": "Sits on top of deck behind F2 oak front. Pocket-hole vertical corners; attach front with 4–6× 1-1/4\" pan-head screws."
-    },
-    {
-      "id": "cut-bot-sides",
-      "code": "B1",
-      "name": "Bottom Paper Drawer Side Walls",
-      "subassembly": "Bottom Paper Drawer",
-      "group": "bottom",
-      "material": "3/4\" Rift-Cut White Oak Ply",
-      "thickness": "3/4\"",
-      "qty": 2,
-      "w": 4.25,
-      "h": 24.0,
-      "cutSize": "4-1/4\" H × 24\" D",
-      "slice": 4,
-      "sliceTitle": "~21-3/8\" × 48\" (Side Walls & Backup Stock)",
-      "grain": "none",
-      "notes": "Plain straight cut — zero dadoes! Bottom floor fastens 1/2\" up from bottom edge for undermount slide recess."
-    },
-    {
-      "id": "cut-bot-front-back",
-      "code": "B2",
-      "name": "Bottom Paper Drawer Front & Back Walls",
-      "subassembly": "Bottom Paper Drawer",
-      "group": "bottom",
-      "material": "3/4\" Rift-Cut White Oak Ply",
-      "thickness": "3/4\"",
-      "qty": 2,
-      "w": 4.25,
-      "h": 23.125,
-      "cutSize": "4-1/4\" H × 23-1/8\" W",
       "slice": 2,
-      "sliceTitle": "24\" × 48\" (Brother Deck & 23-1/8\" Walls)",
+      "sliceTitle": "24\" × 48\" (Brother Sled & Runner Skirts)",
       "grain": "none",
-      "notes": "Pocket-hole vertical corners into side walls using 1-1/4\" pocket screws + wood glue."
+      "notes": "Sits on top of M1. Cut a 2\" × 2\" notch at left corner for power cord clearance."
     },
     {
-      "id": "cut-bot-floor",
-      "code": "B3",
-      "name": "Bottom Paper Drawer Floor",
-      "subassembly": "Bottom Paper Drawer",
-      "group": "bottom",
+      "id": "cut-mid-front-sub",
+      "code": "M5",
+      "name": "Brother Front Sub-Panel",
+      "subassembly": "Bottom Sled (Brother)",
+      "group": "middle",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
       "qty": 1,
-      "w": 22.5,
-      "h": 23.125,
-      "cutSize": "23-1/8\" W × 22-1/2\" D",
-      "slice": 1,
-      "sliceTitle": "25-1/2\" × 48\" (PRO-200 Deck & Paper Floor)",
+      "w": 23.125,
+      "h": 5.25,
+      "cutSize": "5-1/4\" H × 23-1/8\" W",
+      "slice": 2,
+      "sliceTitle": "24\" × 48\" (Brother Sled & Runner Skirts)",
       "grain": "none",
-      "notes": "Fits inside walls, recessed exactly 1/2\" up from bottom edge. Glue + 1-1/2\" countersunk screws driven through outside walls."
+      "notes": "Sits on top of M1 behind oak front F2. Pocket-hole vertical corner into M3; mount F2 with 4–6× 1-1/4\" pan-head screws."
     },
     {
       "id": "cut-cleats",
       "code": "C1",
-      "name": "Cabinet Slide Spacer Cleats",
+      "name": "Cabinet Slide Spacer Cleats (2 Tiers)",
       "subassembly": "Cabinet Blocking",
       "group": "cabinet",
       "material": "1/2\" Scrap Plywood",
       "thickness": "1/2\"",
-      "qty": 6,
+      "qty": 4,
       "cutSize": "1/2\" T × 2-1/2\" H × 25-1/2\" D",
       "grain": "none",
-      "notes": "2\"–3\" H × 25\"–26\" D. Fills the 26.0\" interior cavity down to 25.0\" flush behind both face-frame stiles at each slide tier."
+      "notes": "Only 4 cleats needed for the 2-drawer build! Fills 26.0\" interior cavity down to dead-flush 25.0\" behind both face-frame stiles."
     },
     {
       "id": "cut-edge-horiz",
@@ -367,28 +361,28 @@
       "group": "fronts",
       "material": "1/8\" × 7/8\" Solid White Oak Edging",
       "thickness": "1/8\"",
-      "qty": 6,
+      "qty": 4,
       "cutSize": "1/8\" × 7/8\" × 25\" L",
       "grain": "horizontal",
-      "notes": "Glue and clamp horizontal top/bottom strips FIRST on all 3 fronts, then flush-trim ends before adding vertical side strips."
+      "notes": "Glue and clamp horizontal top/bottom strips FIRST on F1 & F2, flush-trim ends before adding vertical side strips."
     },
     {
       "id": "cut-edge-vert-top",
       "code": "E2",
-      "name": "Top Front Side Oak Edge Strips",
+      "name": "Top Front Side Oak Edge Strips (F1)",
       "subassembly": "Drawer Fronts",
       "group": "fronts",
       "material": "1/8\" × 7/8\" Solid White Oak Edging",
       "thickness": "1/8\"",
       "qty": 2,
-      "cutSize": "1/8\" × 7/8\" × 13-1/2\" L",
+      "cutSize": "1/8\" × 7/8\" × 18-3/4\" L",
       "grain": "none",
-      "notes": "Oversized slightly for flush trimming after gluing horizontal strips on F1."
+      "notes": "Oversized slightly for flush trimming after gluing horizontal strips on F1 (finished height 18-1/2\")."
     },
     {
       "id": "cut-edge-vert-mid",
       "code": "E3",
-      "name": "Middle Front Side Oak Edge Strips",
+      "name": "Bottom Front Side Oak Edge Strips (F2)",
       "subassembly": "Drawer Fronts",
       "group": "fronts",
       "material": "1/8\" × 7/8\" Solid White Oak Edging",
@@ -396,33 +390,20 @@
       "qty": 2,
       "cutSize": "1/8\" × 7/8\" × 15-3/4\" L",
       "grain": "none",
-      "notes": "Oversized slightly for flush trimming after gluing horizontal strips on F2."
-    },
-    {
-      "id": "cut-edge-vert-bot",
-      "code": "E4",
-      "name": "Bottom Front Side Oak Edge Strips",
-      "subassembly": "Drawer Fronts",
-      "group": "fronts",
-      "material": "1/8\" × 7/8\" Solid White Oak Edging",
-      "thickness": "1/8\"",
-      "qty": 2,
-      "cutSize": "1/8\" × 7/8\" × 5-1/4\" L",
-      "grain": "none",
-      "notes": "Oversized slightly for flush trimming after gluing horizontal strips on F3."
+      "notes": "Oversized slightly for flush trimming after gluing horizontal strips on F2 (finished height 15-1/2\")."
     },
     {
       "id": "cut-edge-decks",
       "code": "E5",
-      "name": "Exposed Right Sled Deck Edge Strips",
-      "subassembly": "Top & Middle Sleds",
+      "name": "Exposed Right Sled & Bridge Edge Strips",
+      "subassembly": "Top & Bottom Sleds",
       "group": "top",
       "material": "1/8\" × 7/8\" Solid White Oak Edging",
       "thickness": "1/8\"",
-      "qty": 2,
-      "cutSize": "1× 25-1/2\" L (PRO-200) + 1× 24\" L (Brother)",
+      "qty": 3,
+      "cutSize": "2× 25-1/2\" L (PRO Deck & Bridge) + 1× 24\" L (Brother)",
       "grain": "none",
-      "notes": "Brings both 24-1/2\" decks to exact 24-5/8\" finished width while protecting the open right edge from paper/printer bumps."
+      "notes": "Brings T1 & M1 to exact 24-5/8\" finished width and gives the upper printer bridge (T6) a matching solid oak front/right lip."
     }
   ],
   "sheets": [
@@ -434,36 +415,36 @@
       "height": 48,
       "kerf": 0.125,
       "factorySkim": 0.25,
-      "cutOrderSummary": "Take a 1/4\" clean-up skim off one 48\" factory end, then make 3 crosscuts across the 48\" width (Slices 1–4). Keep Slice 3 intact until ripping all 3 grain-matched drawer fronts sequentially.",
-      "roughNote": "Home Depot / lumber yard panel saws can drift 1/8\"–1/4\" and chip oak veneer. Ask for ONLY these 3 rough crosscuts leaving 1\" extra per slice, then trim exact on your Kreg ACS at home. Check that the sheet is straight-grain rift-cut before cutting!",
+      "cutOrderSummary": "Take a 1/4\" clean-up skim off one 48\" factory end, then make 3 crosscuts across the 48\" width (Slices 1–4). Keep Slice 3 intact until ripping F1 & F2 sequentially; Slice 4 yields the 17-1/2\" × 25-1/2\" printer bridge even after +1\" rough transport cuts.",
+      "roughNote": "Home Depot / lumber yard panel saws can drift 1/8\"–1/4\" and chip oak veneer. Ask for ONLY these 3 rough crosscuts leaving 1\" extra per slice — even leftover Slice 4 (~18-1/2\") keeps a full +1\" margin for the 17-1/2\" printer bridge (T6)!",
       "slices": [
         {
           "id": 1,
           "x": 0.25,
           "w": 25.5,
           "widthLabel": "25-1/2\"",
-          "instruction": "Rip 24-1/2\" for the PRO-200 deck (T1: 24-1/2\" × 25-1/2\"). From the remaining ~23-3/8\" × 25-1/2\" piece, cut the bottom paper drawer floor (B3: 23-1/8\" × 22-1/2\")."
+          "instruction": "Rip 24-1/2\" for the PRO-200 lower sled deck (T1: 24-1/2\" × 25-1/2\"). From the remaining ~23-3/8\" × 25-1/2\" panel, rip the full-height left wall (T3: 8-1/2\" × 25-1/2\") and three 4-1/4\"-tall cubby walls (T4: 23-3/4\", T5a: 23-3/4\", T8 divider: 24\")."
         },
         {
           "id": 2,
           "x": 25.875,
           "w": 24.0,
           "widthLabel": "24\"",
-          "instruction": "Rip 24-1/2\" for the Brother deck (M1: 24-1/2\" × 24\"). Rotate the remaining ~23-3/8\" × 24\" offcut and rip your five 23-1/8\"-long walls in order: 4× at 4-1/4\" H (T4, T5, B2a, B2b) + 1× at 5-1/4\" H (M4)."
+          "instruction": "Rip 24-1/2\" for the Brother deck (M1: 24-1/2\" × 24\"). From the remaining ~23-3/8\" × 24\" offcut, rip all three Brother walls (M3: 5-1/4\" × 24\", M4 & M5: 5-1/4\" × 23-1/8\") plus all four 1/2\" × 24\" runner skirts (T2a/b, M2a/b) using a zero-clearance push strip."
         },
         {
           "id": 3,
           "x": 50.0,
           "w": 24.5,
           "widthLabel": "24-1/2\"",
-          "instruction": "Tape cut lines or score 1/16\" deep first! Lock fence and rip the 3 grain-matched fronts sequentially: 13\" (F1), 15-1/4\" (F2), 4-3/4\" (F3) — label top edges immediately. From the remaining ~14-1/2\" × 24-1/2\" strip, cut M3 (5-1/4\"×24\"), M5 (5-1/4\"×23-1/8\"), and all 4× 1/2\" runner skirts (T2a/b, M2a/b) using a zero-clearance push strip."
+          "instruction": "Tape cut lines or score 1/16\" deep first! Lock fence and rip both grain-matched fronts sequentially: 18-1/4\" (F1) then 15-1/4\" (F2) — label top edges immediately. From the remaining ~14-1/4\" × 24-1/2\" strip, cut the upper-left front sub-panel (T5b: 6\" × 6-1/4\") and both corner support posts (T7a/b: 4-1/4\" × 1-3/4\")."
         },
         {
           "id": 4,
           "x": 74.625,
           "w": 21.375,
           "widthLabel": "~21-3/8\"",
-          "instruction": "Orient cuts along the 48\" height so your final three 4-1/4\" × 24\" side walls (T3, B1a, B1b) stay exact 24\" long. Everything left over is clean backup stock for miscuts or drawer dividers."
+          "instruction": "Trim width to 17-1/2\" and crosscut to 25-1/2\" for the PRO-200 Upper Printer Bridge Shelf (T6). Everything remaining (~17-1/2\" × 22-3/8\" plus side strip) is clean backup stock for dividers or spare parts."
         }
       ],
       "roughSlices": [
@@ -472,28 +453,28 @@
           "width": 26.5,
           "trimMargin": 1.0,
           "roughDim": "26-1/2\" × 48\"",
-          "finalNote": "Final ACS: 25-1/2\" (PRO-200 + Floor)"
+          "finalNote": "Final ACS: 25-1/2\" (PRO Deck + Cubby)"
         },
         {
           "label": "Rough Slice 2",
           "width": 25.0,
           "trimMargin": 1.0,
           "roughDim": "25\" × 48\"",
-          "finalNote": "Final ACS: 24\" (Brother + Walls)"
+          "finalNote": "Final ACS: 24\" (Brother + Skirts)"
         },
         {
           "label": "Rough Slice 3 (Fronts)",
           "width": 25.5,
           "trimMargin": 1.0,
           "roughDim": "25-1/2\" × 48\"",
-          "finalNote": "Final ACS: 24-1/2\" (Grain Fronts)"
+          "finalNote": "Final ACS: 24-1/2\" (F1 + F2 Fronts)"
         },
         {
           "label": "Leftover Slice 4",
           "width": 19.0,
           "trimMargin": 0,
           "roughDim": "~18-1/2\" × 48\"",
-          "finalNote": "Needs ~13\" × 24\" for 3 side walls"
+          "finalNote": "Trims to 17-1/2\" × 25-1/2\" Bridge (T6)"
         }
       ],
       "placements": [
@@ -502,8 +483,8 @@
           "cutId": "cut-top-deck",
           "instanceIndex": 0,
           "code": "T1",
-          "name": "PRO-200 Bottom Deck",
-          "shortName": "PRO-200 Deck",
+          "name": "PRO-200 Lower Sled Deck",
+          "shortName": "PRO Lower Deck",
           "dimLabel": "25-1/2\" × 24-1/2\"",
           "group": "top",
           "slice": 1,
@@ -513,19 +494,64 @@
           "h": 24.5
         },
         {
-          "placementId": "B3#0",
-          "cutId": "cut-bot-floor",
+          "placementId": "T3#0",
+          "cutId": "cut-top-left-wall",
           "instanceIndex": 0,
-          "code": "B3",
-          "name": "Bottom Paper Drawer Floor",
-          "shortName": "Paper Drawer Floor",
-          "dimLabel": "22-1/2\" × 23-1/8\"",
-          "group": "bottom",
+          "code": "T3",
+          "name": "PRO-200 Full-Height Left Wall",
+          "shortName": "PRO Left Wall",
+          "dimLabel": "25-1/2\" × 8-1/2\"",
+          "group": "top",
           "slice": 1,
           "x": 0.25,
           "y": 24.625,
-          "w": 22.5,
-          "h": 23.125
+          "w": 25.5,
+          "h": 8.5
+        },
+        {
+          "placementId": "T4#0",
+          "cutId": "cut-top-back-wall",
+          "instanceIndex": 0,
+          "code": "T4",
+          "name": "PRO-200 Lower Cubby Back Wall",
+          "shortName": "Cubby Back",
+          "dimLabel": "23-3/4\" × 4-1/4\"",
+          "group": "top",
+          "slice": 1,
+          "x": 0.25,
+          "y": 33.25,
+          "w": 23.75,
+          "h": 4.25
+        },
+        {
+          "placementId": "T5a#0",
+          "cutId": "cut-top-front-sub",
+          "instanceIndex": 0,
+          "code": "T5a",
+          "name": "PRO-200 Lower Front Cubby Wall",
+          "shortName": "Cubby Front",
+          "dimLabel": "23-3/4\" × 4-1/4\"",
+          "group": "top",
+          "slice": 1,
+          "x": 0.25,
+          "y": 37.625,
+          "w": 23.75,
+          "h": 4.25
+        },
+        {
+          "placementId": "T8#0",
+          "cutId": "cut-top-divider",
+          "instanceIndex": 0,
+          "code": "T8",
+          "name": "Paper Cubby Left Divider Wall",
+          "shortName": "Bridge Divider",
+          "dimLabel": "24\" × 4-1/4\"",
+          "group": "top",
+          "slice": 1,
+          "x": 0.25,
+          "y": 42.0,
+          "w": 24.0,
+          "h": 4.25
         },
         {
           "placementId": "M1#0",
@@ -543,129 +569,6 @@
           "h": 24.5
         },
         {
-          "placementId": "T4#0",
-          "cutId": "cut-top-back-wall",
-          "instanceIndex": 0,
-          "code": "T4",
-          "name": "PRO-200 Back Wall",
-          "shortName": "PRO-200 Back",
-          "dimLabel": "4-1/4\" × 23-1/8\"",
-          "group": "top",
-          "slice": 2,
-          "x": 25.875,
-          "y": 24.625,
-          "w": 4.25,
-          "h": 23.125
-        },
-        {
-          "placementId": "T5#0",
-          "cutId": "cut-top-front-sub",
-          "instanceIndex": 0,
-          "code": "T5",
-          "name": "PRO-200 Front Sub-Panel",
-          "shortName": "PRO-200 Sub",
-          "dimLabel": "4-1/4\" × 23-1/8\"",
-          "group": "top",
-          "slice": 2,
-          "x": 30.25,
-          "y": 24.625,
-          "w": 4.25,
-          "h": 23.125
-        },
-        {
-          "placementId": "B2#0",
-          "cutId": "cut-bot-front-back",
-          "instanceIndex": 0,
-          "code": "B2a",
-          "name": "Paper Drawer Front Wall",
-          "shortName": "Paper Front",
-          "dimLabel": "4-1/4\" × 23-1/8\"",
-          "group": "bottom",
-          "slice": 2,
-          "x": 34.625,
-          "y": 24.625,
-          "w": 4.25,
-          "h": 23.125
-        },
-        {
-          "placementId": "B2#1",
-          "cutId": "cut-bot-front-back",
-          "instanceIndex": 1,
-          "code": "B2b",
-          "name": "Paper Drawer Back Wall",
-          "shortName": "Paper Back",
-          "dimLabel": "4-1/4\" × 23-1/8\"",
-          "group": "bottom",
-          "slice": 2,
-          "x": 39.0,
-          "y": 24.625,
-          "w": 4.25,
-          "h": 23.125
-        },
-        {
-          "placementId": "M4#0",
-          "cutId": "cut-mid-back-wall",
-          "instanceIndex": 0,
-          "code": "M4",
-          "name": "Brother Back Wall",
-          "shortName": "Brother Back",
-          "dimLabel": "5-1/4\" × 23-1/8\"",
-          "group": "middle",
-          "slice": 2,
-          "x": 43.375,
-          "y": 24.625,
-          "w": 5.25,
-          "h": 23.125
-        },
-        {
-          "placementId": "F1#0",
-          "cutId": "cut-front-top",
-          "instanceIndex": 0,
-          "code": "F1",
-          "name": "Top Drawer Front Core (PRO-200)",
-          "shortName": "Top Front (PRO-200)",
-          "dimLabel": "24-1/2\" × 13\"",
-          "group": "fronts",
-          "slice": 3,
-          "grainMatch": true,
-          "x": 50.0,
-          "y": 0,
-          "w": 24.5,
-          "h": 13.0
-        },
-        {
-          "placementId": "F2#0",
-          "cutId": "cut-front-mid",
-          "instanceIndex": 0,
-          "code": "F2",
-          "name": "Middle Drawer Front Core (Brother)",
-          "shortName": "Middle Front (Brother)",
-          "dimLabel": "24-1/2\" × 15-1/4\"",
-          "group": "fronts",
-          "slice": 3,
-          "grainMatch": true,
-          "x": 50.0,
-          "y": 13.125,
-          "w": 24.5,
-          "h": 15.25
-        },
-        {
-          "placementId": "F3#0",
-          "cutId": "cut-front-bot",
-          "instanceIndex": 0,
-          "code": "F3",
-          "name": "Bottom Drawer Front Core (Paper)",
-          "shortName": "Bottom Front (Paper)",
-          "dimLabel": "24-1/2\" × 4-3/4\"",
-          "group": "fronts",
-          "slice": 3,
-          "grainMatch": true,
-          "x": 50.0,
-          "y": 28.5,
-          "w": 24.5,
-          "h": 4.75
-        },
-        {
           "placementId": "M3#0",
           "cutId": "cut-mid-left-wall",
           "instanceIndex": 0,
@@ -674,10 +577,25 @@
           "shortName": "Brother Left Wall",
           "dimLabel": "24\" × 5-1/4\"",
           "group": "middle",
-          "slice": 3,
-          "x": 50.0,
-          "y": 33.375,
+          "slice": 2,
+          "x": 25.875,
+          "y": 24.625,
           "w": 24.0,
+          "h": 5.25
+        },
+        {
+          "placementId": "M4#0",
+          "cutId": "cut-mid-back-wall",
+          "instanceIndex": 0,
+          "code": "M4",
+          "name": "Brother Back Wall",
+          "shortName": "Brother Back",
+          "dimLabel": "23-1/8\" × 5-1/4\"",
+          "group": "middle",
+          "slice": 2,
+          "x": 25.875,
+          "y": 30.0,
+          "w": 23.125,
           "h": 5.25
         },
         {
@@ -689,9 +607,9 @@
           "shortName": "Brother Front Sub",
           "dimLabel": "23-1/8\" × 5-1/4\"",
           "group": "middle",
-          "slice": 3,
-          "x": 50.0,
-          "y": 38.75,
+          "slice": 2,
+          "x": 25.875,
+          "y": 35.375,
           "w": 23.125,
           "h": 5.25
         },
@@ -704,9 +622,9 @@
           "shortName": "PRO Skirt L",
           "dimLabel": "24\" × 1/2\"",
           "group": "top",
-          "slice": 3,
-          "x": 50.0,
-          "y": 44.125,
+          "slice": 2,
+          "x": 25.875,
+          "y": 40.75,
           "w": 24.0,
           "h": 0.5
         },
@@ -719,9 +637,9 @@
           "shortName": "PRO Skirt R",
           "dimLabel": "24\" × 1/2\"",
           "group": "top",
-          "slice": 3,
-          "x": 50.0,
-          "y": 44.75,
+          "slice": 2,
+          "x": 25.875,
+          "y": 41.375,
           "w": 24.0,
           "h": 0.5
         },
@@ -734,9 +652,9 @@
           "shortName": "Brother Skirt L",
           "dimLabel": "24\" × 1/2\"",
           "group": "middle",
-          "slice": 3,
-          "x": 50.0,
-          "y": 45.375,
+          "slice": 2,
+          "x": 25.875,
+          "y": 42.0,
           "w": 24.0,
           "h": 0.5
         },
@@ -749,82 +667,121 @@
           "shortName": "Brother Skirt R",
           "dimLabel": "24\" × 1/2\"",
           "group": "middle",
-          "slice": 3,
-          "x": 50.0,
-          "y": 46.0,
+          "slice": 2,
+          "x": 25.875,
+          "y": 42.625,
           "w": 24.0,
           "h": 0.5
         },
         {
-          "placementId": "T3#0",
-          "cutId": "cut-top-left-wall",
+          "placementId": "F1#0",
+          "cutId": "cut-front-top",
           "instanceIndex": 0,
-          "code": "T3",
-          "name": "PRO-200 Left Wall",
-          "shortName": "PRO-200 Left",
-          "dimLabel": "4-1/4\" × 24\"",
+          "code": "F1",
+          "name": "Top Drawer Front Core (PRO-200 + Paper)",
+          "shortName": "Top Front (PRO + Paper)",
+          "dimLabel": "24-1/2\" × 18-1/4\"",
+          "group": "fronts",
+          "slice": 3,
+          "grainMatch": true,
+          "x": 50.0,
+          "y": 0,
+          "w": 24.5,
+          "h": 18.25
+        },
+        {
+          "placementId": "F2#0",
+          "cutId": "cut-front-mid",
+          "instanceIndex": 0,
+          "code": "F2",
+          "name": "Bottom Drawer Front Core (Brother)",
+          "shortName": "Bottom Front (Brother)",
+          "dimLabel": "24-1/2\" × 15-1/4\"",
+          "group": "fronts",
+          "slice": 3,
+          "grainMatch": true,
+          "x": 50.0,
+          "y": 18.375,
+          "w": 24.5,
+          "h": 15.25
+        },
+        {
+          "placementId": "T5b#0",
+          "cutId": "cut-top-upper-sub",
+          "instanceIndex": 0,
+          "code": "T5b",
+          "name": "PRO-200 Upper-Left Front Sub-Panel",
+          "shortName": "Upper Sub",
+          "dimLabel": "6-1/4\" × 6\"",
+          "group": "top",
+          "slice": 3,
+          "x": 50.0,
+          "y": 33.75,
+          "w": 6.25,
+          "h": 6.0
+        },
+        {
+          "placementId": "T7#0",
+          "cutId": "cut-top-posts",
+          "instanceIndex": 0,
+          "code": "T7a",
+          "name": "Front-Right Bridge Support Post",
+          "shortName": "Post F",
+          "dimLabel": "1-3/4\" × 4-1/4\"",
+          "group": "top",
+          "slice": 3,
+          "x": 56.375,
+          "y": 33.75,
+          "w": 1.75,
+          "h": 4.25
+        },
+        {
+          "placementId": "T7#1",
+          "cutId": "cut-top-posts",
+          "instanceIndex": 1,
+          "code": "T7b",
+          "name": "Back-Right Bridge Support Post",
+          "shortName": "Post B",
+          "dimLabel": "1-3/4\" × 4-1/4\"",
+          "group": "top",
+          "slice": 3,
+          "x": 58.25,
+          "y": 33.75,
+          "w": 1.75,
+          "h": 4.25
+        },
+        {
+          "placementId": "T6#0",
+          "cutId": "cut-top-bridge",
+          "instanceIndex": 0,
+          "code": "T6",
+          "name": "PRO-200 Upper Printer Bridge Shelf",
+          "shortName": "PRO Printer Bridge",
+          "dimLabel": "17-1/2\" × 25-1/2\"",
           "group": "top",
           "slice": 4,
           "x": 74.625,
           "y": 0,
-          "w": 4.25,
-          "h": 24.0
-        },
-        {
-          "placementId": "B1#0",
-          "cutId": "cut-bot-sides",
-          "instanceIndex": 0,
-          "code": "B1a",
-          "name": "Paper Drawer Left Wall",
-          "shortName": "Paper Left",
-          "dimLabel": "4-1/4\" × 24\"",
-          "group": "bottom",
-          "slice": 4,
-          "x": 79.0,
-          "y": 0,
-          "w": 4.25,
-          "h": 24.0
-        },
-        {
-          "placementId": "B1#1",
-          "cutId": "cut-bot-sides",
-          "instanceIndex": 1,
-          "code": "B1b",
-          "name": "Paper Drawer Right Wall",
-          "shortName": "Paper Right",
-          "dimLabel": "4-1/4\" × 24\"",
-          "group": "bottom",
-          "slice": 4,
-          "x": 83.375,
-          "y": 0,
-          "w": 4.25,
-          "h": 24.0
+          "w": 17.5,
+          "h": 25.5
         }
       ],
       "offcuts": [
         {
-          "label": "Offcut",
-          "slice": 1,
-          "x": 22.875,
-          "y": 24.625,
-          "w": 2.875,
-          "h": 23.375
+          "label": "Backup Stock",
+          "slice": 3,
+          "x": 60.25,
+          "y": 33.75,
+          "w": 14.25,
+          "h": 14.25
         },
         {
-          "label": "Backup Stock",
+          "label": "Spare Panel",
           "slice": 4,
           "x": 74.625,
-          "y": 24.125,
-          "w": 13.0,
-          "h": 23.875
-        },
-        {
-          "label": "Spare Strip",
-          "slice": 4,
-          "x": 87.75,
-          "y": 0,
-          "w": 8.25,
-          "h": 48.0
+          "y": 25.625,
+          "w": 17.5,
+          "h": 22.375
         }
       ]
     }
@@ -837,16 +794,16 @@
       "qty": "1 sheet",
       "spec": "Veneer core · straight grain",
       "estCost": 145,
-      "notes": "Single-sheet build covers all fronts, decks, walls, runner skirts, and bottom floor. Visually verify rift-cut grain before rough transport cuts."
+      "notes": "Single-sheet build covers both grain-matched fronts, both sleds, and the 2-level PRO-200 printer bridge + paper cubby."
     },
     {
       "id": "shop-solid-oak-edging",
       "category": "Lumber & Sheet Goods",
       "name": "Solid White Oak Edging Stock (1/8\" × 7/8\")",
-      "qty": "26–28 lf",
-      "spec": "~23 lf exact + trim waste",
-      "estCost": 35,
-      "notes": "Covers all 4 edges of the 3 drawer fronts plus the exposed right edges of both printer sled decks."
+      "qty": "24–26 lf",
+      "spec": "~20.5 lf exact + trim waste",
+      "estCost": 32,
+      "notes": "Covers all 4 edges of both drawer fronts (F1 & F2) plus the 3 exposed right edges (PRO lower deck T1, PRO bridge T6, Brother deck M1)."
     },
     {
       "id": "shop-veneer-tape",
@@ -855,25 +812,25 @@
       "qty": "1 roll (50 ft)",
       "spec": "Iron-on + flush trim",
       "estCost": 18,
-      "notes": "Covers the top exposed 3/4\" plywood edges of all interior sled and drawer walls."
+      "notes": "Covers exposed 3/4\" ply top edges of T3, M3–M5, and front/left edges of the printer bridge T6 and corner posts T7a/b."
     },
     {
       "id": "shop-scrap-ply-12",
       "category": "Lumber & Sheet Goods",
-      "name": "1/2\" Scrap Plywood (for 6× Cabinet Spacer Cleats)",
-      "qty": "~2.5 sq ft scrap",
-      "spec": "6 strips @ 2-1/2\" × 25-1/2\"",
-      "estCost": 15,
-      "notes": "Hidden inside 26.0\" cavity behind face-frame stiles; Baltic birch or shop scrap works great."
+      "name": "1/2\" Scrap Plywood (for 4× Cabinet Spacer Cleats)",
+      "qty": "~2 sq ft scrap",
+      "spec": "4 strips @ 2-1/2\" × 25-1/2\"",
+      "estCost": 12,
+      "notes": "Hidden inside 26.0\" cavity behind face-frame stiles at the 2 slide elevations."
     },
     {
       "id": "shop-slides-salice",
       "category": "Slides & Hardware",
       "name": "Salice Progressa+ 19mm (3/4\") Undermount Slides — 24\"",
-      "qty": "3 pairs",
+      "qty": "2 pairs",
       "spec": "Push-to-Open · 170 lb · SH-G7U9S610CXF2 ref",
-      "estCost": 225,
-      "notes": "Confirm Push-to-Open (Shelf Push) variant + matching front locking devices & sync spec for 32 lb PRO-200. (Alternative: Grass DynaPro 3D 19 24\" — trim 3/32\" off SKW.)"
+      "estCost": 150,
+      "notes": "2-drawer layout eliminates the 3rd pair (~$75 saved!). Confirm Shelf Push variant + matching front locking devices & sync spec for the ~64 lb loaded PRO-200 + paper sled."
     },
     {
       "id": "shop-screws-pocket",
@@ -882,7 +839,7 @@
       "qty": "1 box (50–100 ct)",
       "spec": "For 3/4\" plywood vertical corners",
       "estCost": 9,
-      "notes": "Used strictly on vertical wall corners (left/back/front sub-panels and bottom drawer corners)."
+      "notes": "Joins vertical corners (T3/T4/T5a/T5b/T8, T7a/b, and Brother walls M3/M4/M5)."
     },
     {
       "id": "shop-screws-panhead",
@@ -891,16 +848,16 @@
       "qty": "20+ screws",
       "spec": "#8 × 1-1/4\" · 1/2\" bite + 1/4\" margin",
       "estCost": 8,
-      "notes": "Mounts 3/4\" oak fronts from behind through 3/4\" sub-panels (4–6 screws per printer front)."
+      "notes": "Mounts 3/4\" oak fronts from behind (4 through T5a + 2 through upper-left T5b on PRO-200 sled; 4–6 through M5 on Brother sled)."
     },
     {
       "id": "shop-screws-countersunk",
       "category": "Fasteners & Adhesives",
-      "name": "1-1/2\" Countersunk Wood Screws",
+      "name": "1-1/2\" Countersunk Wood Screws (+ 1\" for Skirts)",
       "qty": "1 box (50 ct)",
       "spec": "#8 × 1-1/2\" flat-head",
       "estCost": 9,
-      "notes": "Drives straight up through sled decks into walls, and from outside walls into recessed bottom drawer floor. Also grab 1\" screws for runner skirts."
+      "notes": "Drives straight up through decks T1/M1 into walls and straight down through printer bridge T6 into T4/T5a/T8/T7a/b."
     },
     {
       "id": "shop-wood-glue",
@@ -909,7 +866,7 @@
       "qty": "1 bottle",
       "spec": "Standard woodworking glue",
       "estCost": 10,
-      "notes": "Pair with screws on all sled/drawer joints and solid oak edge strips. Do NOT glue drawer fronts so they stay adjustable."
+      "notes": "Pair with screws on all sled/bridge joints and solid oak edging. Skip glue on oak drawer fronts so they stay adjustable."
     },
     {
       "id": "shop-finish-oil",
@@ -918,16 +875,16 @@
       "qty": "1 small can",
       "spec": "Raw/Natural matte oak tone",
       "estCost": 45,
-      "notes": "Seal all 6 faces of drawer fronts identically to prevent cupping or twisting."
+      "notes": "Seal all 6 faces of F1 & F2 identically to prevent seasonal cupping."
     },
     {
       "id": "shop-silicone-mats",
       "category": "Finishing & Accessories",
       "name": "Non-Slip Silicone Shelf Mats",
       "qty": "2 mats",
-      "spec": "Cut to fit under PRO-200 & Brother",
+      "spec": "Cut to fit under PRO-200 (on bridge T6) & Brother",
       "estCost": 18,
-      "notes": "Keeps both heavy printers planted during push/pull without permanent brackets."
+      "notes": "Keeps both printers planted during push/pull without permanent brackets."
     },
     {
       "id": "shop-power-strip",
@@ -936,7 +893,7 @@
       "qty": "1 set",
       "spec": "Mounts along hidden left-side channel",
       "estCost": 28,
-      "notes": "Preserves ~0.86\" rear clearance behind the 25.2\" PRO-200 with inset fronts and push-in travel."
+      "notes": "Preserves rear clearance behind the 25.2\" PRO-200; cords route cleanly down the 6-1/4\" left bay beside the bridge."
     },
     {
       "id": "shop-tape-supplies",
@@ -945,17 +902,17 @@
       "qty": "1 roll each",
       "spec": "Zero tear-out & temporary front alignment",
       "estCost": 16,
-      "notes": "Blue tape protects white oak veneer on crosscuts and flush-trim sanding; double-sided tape holds fronts during screw-off."
+      "notes": "Blue tape protects oak veneer on crosscuts and flush-trim sanding; double-sided tape holds fronts during screw-off."
     },
     {
       "id": "shop-silica-packs",
       "category": "Finishing & Accessories",
       "name": "Reusable Silica Gel Desiccant Packs",
       "qty": "1–2 packs",
-      "spec": "For bottom 13\"×19\" photo paper drawer",
+      "spec": "Tuck inside under-printer paper cubby",
       "estCost": 12,
       "optional": true,
-      "notes": "Prevents fine-art photo paper from curling in humid Georgia summers."
+      "notes": "Keeps 13\"×19\" fine-art photo paper flat in humid Georgia summers."
     }
   ],
   "transportChecklist": [
@@ -1005,7 +962,7 @@
     {
       "title": "Store / Yard Panel Saw Cut Card",
       "badge": "+1\" trim margin",
-      "body": "Ask for ONLY 3 rough crosscuts across the 48\" width: 26-1/2\", 25\", and 25-1/2\" (leaving ~18-1/2\" leftover). Never let a store panel saw cut final cabinet widths — they drift 1/8\"–1/4\" and chip oak veneer."
+      "body": "Ask for ONLY 3 rough crosscuts across the 48\" width: 26-1/2\", 25\", and 25-1/2\" (leaving ~18-1/2\" leftover, which still trims cleanly to the 17-1/2\" printer bridge T6!). Never let a store panel saw cut final cabinet widths."
     },
     {
       "title": "Parking-Lot Breakdown Kit (Backup)",
@@ -1015,7 +972,7 @@
     {
       "title": "Veneer & Solid Oak Edging Protection",
       "badge": "Face-to-face",
-      "body": "Stack cut slices GOOD VENEER FACE-TO-FACE over a moving blanket or cardboard and strap them down so they can't slide or dent. For the 26–28 lf of 1/8\"×7/8\" solid oak edging, rough-cut 6'–8' sticks into 4' lengths if needed (longest strip is 25-1/2\")."
+      "body": "Stack cut slices GOOD VENEER FACE-TO-FACE over a moving blanket or cardboard and strap them down so they can't slide or dent. For the 24–26 lf of 1/8\"×7/8\" solid oak edging, rough-cut 6'–8' sticks into 4' lengths if needed (longest strip is 25-1/2\")."
     },
     {
       "title": "Unloading & Flat Acclimation",
@@ -1075,19 +1032,19 @@
           "title": "Verify Cavity Dimensions & Squareness",
           "body": "Confirm the 25.0\" W face-frame opening at top, middle, and bottom, measure the 26.0\" interior cavity overhang on left vs. right stiles independently, and verify 27.0\" full interior depth from inside back of face frame to back wall.",
           "measurements": ["34.75\" H × 25.0\" W × 27.0\" D", "26.0\" interior cavity"],
-          "warning": "Check minimum slide depth (Salice/Grass ~24-7/8\") and record any frame taper in your Shop Scratchpad."
+          "warning": "Check minimum slide depth (~24-7/8\") and record any frame taper in your Shop Scratchpad."
         },
         {
           "id": "step-p1-anchors",
           "title": "Inspect Wall Anchoring, Dampness & Wi-Fi",
-          "body": "Confirm the elevated cabinet box (5\" off floor) is anchored solidly into wall studs to support ~55 lbs of cantilevered printers. Check for any capped old fridge ice-maker line or moisture, and verify both printers get solid Wi-Fi signal inside the alcove.",
+          "body": "Confirm the elevated cabinet box (5\" off floor) is anchored solidly into wall studs to support ~64 lb on the combined PRO-200 + photo paper sled. Check for any old fridge water line/dampness and verify Wi-Fi inside the alcove.",
           "warning": "Do not hang heavy cantilevered printer sleds in an unanchored cabinet box."
         },
         {
           "id": "step-p1-power",
           "title": "Prep Recessed Power & Left-Channel Cable Path",
-          "body": "Swap the back-wall outlet for a recessed clock/appliance outlet or flat right-angle plug so you keep ~0.86\" rear clearance behind the 25.2\" PRO-200. Plan a low-profile power strip mounted along the hidden 7\"–8\" left-side channel with a coiled service loop.",
-          "measurements": ["~0.86\" rear clearance", "7\"–8\" hidden left channel"]
+          "body": "Swap the back-wall outlet for a recessed appliance outlet or flat right-angle plug so you keep clean rear clearance behind the 25.5\" sled. Mount a compact power strip along the hidden left channel with a coiled service loop.",
+          "measurements": ["6-1/4\" open left bay beside PRO-200 bridge"]
         }
       ]
     },
@@ -1099,181 +1056,188 @@
         {
           "id": "step-p2-vehicle",
           "title": "Prep Vehicle & Parking-Lot Breakdown Kit",
-          "body": "Fold rear seats flat and lay down a moving blanket or cardboard plus tie-down straps. If the yard won't make rough cuts (call ahead!), pack your cordless track/circular saw, charged battery, 2× rigid foam insulation boards, tape measure, and blue painter's tape.",
+          "body": "Fold rear seats flat and lay down a moving blanket or cardboard plus tie-down straps. If the yard won't make rough cuts, pack your cordless track/circular saw, charged battery, 2× rigid foam boards, tape measure, and blue painter's tape.",
           "measurements": ["Largest rough piece: 26-1/2\" × 48\"", "Edging sticks: cut to 4' lengths if needed"]
         },
         {
           "id": "step-p2-select",
           "title": "Hand-Select Straight-Grain Rift White Oak Sheet",
-          "body": "Before paying or cutting, inspect the 4'×8' 3/4\" sheet in person to verify calm, straight-line rift-cut veneer (big-box stores often carry cathedral/plain-sliced oak). Note where the cleanest 34\" continuous grain sits for Slice 3 (Drawer Fronts).",
-          "warning": "Confirm actual ply thickness with calipers/tape when you get home (nominal 3/4\" is often 23/32\")."
+          "body": "Inspect the 4'×8' 3/4\" sheet in person before cutting to verify calm, straight-line rift-cut veneer. Note where the cleanest 34\" continuous grain sits for Slice 3 (Drawer Fronts F1 & F2).",
+          "warning": "Verify actual ply thickness at home (nominal 3/4\" is often 23/32\")."
         },
         {
           "id": "step-p2-rough",
           "title": "Make Only 3 Rough Breakdown Cuts (+1\" Margin)",
-          "body": "Switch the Sheet Map tab to 'Rough Transport Cuts' and have the yard (or your track saw on foam blocks in the parking lot) make 3 rough crosscuts across the 48\" width: Slice 1 = 26-1/2\", Slice 2 = 25\", Slice 3 = 25-1/2\", Leftover Slice 4 ≈ 18-1/2\".",
+          "body": "Open the Transport tab or 2D Rough Map and make 3 rough crosscuts across the 48\" width: Slice 1 = 26-1/2\", Slice 2 = 25\", Slice 3 = 25-1/2\", Leftover Slice 4 ≈ 18-1/2\" (trims to 17-1/2\" for bridge T6!).",
           "measurements": ["Slice 1: 26-1/2\"", "Slice 2: 25\"", "Slice 3: 25-1/2\"", "Leftover: ~18-1/2\""],
           "warning": "Never let a store panel saw cut final cabinet widths — they drift 1/8\"–1/4\" and chip veneer."
         },
         {
           "id": "step-p2-acclimate",
           "title": "Load Face-to-Face & Acclimate Flat at Home",
-          "body": "Stack the 4 cut slices good veneer face-to-face over your moving blanket and strap securely so corners don't chip on the drive home. Unload indoors and stack flat on level stickers/floor for 24–48 hrs before ripping your drawer fronts.",
-          "warning": "Do not lean thin-veneer oak ply steeply against a damp garage wall overnight — it can bow before cutting."
+          "body": "Stack cut slices good veneer face-to-face over your moving blanket and strap securely. Unload indoors and stack flat on level stickers/floor for 24–48 hrs before ripping final fronts.",
+          "warning": "Do not lean thin-veneer oak ply steeply against a damp garage wall overnight."
         }
       ]
     },
     {
       "id": "phase-3",
       "title": "Sequenced Kreg ACS Sheet Breakdown",
-      "summary": "Zero-rabbet straight cuts in exact Slice 1 → Slice 4 sequence",
+      "summary": "19 straight cuts across Slices 1–4 — zero rabbets, zero dadoes",
       "steps": [
         {
           "id": "step-p3-skim",
           "title": "Square Factory End & Trim Main Slices to Final Width",
-          "body": "Take a clean ~1/4\" skim off the factory 48\" end, then trim Slices 1–3 to exact finished crosscut widths on the Kreg ACS: Slice 1 = 25-1/2\", Slice 2 = 24\", Slice 3 = 24-1/2\" (keep Slice 3 intact until ready to rip fronts!).",
+          "body": "Take a clean ~1/4\" skim off one 48\" factory end, then trim Slices 1–3 to exact crosscut widths on the Kreg ACS: Slice 1 = 25-1/2\", Slice 2 = 24\", Slice 3 = 24-1/2\" (keep Slice 3 intact until ripping F1 & F2!).",
           "measurements": ["Slice 1: 25-1/2\"", "Slice 2: 24\"", "Slice 3: 24-1/2\""],
-          "warning": "Apply blue painter's tape or score 1/16\" deep on cross-grain veneer cuts to prevent tear-out."
+          "warning": "Tape cut lines or score 1/16\" deep on cross-grain veneer cuts to prevent tear-out."
         },
         {
           "id": "step-p3-s1",
-          "title": "Break Down Slice 1 (PRO-200 Deck + Paper Drawer Floor)",
-          "body": "Rip 24-1/2\" from Slice 1 for the PRO-200 bottom deck (T1: 24-1/2\" × 25-1/2\"). From the remaining ~23-3/8\" × 25-1/2\" section, cut the bottom paper drawer floor (B3: 23-1/8\" × 22-1/2\").",
-          "measurements": ["T1: 24-1/2\" × 25-1/2\"", "B3: 23-1/8\" × 22-1/2\""]
+          "title": "Break Down Slice 1 (PRO-200 Lower Deck + Cubby Walls)",
+          "body": "Rip 24-1/2\" for the PRO-200 lower sled deck (T1: 24-1/2\" × 25-1/2\"). From the remaining ~23-3/8\" × 25-1/2\" panel, rip T3 (8-1/2\" × 25-1/2\" full-height left wall) and three 4-1/4\"-tall walls: T4 back (23-3/4\"), T5a front (23-3/4\"), and T8 divider (24\").",
+          "measurements": ["T1: 24-1/2\" × 25-1/2\"", "T3: 8-1/2\" × 25-1/2\"", "T4/T5a: 4-1/4\" × 23-3/4\"", "T8: 4-1/4\" × 24\""]
         },
         {
           "id": "step-p3-s2",
-          "title": "Break Down Slice 2 (Brother Deck + Five 23-1/8\" Walls)",
-          "body": "Rip 24-1/2\" from Slice 2 for the Brother bottom deck (M1: 24-1/2\" × 24\"). Rotate the remaining ~23-3/8\" × 24\" offcut and rip your five 23-1/8\"-wide walls: four at 4-1/4\" H (T4, T5, B2a, B2b) and one at 5-1/4\" H (M4).",
-          "measurements": ["M1: 24-1/2\" × 24\"", "4× 4-1/4\" × 23-1/8\"", "1× 5-1/4\" × 23-1/8\""]
+          "title": "Break Down Slice 2 (Brother Sled + All 4 Runner Skirts)",
+          "body": "Rip 24-1/2\" for the Brother deck (M1: 24-1/2\" × 24\"). From the remaining ~23-3/8\" × 24\" panel, rip the three 5-1/4\" Brother walls (M3: 24\", M4 & M5: 23-1/8\") and all four 1/2\" × 24\" runner skirts (T2a/b, M2a/b).",
+          "measurements": ["M1: 24-1/2\" × 24\"", "M3: 5-1/4\" × 24\"", "M4/M5: 5-1/4\" × 23-1/8\"", "4× skirts: 1/2\" × 24\""],
+          "warning": "Use a zero-clearance push strip when ripping the narrow 1/2\" runner skirts."
         },
         {
           "id": "step-p3-s3",
-          "title": "Break Down Slice 3 (Grain-Matched Fronts + Remaining Walls & Skirts)",
-          "body": "Tape cut lines and lock the ACS fence to rip all 3 drawer fronts sequentially: 13\" (F1), 15-1/4\" (F2), then 4-3/4\" (F3). Immediately pencil-label their order and top edges! From the remaining ~14-1/2\" × 24-1/2\" strip, cut M3 (5-1/4\"×24\"), M5 (5-1/4\"×23-1/8\"), and all four 1/2\"×24\" runner skirts (T2a/b, M2a/b).",
-          "measurements": ["F1: 13\"", "F2: 15-1/4\"", "F3: 4-3/4\"", "4× skirts: 1/2\" × 24\""],
-          "warning": "Use a sacrificial push strip and zero-clearance support when ripping the narrow 1/2\" runner skirts."
+          "title": "Break Down Slice 3 (Grain-Matched Fronts + Upper Sub & Posts)",
+          "body": "Tape cut lines and lock the ACS fence to rip both drawer fronts sequentially: 18-1/4\" (F1) then 15-1/4\" (F2) — label top edges immediately! From the remaining ~14-1/4\" × 24-1/2\" strip, cut T5b (6\" × 6-1/4\" upper-left sub-panel) and T7a/b (two 4-1/4\" × 1-3/4\" corner posts).",
+          "measurements": ["F1: 18-1/4\" × 24-1/2\"", "F2: 15-1/4\" × 24-1/2\"", "T5b: 6\" × 6-1/4\"", "T7a/b: 4-1/4\" × 1-3/4\""]
         },
         {
           "id": "step-p3-s4",
-          "title": "Break Down Slice 4 (Final Three 24\" Side Walls)",
-          "body": "Orient cuts along the 48\" length of Slice 4 (~21-3/8\" × 48\") to cut the final three 4-1/4\" × 24\" walls (T3 PRO-200 left wall, plus B1a & B1b bottom drawer side walls). Set aside the large clean offcut as backup stock or divider material.",
-          "measurements": ["3× 4-1/4\" × 24\""]
+          "title": "Break Down Slice 4 (PRO-200 Upper Printer Bridge T6)",
+          "body": "Trim Slice 4 to 17-1/2\" wide and crosscut to 25-1/2\" long for the PRO-200 Upper Printer Bridge Shelf (T6). Save the remaining ~17-1/2\" × 22-3/8\" panel as clean backup stock or divider material.",
+          "measurements": ["T6: 17-1/2\" W × 25-1/2\" D"]
         }
       ]
     },
     {
       "id": "phase-4",
       "title": "Edge Banding & Finishing",
-      "summary": "Solid oak front/deck edging, veneer wall top edges, and raw hardwax oil",
+      "summary": "Solid oak edging on fronts + exposed right edges, veneer tape on walls, raw hardwax oil",
       "steps": [
         {
           "id": "step-p4-solid-edge",
-          "title": "Glue 1/8\" Solid Oak Strips to Fronts & Exposed Sled Edges",
-          "body": "Glue and clamp the long horizontal top and bottom 1/8\"×7/8\" solid white oak strips FIRST on all 3 drawer fronts (E1), then flush-trim their ends before gluing the vertical side strips (E2–E4). Also glue 1/8\" strips onto the exposed right edge of both printer sled decks (E5) to bring them to exact 24-5/8\" width.",
-          "measurements": ["Finished Fronts: 13-1/4\", 15-1/2\", 5\" × 24-3/4\" W", "Finished Decks: 24-5/8\" W"],
-          "warning": "Stick blue painter's tape right along the plywood face veneer edge while flush-trimming or block-sanding (180–220 grit by hand) so you never sand through thin oak veneer."
+          "title": "Glue 1/8\" Solid Oak Strips to Fronts & Exposed Right Edges",
+          "body": "Glue and clamp horizontal top/bottom 1/8\"×7/8\" solid oak strips (E1) FIRST on F1 & F2, flush-trim ends, then glue vertical side strips (E2, E3). Glue 1/8\" oak strips onto the exposed right edges of T1, T6, and M1 (E5).",
+          "measurements": ["Finished Fronts: 18-1/2\" & 15-1/2\" × 24-3/4\" W", "Decks T1/M1: 24-5/8\" W", "Bridge T6: 17-5/8\" W"],
+          "warning": "Tape along the face veneer edge with blue painter's tape while flush-trimming/sanding (180–220 grit by hand) so you never sand through the oak veneer."
         },
         {
           "id": "step-p4-veneer",
-          "title": "Iron On 7/8\" Oak Veneer Edge Banding on Wall Tops",
-          "body": "Apply pre-glued 7/8\" white oak veneer edge banding along the exposed top edges of all 3/4\" sled and drawer box walls, press firmly with a J-roller or wood block while cooling, and trim flush.",
+          "title": "Iron On 7/8\" Oak Veneer Tape on Exposed Wall & Bridge Edges",
+          "body": "Apply pre-glued 7/8\" white oak veneer edge banding to the exposed top edges of T3, T5b, M3–M5, the left edge of bridge T6, and the exposed inner faces of corner posts T7a/b.",
           "measurements": ["7/8\" iron-on white oak banding"]
         },
         {
           "id": "step-p4-finish",
           "title": "Apply Matte / Raw Hardwax Oil to All 6 Faces",
-          "body": "Sand lightly to 180 grit, vacuum dust, and apply Rubio Monocoat Pure/Natural or Osmo Polyx Raw to ALL 6 sides of every drawer front and sled/box component equally so moisture exchange stays balanced.",
-          "warning": "Finishing only the front face can cause panels to cup or twist over seasonal humidity swings."
+          "body": "Sand lightly to 180 grit, vacuum dust, and apply Rubio Monocoat Pure/Natural or Osmo Polyx Raw to ALL 6 sides of F1, F2, and sled panels equally to prevent warping.",
+          "warning": "Always finish both front and back faces of wide inset panels identically."
         }
       ]
     },
     {
       "id": "phase-5",
-      "title": "Sled & Drawer Box Joinery",
-      "summary": "Stacked-on-top decks, under-deck runner skirts, cord notches, and zero-dado box",
+      "title": "PIXMA 2-Level Sled & Brother Sled Assembly",
+      "summary": "Build the direct-bearing paper cubby + printer bridge (zero dadoes) and Brother sled",
       "steps": [
         {
           "id": "step-p5-notches",
-          "title": "Cut 2\" × 2\" Power Cord Notches in Printer Back Walls",
-          "body": "Notch a 2\" × 2\" square out of the bottom-left corner of both the PRO-200 back wall (T4) and Brother back wall (M4) so power cables route cleanly into the hidden left channel.",
+          "title": "Cut 2\" × 2\" Power Cord Notches in Back Walls",
+          "body": "Cut a 2\" × 2\" square notch out of the bottom-left corner of both the PRO-200 lower back wall (T4) and Brother back wall (M4) so power cords route cleanly into the left cabinet channel.",
           "measurements": ["2\" × 2\" notch at left corner of T4 & M4"]
         },
         {
           "id": "step-p5-skirts",
-          "title": "Attach Under-Deck Runner Skirts to Both Printer Sleds",
-          "body": "Glue and fasten the two 1/2\" H × 3/4\" W × 24\" D runner skirts (T2a/b, M2a/b) dead-flush along the left and right bottom edges of both printer decks using countersunk 90° screws driven up into the deck. Double-check exact SKW = 23-1/8\" between opposite skirts!",
-          "measurements": ["SKW = 23-1/8\" clear between skirts", "1/2\" vertical undermount recess"],
-          "warning": "Keep screw heads strictly flush or slightly below the 1/2\" skirt face so they never rub the undermount slides."
+          "title": "Attach Under-Deck Runner Skirts on T1 & M1",
+          "body": "Glue and fasten the 1/2\" H × 3/4\" W × 24\" D runner skirts (T2a/b on T1, M2a/b on M1) dead-flush along the left & right bottom edges using 1\" countersunk screws driven straight up into the deck. Double-check exact SKW = 23-1/8\" between skirts!",
+          "measurements": ["SKW = 23-1/8\" clear between skirts", "1/2\" undermount recess"],
+          "warning": "Keep screw heads flush or slightly recessed so they never rub the Salice slides."
         },
         {
-          "id": "step-p5-sled-walls",
-          "title": "Assemble Stacked-On-Top Walls on Both Printer Sleds",
-          "body": "Drill pocket holes strictly on the vertical corners (outside faces hidden behind oak front/left wall) at the 3/4\" jig setting. Assemble each L-tray (left wall + back wall + front sub-panel) with glue + 1-1/4\" pocket screws, then glue and screw straight up from underneath each 3/4\" deck with 1-1/2\" countersunk screws.",
-          "measurements": ["1-1/4\" pocket screws (vertical corners)", "1-1/2\" countersunk screws (through deck)"],
-          "warning": "Never rely on glue alone, and do NOT put pocket holes into the bottom edges where they could clash with the runner skirts."
+          "id": "step-p5-pixma-cubby",
+          "title": "Build PIXMA Lower Photo Paper Cubby Frame on T1",
+          "body": "Dry-fit all five vertical supports on top of lower deck T1: full-height left wall T3 (8-1/2\" H flush left), front cubby wall T5a (4-1/4\" H flush front), back cubby wall T4 (4-1/4\" H flush rear), divider wall T8 (4-1/4\" H set exactly 6-1/4\" inside T3 so its left face aligns under bridge T6), and the two 1-3/4\"-wide corner posts T7a/b flush at the front-right & back-right corners. Pocket-hole vertical corners (3/4\" setting, 1-1/4\" screws) and screw straight UP through T1 with glue + 1-1/2\" countersunk screws.",
+          "measurements": ["6-1/4\" left bay (T3 → T8)", "20-1/2\" × 4-1/4\" right cubby opening", "16-3/4\" cubby depth (T8 → right edge)"],
+          "warning": "Verify a 13.5\" × 19.5\" photo paper box slides cleanly between T7a & T7b before gluing!"
         },
         {
-          "id": "step-p5-bottom-box",
-          "title": "Assemble Bottom 13\"×19\" Paper Drawer (Zero Dadoes)",
-          "body": "Pocket-hole the 4 walls (B1a/b & B2a/b) square using glue + 1-1/4\" pocket screws (verify SKW = 23-1/8\" inside width). Place 1/2\" scrap blocks under the floor panel (B3: 23-1/8\" × 22-1/2\") so it sits recessed exactly 1/2\" up from the bottom edge, then glue and drive 1-1/2\" countersunk screws in from the outside walls.",
-          "measurements": ["1/2\" floor recess", "SKW = 23-1/8\"", "1-1/2\" outside countersunk screws"]
+          "id": "step-p5-pixma-bridge",
+          "title": "Cap Cubby with Upper Printer Bridge (T6) & Upper-Left Sub-Panel (T5b)",
+          "body": "Set the 17-1/2\" × 25-1/2\" upper bridge shelf (T6) directly ON TOP of T5a, T4, T8, and corner posts T7a/b (flush with front, back, and right edges of T1). Glue and drive 1-1/2\" countersunk screws straight DOWN through T6 into all five supports for 100% wood-to-wood bearing. Then pocket-hole upper-left sub-panel T5b (6\" H × 6-1/4\" W) onto T5a and T3 inside the left bay (flush with the front face of T5a) so you have upper screw anchors for the tall 18-1/2\" oak front without stealing 1mm of depth from the 25.2\" PRO-200!",
+          "measurements": ["Bridge sits 5.0\" above bottom of T1 (0.75 + 4.25)", "Full 25-1/2\" unobstructed printer depth"],
+          "warning": "Keep T5b strictly inside the 6-1/4\" left bay (left of T8/T6) so it never blocks the 25.2\" PRO-200."
+        },
+        {
+          "id": "step-p5-brother",
+          "title": "Assemble Bottom Brother HL-2280DW Sled on M1",
+          "body": "Pocket-hole the vertical corners of M3 (left wall), M4 (back wall), and M5 (front sub-panel) at the 3/4\" jig setting (1-1/4\" pocket screws + glue), then set the L-frame on top of M1 and fasten straight up from underneath with glue + 1-1/2\" countersunk screws.",
+          "measurements": ["M3: 5-1/4\" × 24\"", "M4/M5: 5-1/4\" × 23-1/8\""]
         }
       ]
     },
     {
       "id": "phase-6",
-      "title": "Cabinet Blocking Strips & Undermount Slide Mounting",
-      "summary": "Build out 26.0\" cavity to dead-flush 25.0\" clear and install Salice slides",
+      "title": "Cabinet Blocking Strips & Salice Slide Mounting",
+      "summary": "Build out 26.0\" cavity to 25.0\" clear and mount 2 pairs of 24\" Salice slides",
       "steps": [
         {
           "id": "step-p6-cleats",
-          "title": "Install 6× 1/2\" Cabinet Spacer Cleats Flush with Stiles",
-          "body": "Shim each 1/2\" plywood spacer cleat (C1: 2-1/2\" H × 25-1/2\" D) behind the left and right face-frame stiles at all 3 slide elevations so their inner faces sit dead-flush with the inside edges of the face frame.",
-          "measurements": ["Verify exact 25.0\" clear front & back at all 3 tiers"],
-          "warning": "Undermount slides bind immediately if the back is narrower or wider than the front — check parallel width front and back!"
+          "title": "Install 4× 1/2\" Cabinet Spacer Cleats Flush with Stiles",
+          "body": "Shim each 1/2\" plywood spacer cleat (C1: 2-1/2\" H × 25-1/2\" D) behind the left and right face-frame stiles at both slide elevations so inner faces run dead-flush with the inside edges of the face frame.",
+          "measurements": ["Verify exact 25.0\" clear front & back on both tiers"],
+          "warning": "Check parallel width front AND back — undermount slides bind if the cavity tapers."
         },
         {
           "id": "step-p6-slides",
-          "title": "Mount 24\" Salice Progressa+ Slides & Front Locking Devices",
-          "body": "Fasten all 3 pairs of 24\" slides level onto the cleats at your vertical stack elevations (Bottom: 5.25\", Middle: 10.50\", Top: 26.25\" reference). Drill rear hook fixing holes per Salice template on the back end of each runner skirt / drawer side, attach front locking devices, and test-slide all 3 boxes without fronts.",
-          "measurements": ["Bottom tier: 5.25\" floor", "Middle tier: 10.50\" floor", "Top tier: 26.25\" floor"]
+          "title": "Mount 2 Pairs of 24\" Salice Progressa+ Slides & Locking Devices",
+          "body": "Mount the bottom Brother slides (5.25\" floor reference) and top PRO-200 + Paper Stand slides (21.00\" floor reference) dead level. Drill rear hook fixing holes per Salice template on the back end of each 1/2\" runner skirt, attach front locking devices, and test-slide both sleds without fronts.",
+          "measurements": ["Bottom Brother floor: 5.25\"", "Top PRO-200 + Paper floor: 21.00\""]
         }
       ]
     },
     {
       "id": "phase-7",
-      "title": "Inset Drawer Front Mounting & Alignment",
+      "title": "Inset Drawer Front Mounting & Commissioning",
       "summary": "Tape-and-shim alignment, pan-head fastening, and final reveal dialing",
       "steps": [
         {
           "id": "step-p7-shim",
           "title": "Shim & Tape Oak Fronts in Place (Bottom Up)",
-          "body": "With all 3 sleds/drawers seated on their slides, start from the bottom front (F3) using 1/4\" spacers underneath and 1/8\" shims on both sides (confirm 1/8\"–1/4\" clearance from the left wall/trim). Apply 2–3 strips of double-sided woodworking tape to the sub-panel and press the oak front firmly into position.",
-          "measurements": ["1/4\" vertical reveals", "1/8\" side gaps"]
+          "body": "Start with bottom front F2 (15-1/2\" H) using 1/4\" spacers underneath and 1/8\" side shims. Apply 2–3 strips of double-sided woodworking tape to sub-panel M5 and press F2 in place. Repeat for top front F1 (18-1/2\" H) with 1/4\" spacers above F2.",
+          "measurements": ["Three 1/4\" vertical reveals", "1/8\" side gaps"]
         },
         {
           "id": "step-p7-fasten",
           "title": "Fasten Fronts from Behind with 1-1/4\" Pan-Head Screws",
-          "body": "Carefully pull each drawer open, pre-drill 1/8\"–5/32\" pilot holes straight through the 3/4\" sub-panel (plywood fronts don't expand across grain), and drive 4–6× 1-1/4\" pan-head screws (4 corners + 2 along top edge on printer fronts) for solid push-to-open triggering.",
+          "body": "Pull each sled open gently, pre-drill 1/8\"–5/32\" pilot holes, and drive 1-1/4\" pan-head screws from behind: on the PRO-200 sled drive 4 screws across lower cubby wall T5a plus 2 screws high up through upper-left sub-panel T5b (and optional small L-bracket at front-right edge of bridge T6 if you want extra upper-right stiffness). On the Brother sled drive 4–6 screws through M5.",
           "measurements": ["1-1/4\" pan-head screws (1/2\" bite, 1/4\" safety margin)"],
-          "warning": "Skip wood glue on the oak fronts so they remain removable and micro-adjustable."
+          "warning": "Skip wood glue on the oak fronts so they stay removable and micro-adjustable."
         },
         {
           "id": "step-p7-dial",
-          "title": "Dial In Dead-Even Reveals & Install Printers",
-          "body": "Use the Salice locking device tool-free adjusters to fine-tune crisp 1/8\" side gaps and 1/4\" vertical reveals across the grain-matched stack. Lay down the non-slip silicone shelf mats, position both printers toward the right edge of their sleds, route coiled power cords, and test push-to-open action.",
-          "measurements": ["7\"–8\" left clearance for Brother scanner lid"]
+          "title": "Dial In Reveals, Load Paper Cubby & Place Printers",
+          "body": "Use Salice locking devices' tool-free adjusters to lock in crisp 1/8\" side gaps and 1/4\" vertical reveals across the waterfall-grain stack. Slide 3–4 flat 13\"×19\" photo paper boxes + silica pack into the lower right cubby, lay non-slip silicone mats on T6 and M1, place both printers toward the right edge, and test push-to-open action.",
+          "measurements": ["~4.85\" clearance above PRO-200", "~4.15\" clearance above Brother"]
         }
       ]
     }
   ],
   "operationalNotes": [
-    "Position both printers toward the right edge of their sleds on non-slip silicone mats so the Brother flatbed scanner lid has ~7\"–8\" clearance from the left wall and the PRO-200 can pivot for rare rear manual-feed jobs.",
+    "Slide 3–4 flat 13\"×19\" photo paper boxes straight into the 20-1/2\" × 4-1/4\" right-side cubby directly beneath the PRO-200 bridge, and keep 1–2 reusable silica gel packs tucked beside them.",
+    "Use the 6-1/4\"-wide open left bay (between left wall T3 and divider wall T8) to store spare ink cartridges, 5\"×7\" paper, and route the PRO-200 power cord cleanly down to the 2\"×2\" rear notch.",
+    "Position both printers toward the right edge of their decks on non-slip silicone mats so the Brother flatbed scanner lid has ~7\"–8\" clearance from the left wall.",
     "Stack 2–3 reams of 8.5\"×11\" letter paper flat sideways behind the Brother HL-2280DW in the ~8\" open rear shelf space.",
-    "Pull out only ONE heavy printer sled at a time to protect cabinet balance and wall anchoring.",
-    "Always let the Canon PRO-200 power down via its own button/sleep (never cut power via a smart strip or wall switch) so the print head parks and seals properly.",
-    "Let the Brother laser printer cool down / enter sleep for a minute after long print jobs before closing the drawer.",
-    "Keep 1–2 reusable silica gel packs in the bottom 13\"×19\" drawer to prevent fine-art photo paper curl. Optional: add a small brass/steel barrel bolt stop on the PRO-200 sled if rapid print-head motion nudges the push-to-open latch."
+    "Pull out only ONE heavy printer sled at a time to protect cabinet balance and wall anchoring (~64 lb top sled).",
+    "Let the Canon PRO-200 power down via its own button/sleep (never cut power with a smart strip) so the print head parks and seals, and let the Brother cool for a minute after long jobs before closing."
   ]
 }
