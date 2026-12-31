@@ -4,7 +4,7 @@
   "subtitle": "Standalone Freestanding Folding Rack · 5/4 White Oak Butterfly + Flip-Up Tower · 14 Anodized Aluminum Rods (23.3 ft)",
   "revision": "v2.1",
   "updatedAt": "2026-12-31",
-  "budgetNote": "100% freestanding solid oak + aluminum build (~$255 est. total, zero plywood needed); docks into the 9\" Universal Laundry Bay Cabinet or rolls solo!",
+  "budgetNote": "100% freestanding solid 5/4 white oak + anodized aluminum build (~$255 est. total); docks into the 9\" Universal Laundry Bay Cabinet or rolls solo!",
   "renderings": [
     {
       "id": "render-rack-unfurled",
@@ -80,7 +80,7 @@
     {
       "label": "Wood Stock Needed",
       "value": "~10 bf 5/4 Oak + 2 lf 4/4 Oak",
-      "note": "Zero plywood sheet needed! Easy sedan/SUV transport"
+      "note": "Solid white oak lumber + 1/2\" anodized aluminum tubing only"
     }
   ],
   "tierStack": [
@@ -272,44 +272,8 @@
       "notes": "Waterproof Titebond III + 2–3 sealed matte coats protect all oak rails and stiles from wet garments and laundry humidity."
     }
   ],
-  "transportChecklist": [
-    {
-      "id": "tr-rack-car",
-      "title": "Zero 4'×8' plywood — fits in ANY sedan or SUV!",
-      "detail": "Longest material is 6-ft aluminum tubing (or pre-cut 21\" rods) and rough-cut 4'–6' lengths of 5/4 white oak boards (longest piece is only 31-1/2\").",
-      "tag": "Vehicle fit"
-    },
-    {
-      "id": "tr-rack-oak",
-      "title": "Hand-pick straight, flat 5/4 kiln-dried white oak boards",
-      "detail": "Sight down each board at Peach State or Georgia Hardwoods to avoid twist — thin 1\" × 1-3/4\" ladder stiles stay dead straight when cut from rift/straight grain.",
-      "tag": "At yard"
-    },
-    {
-      "id": "tr-rack-tubes",
-      "title": "Verify clear-anodized satin finish on 1/2\" aluminum tubes",
-      "detail": "Confirm clear-anodized (never raw mill-finish) and ask Metal Supermarkets to pre-cut 14× 21\" rods if you want to skip tube cutting at home!",
-      "tag": "Metal check"
-    },
-    {
-      "id": "tr-rack-acclimate",
-      "title": "Acclimate 5/4 oak indoors 48 hrs before ripping stiles",
-      "detail": "Stack flat indoors away from garage moisture so stiles don't bow after milling.",
-      "tag": "Home storage"
-    }
-  ],
-  "transportNotes": [
-    {
-      "title": "Easy Sedan / SUV Pickup — No Full Sheets Needed!",
-      "badge": "Max 31-1/2\" wood parts",
-      "body": "Because this standalone project uses only 5/4 solid white oak and 1/2\" anodized aluminum tubing, every lumber board can be rough-crosscut to 36\"–48\" lengths at the yard so it fits cleanly inside any trunk or back seat."
-    },
-    {
-      "title": "Anodized vs. Raw Mill Aluminum (Crucial!)",
-      "badge": "Anodized ONLY",
-      "body": "Skip raw un-anodized hardware-store aluminum rods (they oxidize and leave gray streaks on damp white cotton). Source 1/2\" OD × 0.065\" wall clear-anodized 6061/6063 tubing from Metal Supermarkets Atlanta, OnlineMetals, or McMaster-Carr."
-    }
-  ],
+  "transportChecklist": [],
+  "transportNotes": [],
   "suppliers": [
     {
       "name": "Peach State Lumber Products Inc",

@@ -571,9 +571,14 @@ button {
    Navigation Tabs (Rail on Desktop/Tablet, Fixed Bottom Bar on Mobile)
    ========================================================================== */
 
+[hidden] {
+  display: none !important;
+}
+
 .tab-nav {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   gap: 5px;
   background: var(--surface);
   border: 1px solid var(--border);

@@ -281,16 +281,33 @@
   // Render Everything
   // --------------------------------------------------------------------------
 
+  function hasPlywoodSheet() {
+    return Boolean(activeProject?.sheets?.length);
+  }
+
   function renderAll() {
     if (!activeProject) return;
+    const hasSheets = hasPlywoodSheet();
+    const trTab = $('tab-transport');
+    if (trTab) trTab.hidden = !hasSheets;
+    const sliceGroupBtn = $('group-slice-btn');
+    if (sliceGroupBtn) sliceGroupBtn.hidden = !hasSheets;
+    if (!hasSheets && state.cutGroupBy === 'slice') {
+      state.cutGroupBy = 'material';
+      document.querySelectorAll('[data-cut-group]').forEach((b) =>
+        b.classList.toggle('active', b.dataset.cutGroup === state.cutGroupBy)
+      );
+    }
+
     renderMasthead();
     renderProgress();
     renderCutList();
     renderSheetTab();
     renderShoppingTab();
-    renderTransportTab();
+    if (hasSheets) renderTransportTab();
     renderBuildTab();
-    applyActiveTab(state.activeTab, false);
+    const nextTab = !hasSheets && state.activeTab === 'transport' ? 'cuts' : state.activeTab;
+    applyActiveTab(nextTab, false);
   }
 
   function renderMasthead() {
@@ -678,7 +695,7 @@
             ${
               partChips
                 ? `<div class="render-parts-block">
-                    <div class="render-parts-label">${effectiveMode === 'blueprint' ? 'Parts in This Assembly (Tap to Inspect / Highlight)' : 'Key Parts (Tap to Highlight on 2D Sheet)'}</div>
+                    <div class="render-parts-label">${effectiveMode === 'blueprint' ? 'Parts in This Assembly (Tap to Inspect / Highlight)' : sheet ? 'Key Parts (Tap to Highlight on 2D Sheet)' : 'Key Parts in This Assembly (Tap to View in Cut List)'}</div>
                     <div class="render-parts-row">${partChips}</div>
                   </div>`
                 : ''
@@ -1356,6 +1373,9 @@
   // --------------------------------------------------------------------------
 
   function applyActiveTab(tabName, persist = true) {
+    if (tabName === 'transport' && !hasPlywoodSheet()) {
+      tabName = 'cuts';
+    }
     state.activeTab = tabName;
     if (persist) saveState();
 
