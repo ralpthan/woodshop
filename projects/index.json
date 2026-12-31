@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "updatedAt": "2026-12-31",
   "projects": [
     {
@@ -13,6 +13,13 @@
       "id": "hidden-bookshelf-door",
       "title": "Hidden Oak Bookshelf Door",
       "file": "hidden-bookshelf-door.json",
+      "revision": "v1.0",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "id": "laundry-drying-rack",
+      "title": "Pull-Out Twin Drying Rack",
+      "file": "laundry-drying-rack.json",
       "revision": "v1.0",
       "updatedAt": "2026-12-31"
     }

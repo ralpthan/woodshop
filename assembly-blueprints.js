@@ -618,6 +618,327 @@
           joinery: 'Drops 1-1/2" flush with room-side oak paneling, hiding the 3/4" top clearance gap and retractable steel pin with 3/4" light overlap.'
         }
       ]
+    },
+
+    'render-rack-unfurled': {
+      title: 'Pull-Out Twin Drying Rack — Butterfly Wings + Flip-Up Extensions',
+      subtitle: 'Front-right 3/4 isometric view · 5/4 solid white oak wings · 14 brushed anodized aluminum rods · 61-3/4" tall unfurled',
+      viewHint: 'FRONT-RIGHT 3/4 VIEW · BUTTERFLY + FLIP-UP TWIN TOWER',
+      viewBox: { w: 720, h: 560 },
+      scale: 4.9,
+      origin: { x: 414, y: 378 },
+      parts: [
+        {
+          id: 'C1-2', cutId: 'cut-caster-shoes', code: 'C1–2', name: 'Left Wing Staggered Soft-PU Casters',
+          dim: '2× 1-1/2" soft-PU @ 3-1/2" & 19-1/2"', palette: 'steel',
+          box: [3.0, 5.0, 0.0, 1.5, 2.0, 2.0],
+          explode: [-5.5, 0.0, -5.0],
+          labelPos: [102, 504],
+          joinery: 'Bolted under oak Caster Shoe CS1 (z = 0..2"). Staggered 4" ahead of right casters so all 4 wheels swivel 360° with +1.57" clearance!'
+        },
+        {
+          id: 'C3-4', cutId: 'cut-caster-shoes', code: 'C3–4', name: 'Right Wing Staggered Soft-PU Casters',
+          dim: '2× 1-1/2" soft-PU @ 7-1/2" & 23-1/2"', palette: 'steel',
+          box: [5.5, 22.0, 0.0, 1.5, 2.0, 2.0],
+          explode: [5.5, 0.0, -5.0],
+          labelPos: [586, 514],
+          joinery: 'Bolted under oak Caster Shoe CS2. Carries 100% of wet laundry weight directly onto the laundry floor with zero slide sag.'
+        },
+        {
+          id: 'SP1', cutId: 'cut-spine-post', code: 'SP1', name: 'Rear Center Butterfly Spine Post',
+          dim: '2-3/4" W × 2" D × 33-3/4" H (lam)', palette: 'post',
+          box: [3.6, 0.0, 2.0, 2.8, 1.75, 33.75],
+          explode: [0.0, -9.5, 0.0],
+          labelPos: [594, 246],
+          joinery: 'Laminated 5/4 oak backbone. Takes 3× stainless hinges per wing and connects at top to the 26" overhead guide slide via a 1/4" slip bracket.'
+        },
+        {
+          id: 'W-L', cutId: 'cut-wing-stiles', code: 'W-L', name: 'Lower Left Butterfly Wing Frame',
+          dim: '1" thick × 25-1/2" D × 33-3/4" H', palette: 'wall',
+          box: [3.0, 2.0, 2.0, 1.0, 25.5, 33.75],
+          explode: [-6.0, 0.0, 0.0],
+          labelPos: [86, 360],
+          joinery: '5/4 solid white oak ladder frame carrying 4 lower aluminum rods + permanently anchored to Flush Oak Front FP1.'
+        },
+        {
+          id: 'R-LO', cutId: 'cut-alum-rods', code: 'R1', name: 'Lower Aluminum Rod #1',
+          dim: '1/2" OD × 23" anodized aluminum', palette: 'steel',
+          box: [3.25, 4.0, 10.0, 0.5, 21.5, 0.6],
+          explode: [-6.0, 0.0, 0.0],
+          labelPos: null,
+          joinery: 'Seats 1/2" deep into blind Forstner sockets on both 1" thick stiles.'
+        },
+        {
+          id: 'R-LO2', cutId: 'cut-alum-rods', code: 'R2', name: 'Lower Aluminum Rod #2',
+          dim: '1/2" OD × 23" anodized aluminum', palette: 'steel',
+          box: [3.25, 4.0, 17.0, 0.5, 21.5, 0.6],
+          explode: [-6.0, 0.0, 0.0],
+          labelPos: null,
+          joinery: 'Clear-anodized 6061/6063 aluminum resists laundry moisture and never smudges damp white fabrics.'
+        },
+        {
+          id: 'R-LO3', cutId: 'cut-alum-rods', code: 'R1–4', name: 'Lower Left Anodized Aluminum Rods (4×)',
+          dim: '4× 1/2" OD × 23" (22" clear)', palette: 'steel',
+          box: [3.25, 4.0, 24.0, 0.5, 21.5, 0.6],
+          explode: [-6.0, 0.0, 0.0],
+          labelPos: [86, 422],
+          joinery: '4 horizontal 1/2" OD brushed anodized aluminum rods per lower wing (6-1/4" vertical spacing), seated 1/2" deep with clear silicone.'
+        },
+        {
+          id: 'W-R', cutId: 'cut-wing-stiles', code: 'W-R', name: 'Lower Right Butterfly Wing Frame',
+          dim: '1" thick × 25-1/2" D × 33-3/4" H', palette: 'wall',
+          box: [6.0, 2.0, 2.0, 1.0, 25.5, 33.75],
+          explode: [6.5, 0.0, 0.0],
+          labelPos: [612, 378],
+          joinery: 'Mirror twin wing on right side of SP1; held flush against FP1 by a concealed rare-earth catch magnet until you swing it open.'
+        },
+        {
+          id: 'R-RO', cutId: 'cut-alum-rods', code: 'R5', name: 'Lower Right Rod',
+          dim: '1/2" OD × 23" anodized aluminum', palette: 'steel',
+          box: [6.25, 4.0, 13.0, 0.5, 21.5, 0.6],
+          explode: [6.5, 0.0, 0.0],
+          labelPos: null,
+          joinery: '1/2" OD anodized aluminum drying rod.'
+        },
+        {
+          id: 'R-RO2', cutId: 'cut-alum-rods', code: 'R5–8', name: 'Lower Right Anodized Aluminum Rods (4×)',
+          dim: '4× 1/2" OD × 23" (22" clear)', palette: 'steel',
+          box: [6.25, 4.0, 23.0, 0.5, 21.5, 0.6],
+          explode: [6.5, 0.0, 0.0],
+          labelPos: [610, 444],
+          joinery: '4 horizontal 1/2" OD anodized aluminum rods on right butterfly wing — paired with W-L for 14.7 linear ft in butterfly-only mode.'
+        },
+        {
+          id: 'U-L', cutId: 'cut-upper-stiles', code: 'U-L', name: 'Upper Flip-Up Left Extension Frame',
+          dim: '1" thick × 25-1/2" D × 26" H', palette: 'bridge',
+          box: [3.0, 2.0, 35.75, 1.0, 25.5, 26.0],
+          explode: [-6.0, 0.0, 5.5],
+          labelPos: [94, 152],
+          joinery: 'Folds 180° flat downward on OUTER left face of W-L for storage; flips up wood-to-wood onto W-L top rail for 61-3/4" tall hanging.'
+        },
+        {
+          id: 'R-UL', cutId: 'cut-alum-rods', code: 'R9', name: 'Upper Left Rod',
+          dim: '1/2" OD × 23" anodized aluminum', palette: 'steel',
+          box: [3.25, 4.0, 43.0, 0.5, 21.5, 0.6],
+          explode: [-6.0, 0.0, 5.5],
+          labelPos: null,
+          joinery: '1/2" OD anodized aluminum rod for shirts & hoodies.'
+        },
+        {
+          id: 'R-UL2', cutId: 'cut-alum-rods', code: 'R9–14', name: 'Upper Extension Aluminum Rods (6×)',
+          dim: '6× 1/2" OD × 23" (3 per upper wing)', palette: 'steel',
+          box: [3.25, 4.0, 53.0, 0.5, 21.5, 0.6],
+          explode: [-6.0, 0.0, 5.5],
+          labelPos: [96, 86],
+          joinery: 'Adds 11 extra linear feet at 42"–60" height for full-length dress shirts, sweaters, hoodies, and pants (25.7 ft grand total!).'
+        },
+        {
+          id: 'U-R', cutId: 'cut-upper-stiles', code: 'U-R', name: 'Upper Flip-Up Right Extension Frame',
+          dim: '1" thick × 25-1/2" D × 26" H', palette: 'bridge',
+          box: [6.0, 2.0, 35.75, 1.0, 25.5, 26.0],
+          explode: [6.5, 0.0, 5.5],
+          labelPos: [604, 136],
+          joinery: 'Folds 180° flat downward on OUTER right face of W-R; flip up either side independently or both together!'
+        },
+        {
+          id: 'R-UR', cutId: 'cut-alum-rods', code: 'R12', name: 'Upper Right Rod',
+          dim: '1/2" OD × 23" anodized aluminum', palette: 'steel',
+          box: [6.25, 4.0, 47.0, 0.5, 21.5, 0.6],
+          explode: [6.5, 0.0, 5.5],
+          labelPos: null,
+          joinery: '1/2" OD anodized aluminum drying rod.'
+        },
+        {
+          id: 'HNG', cutId: 'cut-upper-rails', code: 'HNG', name: '180° Stainless Hinges & Slide Lock-Bolts',
+          dim: '4× 304 SS hinges + 4× barrel bolts', palette: 'bronze',
+          box: [6.8, 12.0, 34.5, 0.5, 3.0, 2.8],
+          explode: [9.0, 0.0, 2.6],
+          labelPos: [608, 306],
+          joinery: 'Mortised on outer faces across the horizontal seam; stainless slide barrel lock-bolts lock flipped-up wings dead rigid vertically.'
+        },
+        {
+          id: 'FP1', cutId: 'cut-front-panel', code: 'FP1', name: 'Flush Rift-Oak Front Panel',
+          dim: '36-3/4" H × 9-3/4" W × 3/4"', palette: 'front', translucent: true,
+          box: [0.125, 27.5, 0.5, 9.75, 0.75, 36.75],
+          explode: [0.0, 12.0, -1.0],
+          labelPos: [242, 514],
+          joinery: 'Screwed permanently from behind to W-L; overlaps W-R with a rare-earth magnet catch so the closed bay looks like a single seamless oak door.'
+        }
+      ]
+    },
+
+    'render-rack-hinge': {
+      title: 'Flip-Up Joint, Aluminum Rod Socket & Ceiling Guide Cutaway',
+      subtitle: 'Macro woodworking cutaway · 5/4 (1") oak stiles · 1/2" blind rod sockets · 180° SS hinge + slide barrel lock',
+      viewHint: 'MACRO JOINT CUTAWAY · WOOD-TO-WOOD LOCKING FLIP-UP SEAM',
+      viewBox: { w: 720, h: 480 },
+      scale: 16.0,
+      origin: { x: 346, y: 268 },
+      parts: [
+        {
+          id: 'WL-S', cutId: 'cut-wing-stiles', code: 'WL-S', name: 'Lower Wing Vertical Stile (Cutaway)',
+          dim: '1" thick × 1-3/4" wide white oak', palette: 'wall',
+          box: [0.0, 0.0, 0.0, 1.0, 1.75, 6.0],
+          explode: [0.0, 0.0, -1.6],
+          labelPos: [104, 396],
+          joinery: '5/4 (1" finished) white oak leaves a solid 1/4" wood cheek on both sides of every 1/2" blind aluminum rod hole.'
+        },
+        {
+          id: 'WL-T', cutId: 'cut-wing-rails', code: 'WL-R', name: 'Lower Wing Top Rail',
+          dim: '1" × 1-3/4" × 22" W', palette: 'deck',
+          box: [0.0, 1.75, 4.25, 1.0, 9.5, 1.75],
+          explode: [0.0, 0.0, -1.6],
+          labelPos: [194, 434],
+          joinery: 'Flat bearing surface at z = 35-3/4". Upper wing rests 100% wood-to-wood directly on top when unfolded.'
+        },
+        {
+          id: 'ROD1', cutId: 'cut-alum-rods', code: 'ROD-L', name: 'Lower 1/2" Anodized Aluminum Rod',
+          dim: '1/2" OD × 0.065" wall × 23" L', palette: 'steel',
+          box: [0.25, 1.25, 1.5, 0.5, 10.0, 0.5],
+          explode: [0.0, 2.5, -1.6],
+          labelPos: [586, 408],
+          joinery: 'Seats 1/2" deep into precision 1/2" Forstner blind socket with a dab of clear silicone — zero rattle and <0.01" deflection under wet jeans.'
+        },
+        {
+          id: 'UL-B', cutId: 'cut-upper-rails', code: 'UL-R', name: 'Upper Flip-Up Bottom Rail',
+          dim: '1" × 1-3/4" × 22" W', palette: 'bridge',
+          box: [0.0, 1.75, 6.0, 1.0, 9.5, 1.75],
+          explode: [0.0, 0.0, 2.2],
+          labelPos: [584, 178],
+          joinery: 'Rotates 180° upward onto WL-R; transfers all upper garment load straight down through the lower frame into the floor casters.'
+        },
+        {
+          id: 'UL-S', cutId: 'cut-upper-stiles', code: 'UL-S', name: 'Upper Flip-Up Vertical Stile',
+          dim: '1" thick × 1-3/4" wide white oak', palette: 'front',
+          box: [0.0, 0.0, 6.0, 1.0, 1.75, 6.0],
+          explode: [0.0, 0.0, 2.2],
+          labelPos: [112, 134],
+          joinery: 'Aligns dead-flush end-to-end with WL-S when flipped up and locked with the stainless slide barrel bolt.'
+        },
+        {
+          id: 'ROD2', cutId: 'cut-alum-rods', code: 'ROD-U', name: 'Upper 1/2" Anodized Aluminum Rod',
+          dim: '1/2" OD × 0.065" wall × 23" L', palette: 'steel',
+          box: [0.25, 1.25, 9.75, 0.5, 10.0, 0.5],
+          explode: [0.0, 2.5, 2.2],
+          labelPos: [584, 114],
+          joinery: 'Clear-anodized satin surface stays silky smooth for delicates and never leaves dark aluminum oxide marks on wet white cotton.'
+        },
+        {
+          id: 'HNG-F', cutId: null, code: 'HNG-F', name: 'Mortised 180° Stainless Folding Hinge',
+          dim: '304 stainless · outer face seam', palette: 'bronze',
+          box: [1.0, 2.5, 4.6, 0.25, 2.5, 2.8],
+          explode: [2.8, 0.0, 0.3],
+          labelPos: [594, 314],
+          joinery: 'Mounted on the OUTER face of the wing (2 per wing) so the upper frame swings 180° flat downward along the outside for 5-1/4" slim storage.'
+        },
+        {
+          id: 'LOCK', cutId: null, code: 'LOCK', name: 'Stainless Slide Barrel Lock-Bolt',
+          dim: '2"–2-1/2" 304 stainless bolt', palette: 'steel',
+          box: [0.25, -0.35, 4.4, 0.5, 0.35, 3.2],
+          explode: [0.0, -2.8, 0.3],
+          labelPos: [590, 246],
+          joinery: 'Mounted on front & rear stile edges across the fold seam; slide up to lock the 62" upper wing dead rigid against tipping or folding.'
+        },
+        {
+          id: 'GLIDE', cutId: 'cut-track-cleat', code: 'GLIDE', name: '26" Overhead Ceiling Guide Slide',
+          dim: 'Flat-mounted under H-TRK · 1/4" slip', palette: 'post',
+          box: [4.5, -2.5, 9.0, 2.0, 11.0, 0.75],
+          explode: [3.5, -2.0, 3.0],
+          labelPos: [338, 62],
+          joinery: 'Bolts flat under H-TRK and links to top of Spine SP1 via a 1/4"-slotted L-bracket — tracks straight and prevents tipping without bearing vertical weight.'
+        }
+      ]
+    },
+
+    'render-rack-bay': {
+      title: '10" White Oak Housing Bay & Folded 5-1/4" Twin Cart Stack',
+      subtitle: 'Front-right 3/4 isometric view · 8-1/2" clear bay · zero floor threshold · wall-anchored anti-tip cabinet',
+      viewHint: 'FRONT-RIGHT 3/4 VIEW · 10" WASHER/DRYER HOUSING BAY',
+      viewBox: { w: 720, h: 520 },
+      scale: 6.0,
+      origin: { x: 388, y: 344 },
+      parts: [
+        {
+          id: 'H-BK', cutId: 'cut-housing-back', code: 'H-BK', name: 'Full-Height Rear Shear Panel',
+          dim: '37-1/4" H × 8-1/2" W × 3/4"', palette: 'wall',
+          box: [0.75, 0.0, 0.0, 8.5, 0.75, 37.25],
+          explode: [0.0, -9.0, 0.0],
+          labelPos: [586, 108],
+          joinery: 'Runs full height between H-L & H-R at the rear so the entire floor stays wide open with zero threshold for the rolling casters.'
+        },
+        {
+          id: 'H-CL', cutId: 'cut-wall-cleat', code: 'H-CL', name: 'Top-Rear Wall Anchor Cleat',
+          dim: '8-1/2" W × 4" H × 3/4"', palette: 'post',
+          box: [0.75, 0.75, 33.25, 8.5, 0.75, 4.0],
+          explode: [0.0, -5.5, 2.0],
+          labelPos: [582, 162],
+          joinery: 'Drive two 3" structural screws through H-CL & H-BK into a rear wall stud so the housing anchors the 62" unfurled rack rock-solid.'
+        },
+        {
+          id: 'H-L', cutId: 'cut-housing-left', code: 'H-L', name: 'Left Housing Side Panel',
+          dim: '37-1/4" H × 29" D × 3/4"', palette: 'deck',
+          box: [0.0, 0.0, 0.0, 0.75, 29.0, 37.25],
+          explode: [-11.0, 0.0, 0.0],
+          labelPos: [86, 224],
+          joinery: 'Vertical-grain rift white oak ply; sits cleanly on laundry floor with 1/4" gap beside washer so spin vibration never rattles it.'
+        },
+        {
+          id: 'H-R', cutId: 'cut-housing-right', code: 'H-R', name: 'Right Housing Side Panel',
+          dim: '37-1/4" H × 29" D × 3/4"', palette: 'deck',
+          box: [9.25, 0.0, 0.0, 0.75, 29.0, 37.25],
+          explode: [11.0, 0.0, 0.0],
+          labelPos: [614, 336],
+          joinery: 'Cut identically with H-L using locked ACS stop; iron on 7/8" white oak veneer tape along exposed front 37-1/4" edge.'
+        },
+        {
+          id: 'G1', cutId: 'cut-guide-strips', code: 'G1', name: 'Left Bay Alignment Guide Strip',
+          dim: '26" D × 1-1/2" H (w/ UHMW tape)', palette: 'skirt',
+          box: [0.75, 1.5, 0.0, 0.75, 26.0, 1.5],
+          explode: [-6.5, 0.0, -2.5],
+          labelPos: [94, 412],
+          joinery: 'Screwed flush inside bottom-left edge + lined with slick UHMW tape to gently center the rolling cart as you push it home.'
+        },
+        {
+          id: 'G2', cutId: 'cut-guide-strips', code: 'G2', name: 'Right Bay Alignment Guide Strip',
+          dim: '26" D × 1-1/2" H (w/ UHMW tape)', palette: 'skirt',
+          box: [8.5, 1.5, 0.0, 0.75, 26.0, 1.5],
+          explode: [6.5, 0.0, -2.5],
+          labelPos: [604, 434],
+          joinery: 'Matches G1 along inside bottom-right edge; keeps casters & folded upper wings centered with +1-5/8" side clearance.'
+        },
+        {
+          id: 'CART', cutId: 'cut-wing-stiles', code: 'STACK', name: 'Folded 5-1/4" Twin-Wing Cart (Ref)',
+          dim: '5-1/4" W × 26-3/4" D × 35-3/4" H', palette: 'paper', ghost: true,
+          box: [2.375, 1.25, 0.0, 5.25, 26.75, 35.75],
+          explode: [0.0, 6.0, 0.0],
+          labelPos: [588, 250],
+          joinery: 'All 4 folding oak wings (U-L + W-L + SP1 + W-R + U-R) + 14 aluminum rods nest to just 5-1/4" wide inside the 8-1/2" clear bay!'
+        },
+        {
+          id: 'H-TRK', cutId: 'cut-track-cleat', code: 'H-TRK', name: 'Overhead Slide Mount Cleat + 26" Slide',
+          dim: '28" D × 4" W (z = 36.0"..37.25")', palette: 'steel',
+          box: [3.0, 0.75, 36.0, 4.0, 28.0, 1.25],
+          explode: [0.0, 0.0, 5.5],
+          labelPos: [128, 114],
+          joinery: 'Glued & screwed dead-center under H-TOP; mounts the flat 26\" overhead guide slide linking directly to Rear Spine SP1.'
+        },
+        {
+          id: 'H-TOP', cutId: 'cut-housing-top', code: 'H-TOP', name: 'Housing Countertop Deck',
+          dim: '10" W × 29" D × 3/4" (38" H)', palette: 'bridge',
+          box: [0.0, 0.0, 37.25, 10.0, 29.0, 0.75],
+          explode: [0.0, 0.0, 10.0],
+          labelPos: [336, 54],
+          joinery: 'Sits directly on top of H-L, H-R & H-BK at standard 38.0" washer/dryer counter height (omit if tucking under a shared laundry counter).'
+        },
+        {
+          id: 'FP1', cutId: 'cut-front-panel', code: 'FP1', name: 'Flush Rift-Oak Front Panel',
+          dim: '36-3/4" H × 9-3/4" W (1/8" reveal)', palette: 'front', translucent: true,
+          box: [0.125, 28.25, 0.5, 9.75, 0.75, 36.75],
+          explode: [0.0, 14.0, 0.0],
+          labelPos: [178, 464],
+          joinery: 'Conceals the entire folded rack flush between washer & dryer behind a clean 1/8" shadow reveal and top brushed aluminum finger pull.'
+        }
+      ]
     }
   };
 

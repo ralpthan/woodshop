@@ -1,0 +1,871 @@
+{
+  "id": "laundry-drying-rack",
+  "title": "Pull-Out Twin Drying Rack",
+  "subtitle": "10\" Washer/Dryer Bay · Butterfly Book-Fold + Flip-Up Double-Decker · 14 Brushed Aluminum Rods (25.7 ft)",
+  "revision": "v1.0",
+  "updatedAt": "2026-12-31",
+  "budgetNote": "1-sheet oak housing + 5/4 oak wings + 1/2\" anodized aluminum rods (~$447 est. total); tap any price pill to log receipts",
+  "renderings": [
+    {
+      "id": "render-rack-unfurled",
+      "tabLabel": "Butterfly + Flip-Up Tower",
+      "title": "Unfurled 62\" Double-Decker Twin Drying Rack — Butterfly Wings + Flip-Up Extensions",
+      "dims": "61-3/4\" H × ~46\"–52\" W open · 5-1/4\" folded stack · 14 aluminum rods",
+      "image": "assets/laundry-drying-rack/rack-unfurled-tower.jpg",
+      "description": "Pulls straight forward 26\" out of a slim 10\" white oak bay on 4 staggered floor-rolling soft-PU casters, swings open left & right like a book on a tethered rear spine, and unfolds dual 26\" upper extension wings 180° straight up for full-length shirts, hoodies, and pants.",
+      "highlights": [
+        "3-mode versatility: quick pull-out, side-by-side V-butterfly (35-3/4\" H), or full 61-3/4\" tall double-decker twin tower",
+        "14× 1/2\" OD brushed anodized aluminum rods (8 lower + 6 upper @ 22\" clear = 25.7 linear ft, zero rust & zero sag)",
+        "4× staggered 1-1/2\" soft-PU floor casters carry 100% of wet laundry weight (+1.57\" wheel-to-wheel swivel clearance)",
+        "Rear center spine (SP1) stays tethered to the 26\" ceiling guide slide — acts as a permanent anti-tip anchor when loaded"
+      ],
+      "cutIds": [
+        "cut-wing-stiles",
+        "cut-wing-rails",
+        "cut-upper-stiles",
+        "cut-upper-rails",
+        "cut-spine-post",
+        "cut-caster-shoes",
+        "cut-alum-rods",
+        "cut-front-panel"
+      ]
+    },
+    {
+      "id": "render-rack-hinge",
+      "tabLabel": "Flip-Up Hinge & Rod Joint",
+      "title": "180° Stainless Folding Hinge, Slide Lock-Bolt, Aluminum Rod Socket & Ceiling Guide",
+      "dims": "5/4 (1\" thick) oak stiles · 1/2\" blind rod sockets · 1/4\" vertical track slip",
+      "image": "assets/laundry-drying-rack/rack-hinge-detail.jpg",
+      "description": "When flipped up 180°, each upper extension frame rests 100% wood-to-wood directly on top of the lower wing's top rail and locks rigidly vertical with a brushed stainless slide barrel bolt. Every 1/2\" OD anodized aluminum tube seats 1/2\" deep into precision blind sockets inside 1\" thick solid white oak stiles.",
+      "highlights": [
+        "1\" thick (5/4) solid white oak stiles leave a generous 1/4\" wood cheek on both sides of every 1/2\" aluminum rod hole",
+        "Upper wings fold flat downward on the OUTSIDE faces of W-L & W-R (z = 9-3/4\"..35-3/4\"), staying 7-3/4\" clear of floor casters",
+        "304 stainless steel 180° folding hinges + slide barrel lock bolts resist humid laundry room moisture forever",
+        "26\" heavy-duty ball-bearing guide slide mounted flat under H-TOP connects to SP1 via a 1/4\" vertical-slip bracket"
+      ],
+      "cutIds": [
+        "cut-wing-stiles",
+        "cut-wing-rails",
+        "cut-upper-stiles",
+        "cut-upper-rails",
+        "cut-alum-rods",
+        "cut-track-cleat"
+      ]
+    },
+    {
+      "id": "render-rack-bay",
+      "tabLabel": "10\" Housing Bay (Closed)",
+      "title": "Flush 10\" Rift-Cut White Oak Washer/Dryer Housing Bay & Folded Stack",
+      "dims": "10\" W × 38\" H × 29\" D · 8-1/2\" clear bay · 5-1/4\" folded bundle",
+      "image": "assets/laundry-drying-rack/rack-closed-bay.jpg",
+      "description": "Freestanding 3/4\" rift-cut white oak plywood cabinet matching standard 38\" washer/dryer counter height. The entire 4-frame folded stack measures just 5-1/4\" wide inside the 8-1/2\" interior bay, giving +1-5/8\" side clearance so the casters and hinges glide in silently behind a single seamless oak front.",
+      "highlights": [
+        "Single seamless vertical-grain oak front (FP1: 9-3/4\" × 36-3/4\") attaches permanently to left wing W-L with a concealed magnet holding W-R flush",
+        "Zero-dado, zero-rabbet 1-sheet build (9 parts, 72.7% yield) leaving a clean 21-1/4\" × 48\" spare oak plywood panel",
+        "Full-height 3/4\" rear shear panel (H-BK) + wall anchor cleat (H-CL) keep the narrow housing dead plumb without any bottom floor threshold",
+        "2× floor-level low-friction bay alignment strips (G1/G2) keep the rolling stack centered as you push it home"
+      ],
+      "cutIds": [
+        "cut-housing-left",
+        "cut-housing-right",
+        "cut-housing-top",
+        "cut-housing-back",
+        "cut-front-panel",
+        "cut-track-cleat",
+        "cut-wall-cleat",
+        "cut-guide-strips"
+      ]
+    }
+  ],
+  "specs": [
+    {
+      "label": "Washer/Dryer Housing",
+      "value": "10.0\" W × 38.0\" H × 29.0\" D",
+      "note": "Fits 10\"–12\" gap (8-1/2\" clear bay) · trim H-TOP/H-BK 1\" for a 9\" gap"
+    },
+    {
+      "label": "Folded Stack Thickness",
+      "value": "5-1/4\" W × 27-1/2\" D × 35-3/4\" H",
+      "note": "+1-5/8\" clear per side inside 8-1/2\" bay · zero hinge or caster rub"
+    },
+    {
+      "label": "Unfurled Twin Tower",
+      "value": "61-3/4\" H × ~46\"–52\" W (V-Open)",
+      "note": "35-3/4\" H in butterfly-only mode · 61-3/4\" H with upper wings flipped up"
+    },
+    {
+      "label": "Aluminum Drying Rods",
+      "value": "14× 1/2\" OD × 23\" Anodized Tubes",
+      "note": "8 lower + 6 upper (22\" clear span ea) = 25.7 linear ft · 0.065\" wall"
+    },
+    {
+      "label": "Roll & Anti-Tip System",
+      "value": "4× 1-1/2\" Soft-PU Casters + 26\" Top Slide",
+      "note": "Staggered floor casters carry 100% of load · ceiling guide prevents tipping"
+    },
+    {
+      "label": "Sheet & Solid Lumber",
+      "value": "1× 3/4\" Oak Ply + ~10 bf 5/4 Oak",
+      "note": "2 rough store cuts (38-1/4\" × 48\") fit any SUV + 5× 6-ft aluminum tubes"
+    }
+  ],
+  "tierStack": [
+    {
+      "tier": "Flip-Up Upper Extensions (U-L & U-R, 6 Rods)",
+      "allocation": "26.0\" H",
+      "elevation": "35.75\" → 61.75\"",
+      "setup": "3× 1/2\" aluminum rods per side (6-1/4\" vertical spacing); folds flat down outside W-L/W-R (z = 9-3/4\"..35-3/4\") when stowed"
+    },
+    {
+      "tier": "Overhead Guide Track Zone (Inside Housing)",
+      "allocation": "1-1/4\" drop",
+      "elevation": "36.00\" → 37.25\"",
+      "setup": "26\" heavy-duty ball-bearing slide mounted flat under H-TOP; connects to Rear Spine SP1 via 1/4\" vertical-slip anti-tip bracket"
+    },
+    {
+      "tier": "Lower Butterfly Wings (W-L & W-R, 8 Rods)",
+      "allocation": "33-3/4\" H",
+      "elevation": "2.00\" → 35.75\"",
+      "setup": "4× 1/2\" aluminum rods per side (6-1/4\" vertical spacing); swings open 90°–160° V-shape on 3× stainless spine hinges"
+    },
+    {
+      "tier": "Staggered Floor-Rolling Soft-PU Casters",
+      "allocation": "2.00\" H",
+      "elevation": "0.00\" → 2.00\"",
+      "setup": "4× 1-1/2\" non-marking soft-PU plate swivel casters staggered along bottom oak shoes (+1.57\" wheel clearance, +1.80\" wall clearance)"
+    }
+  ],
+  "cutAlerts": [
+    {
+      "title": "Measure Your Washer/Dryer Gap & Height First!",
+      "body": "Baseline housing is 10.0\" W × 38.0\" H × 29.0\" D (8-1/2\" interior bay). If your gap is 9\" wide, trim H-TOP, H-BK, H-CL, and FP1 by 1\" (7-1/2\" clear bay still leaves +1-1/8\" clearance per side!). If your machines are 39\" tall or under a shared countertop, adjust H-L/H-R height to match."
+    },
+    {
+      "title": "Use 5/4 (1\" Thick) Solid White Oak for the 4 Folding Wings",
+      "body": "Do NOT drop to 3/4\" stock for the ladder frames if using 1/2\" aluminum rods — 1\" finished thickness leaves a strong 1/4\" wood cheek on both sides of every 1/2\" blind rod socket and gives solid mortise screw bite for the 180° flip-up hinges. (If you only have 4/4 3/4\" oak, switch rods to 3/8\" OD anodized aluminum!)"
+    }
+  ],
+  "cutList": [
+    {
+      "id": "cut-housing-left",
+      "code": "H-L",
+      "name": "Housing Cabinet Left Side Panel",
+      "subassembly": "10\" White Oak Housing Bay",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 37.25,
+      "h": 29.0,
+      "cutSize": "37-1/4\" H × 29\" D",
+      "finishedSize": "37-1/4\" H × 29\" D (vertical grain)",
+      "slice": 1,
+      "sliceTitle": "37-1/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "grain": "horizontal",
+      "notes": "Sits directly on laundry room floor under H-TOP (total height 38.0\"). Iron on 7/8\" white oak veneer tape along exposed front 37-1/4\" edge."
+    },
+    {
+      "id": "cut-housing-right",
+      "code": "H-R",
+      "name": "Housing Cabinet Right Side Panel",
+      "subassembly": "10\" White Oak Housing Bay",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 37.25,
+      "h": 29.0,
+      "cutSize": "37-1/4\" H × 29\" D",
+      "finishedSize": "37-1/4\" H × 29\" D (vertical grain)",
+      "slice": 2,
+      "sliceTitle": "37-1/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "horizontal",
+      "notes": "Matches H-L identically (cut both with locked ACS stop!). Edge-band exposed front edge."
+    },
+    {
+      "id": "cut-front-panel",
+      "code": "FP1",
+      "name": "Flush Vertical-Grain White Oak Front Panel",
+      "subassembly": "10\" White Oak Housing Bay",
+      "group": "fronts",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 36.75,
+      "h": 9.75,
+      "cutSize": "36-3/4\" H × 9-3/4\" W",
+      "finishedSize": "36-3/4\" H × 9-3/4\" W (1/8\" perimeter shadow reveal)",
+      "slice": 1,
+      "sliceTitle": "37-1/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "grain": "horizontal",
+      "notes": "Permanently screwed from behind to front stile of Left Wing W-L (sits 1/2\" off floor); right half overlaps Right Wing W-R with a concealed rare-earth magnet catch. Mount brushed aluminum edge pull on top edge."
+    },
+    {
+      "id": "cut-housing-back",
+      "code": "H-BK",
+      "name": "Housing Full-Height Rear Shear Panel",
+      "subassembly": "10\" White Oak Housing Bay",
+      "group": "sides",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 37.25,
+      "h": 8.5,
+      "cutSize": "37-1/4\" H × 8-1/2\" W",
+      "finishedSize": "37-1/4\" H × 8-1/2\" W",
+      "slice": 1,
+      "sliceTitle": "37-1/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "grain": "horizontal",
+      "notes": "Fits dead-flush between H-L & H-R at the rear edge (zero bottom floor threshold needed so casters roll smoothly straight into the bay!)."
+    },
+    {
+      "id": "cut-housing-top",
+      "code": "H-TOP",
+      "name": "Housing Countertop Deck",
+      "subassembly": "10\" White Oak Housing Bay",
+      "group": "decks",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 29.0,
+      "h": 10.0,
+      "cutSize": "29\" D × 10\" W",
+      "finishedSize": "29\" D × 10\" W (1/8\" solid oak front edge)",
+      "slice": 2,
+      "sliceTitle": "37-1/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "horizontal",
+      "notes": "Sits directly ON TOP of H-L, H-R & H-BK (flush at 38.0\" counter height; skip if sliding under an existing shared laundry countertop)."
+    },
+    {
+      "id": "cut-track-cleat",
+      "code": "H-TRK",
+      "name": "Overhead Guide Slide Mounting Cleat",
+      "subassembly": "Overhead Guide & Anti-Tip",
+      "group": "header",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 28.0,
+      "h": 4.0,
+      "cutSize": "28\" D × 4\" W",
+      "finishedSize": "28\" D × 4\" W",
+      "slice": 2,
+      "sliceTitle": "37-1/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "none",
+      "notes": "Glued & screwed centered along underside of H-TOP (or counter) to drop the flat-mounted 26\" overhead ball-bearing guide slide cleanly to z = 36.0\"."
+    },
+    {
+      "id": "cut-wall-cleat",
+      "code": "H-CL",
+      "name": "Top-Rear Wall Anchor Cleat",
+      "subassembly": "10\" White Oak Housing Bay",
+      "group": "header",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "w": 8.5,
+      "h": 4.0,
+      "cutSize": "8-1/2\" W × 4\" H",
+      "finishedSize": "8-1/2\" W × 4\" H",
+      "slice": 2,
+      "sliceTitle": "37-1/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "none",
+      "notes": "Mounts flush inside H-BK at top-rear; drive two 3\" structural screws through H-CL & H-BK into a wall stud so the housing NEVER tips forward when the 62\" rack unfurls!"
+    },
+    {
+      "id": "cut-guide-strips",
+      "code": "G1–2",
+      "name": "Floor-Level Bay Alignment Rub Strips (L & R)",
+      "subassembly": "10\" White Oak Housing Bay",
+      "group": "shelves",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "thickness": "3/4\"",
+      "qty": 2,
+      "w": 26.0,
+      "h": 1.5,
+      "cutSize": "2× 26\" D × 1-1/2\" H",
+      "finishedSize": "2× 26\" D × 1-1/2\" H (w/ slick UHMW tape)",
+      "slice": 2,
+      "sliceTitle": "37-1/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
+      "grain": "none",
+      "notes": "Screw flush along inside bottom edges of H-L & H-R (add peel-and-stick UHMW slick tape on inner faces) to gently center the rolling cart without scratching oak."
+    },
+    {
+      "id": "cut-spine-post",
+      "code": "SP1",
+      "name": "Rear Center Butterfly Spine Post",
+      "subassembly": "Twin Butterfly Wings (Lower)",
+      "group": "trim",
+      "material": "5/4 (1\") Solid White Oak (laminated to 2\" × 2-3/4\")",
+      "thickness": "2\"",
+      "qty": 1,
+      "cutSize": "2-3/4\" W × 2\" D × 33-3/4\" H (lam 2× 5/4 pcs)",
+      "grain": "vertical",
+      "notes": "Backbone of the pull-out cart! W-L hinges off its front-left corner (centerline x = -1.0\"), W-R off front-right (x = +1.0\"), and its top bolts to the 26\" ceiling guide slide via a 1/4\" vertical-slip bracket."
+    },
+    {
+      "id": "cut-wing-stiles",
+      "code": "WL-S",
+      "name": "Lower Butterfly Wing Vertical Stiles (W-L & W-R)",
+      "subassembly": "Twin Butterfly Wings (Lower)",
+      "group": "trim",
+      "material": "5/4 (1\" finished) Solid White Oak",
+      "thickness": "1\"",
+      "qty": 4,
+      "cutSize": "4× 1\" × 1-3/4\" × 33-3/4\" H",
+      "grain": "vertical",
+      "notes": "Gang-drill four 1/2\" dia × 1/2\" deep blind rod sockets along the inside 1\" edge (spaced 6-1/4\" on center starting 6-1/2\" from bottom) BEFORE glue-up!"
+    },
+    {
+      "id": "cut-wing-rails",
+      "code": "WL-R",
+      "name": "Lower Butterfly Wing Top & Bottom Rails",
+      "subassembly": "Twin Butterfly Wings (Lower)",
+      "group": "trim",
+      "material": "5/4 (1\" finished) Solid White Oak",
+      "thickness": "1\"",
+      "qty": 4,
+      "cutSize": "4× 1\" × 1-3/4\" × 22\" W (between stiles)",
+      "grain": "horizontal",
+      "notes": "Join to WL-S with dowels, loose tenons, or pocket screws + Titebond III (outer wing width = 22\" + 3-1/2\" = 25-1/2\" exact!)."
+    },
+    {
+      "id": "cut-caster-shoes",
+      "code": "CS1–2",
+      "name": "Bottom Caster Mounting Shoes (W-L & W-R)",
+      "subassembly": "Twin Butterfly Wings (Lower)",
+      "group": "trim",
+      "material": "4/4 (3/4\") Solid White Oak",
+      "thickness": "3/4\"",
+      "qty": 2,
+      "cutSize": "2× 3/4\" H × 1-1/2\" W × 25-1/2\" L",
+      "grain": "horizontal",
+      "notes": "Glued & screwed centered along underside of lower rails of W-L & W-R to give full 1-1/2\" plate width for the staggered soft-PU swivel casters (leaves 1/2\" air gap between left & right shoes when folded)."
+    },
+    {
+      "id": "cut-upper-stiles",
+      "code": "UL-S",
+      "name": "Upper Flip-Up Extension Stiles (U-L & U-R)",
+      "subassembly": "Flip-Up Upper Extensions",
+      "group": "trim",
+      "material": "5/4 (1\" finished) Solid White Oak",
+      "thickness": "1\"",
+      "qty": 4,
+      "cutSize": "4× 1\" × 1-3/4\" × 26\" H",
+      "grain": "vertical",
+      "notes": "Gang-drill three 1/2\" dia × 1/2\" deep blind rod sockets (spaced 6-1/4\" on center starting 6-3/4\" from bottom). Folds 180° onto outer face of W-L/W-R when closed!"
+    },
+    {
+      "id": "cut-upper-rails",
+      "code": "UL-R",
+      "name": "Upper Flip-Up Extension Top & Bottom Rails",
+      "subassembly": "Flip-Up Upper Extensions",
+      "group": "trim",
+      "material": "5/4 (1\" finished) Solid White Oak",
+      "thickness": "1\"",
+      "qty": 4,
+      "cutSize": "4× 1\" × 1-3/4\" × 22\" W (between stiles)",
+      "grain": "horizontal",
+      "notes": "Identical 25-1/2\" outer width to lower wings so upper bottom rails seat 100% wood-to-wood on top of W-L/W-R when flipped up."
+    },
+    {
+      "id": "cut-alum-rods",
+      "code": "R1–14",
+      "name": "Brushed Anodized Aluminum Drying Rods (14×)",
+      "subassembly": "Aluminum Drying Rods",
+      "group": "cabinet",
+      "material": "1/2\" OD × 0.065\" Wall 6061/6063 Anodized Aluminum Tube",
+      "thickness": "1/2\" OD",
+      "qty": 14,
+      "cutSize": "14× 23\" L (22\" clear span + 1/2\" socket each end)",
+      "grain": "none",
+      "notes": "Cut cleanly with a tubing cutter or fine non-ferrous blade; deburr ends. Drop all rods into blind sockets during wing frame clamp-up with a dab of clear silicone/epoxy so they never rattle or spin."
+    }
+  ],
+  "sheets": [
+    {
+      "id": "sheet-oak-34-laundry",
+      "name": "3/4\" Rift-Cut White Oak Plywood (48\" × 96\")",
+      "material": "3/4\" Rift-Cut White Oak Ply",
+      "width": 96,
+      "height": 48,
+      "kerf": 0.125,
+      "factorySkim": 0,
+      "cutOrderSummary": "Make just 2 clean crosscuts at 37-1/4\" and 74-3/4\" (Slices 1 & 2) — everything for the 10\" housing cabinet, flush oak front, overhead track cleat, wall cleat, and guide strips comes from two identical 37-1/4\" × 48\" panels, leaving a 21-1/4\" × 48\" spare sheet!",
+      "roughSubtitle": "Ask the lumber yard for ONLY 2 rough crosscuts at 38-1/4\" & 76-1/2\" (leaves +1\" trim margin on both main panels — stacks flat in any SUV!).",
+      "roughNote": "Only 2 simple crosscuts at the yard: Slice 1 = 38-1/4\" × 48\" (+1\" margin), Slice 2 = 38-1/4\" × 48\" (+1\" margin), Leftover Slice 3 ≈ 19-1/2\" × 48\" (pure bonus backup stock!). Every piece stacks flat in an SUV or hatchback.",
+      "slices": [
+        {
+          "id": 1,
+          "x": 0.0,
+          "w": 37.25,
+          "widthLabel": "37-1/4\"",
+          "instruction": "Rip 29\" for Left Housing Side (H-L: 37-1/4\" × 29\"), then rip 9-3/4\" for the vertical-grain Flush Oak Front Panel (FP1, trim to 36-3/4\" H), and rip 8-1/2\" for the Full-Height Rear Shear Back (H-BK: 37-1/4\" × 8-1/2\")."
+        },
+        {
+          "id": 2,
+          "x": 37.5,
+          "w": 37.25,
+          "widthLabel": "37-1/4\"",
+          "instruction": "Rip 29\" for Right Housing Side (H-R: 37-1/4\" × 29\"). From the remaining ~18-7/8\" × 37-1/4\" panel, rip Countertop Deck H-TOP (29\" × 10\"), Overhead Track Cleat H-TRK (28\" × 4\"), Wall Anchor Cleat H-CL (8-1/2\" × 4\"), and Bay Alignment Strips G1/G2 (2× 26\" × 1-1/2\")."
+        },
+        {
+          "id": 3,
+          "x": 75.0,
+          "w": 21.0,
+          "widthLabel": "~21\" Spare",
+          "instruction": "Clean uncut 21\" × 48\" rift-cut white oak backup stock — save for a matching laundry shelf, detergent caddy, or replacement front!"
+        }
+      ],
+      "roughSlices": [
+        {
+          "label": "Rough Slice 1 (L Side + Front)",
+          "width": 38.25,
+          "trimMargin": 1.0,
+          "roughDim": "38-1/4\" × 48\"",
+          "finalNote": "Final ACS: 37-1/4\" (H-L, FP1, H-BK)"
+        },
+        {
+          "label": "Rough Slice 2 (R Side + Top)",
+          "width": 38.25,
+          "trimMargin": 1.0,
+          "roughDim": "38-1/4\" × 48\"",
+          "finalNote": "Final ACS: 37-1/4\" (H-R, H-TOP, H-TRK)"
+        },
+        {
+          "label": "Leftover Slice 3 (Bonus)",
+          "width": 19.5,
+          "trimMargin": 0,
+          "roughDim": "~19-1/2\" × 48\"",
+          "finalNote": "Uncut spare oak ply panel"
+        }
+      ],
+      "placements": [
+        {
+          "placementId": "HL#0",
+          "cutId": "cut-housing-left",
+          "instanceIndex": 0,
+          "code": "H-L",
+          "name": "Housing Cabinet Left Side Panel",
+          "shortName": "Left Housing Side",
+          "dimLabel": "37-1/4\" × 29\"",
+          "group": "sides",
+          "slice": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "w": 37.25,
+          "h": 29.0
+        },
+        {
+          "placementId": "FP1#0",
+          "cutId": "cut-front-panel",
+          "instanceIndex": 0,
+          "code": "FP1",
+          "name": "Flush Vertical-Grain White Oak Front Panel",
+          "shortName": "Flush Oak Front",
+          "dimLabel": "36-3/4\" × 9-3/4\"",
+          "group": "fronts",
+          "slice": 1,
+          "grainMatch": true,
+          "x": 0.0,
+          "y": 29.125,
+          "w": 36.75,
+          "h": 9.75
+        },
+        {
+          "placementId": "HBK#0",
+          "cutId": "cut-housing-back",
+          "instanceIndex": 0,
+          "code": "H-BK",
+          "name": "Housing Full-Height Rear Shear Panel",
+          "shortName": "Rear Shear Back",
+          "dimLabel": "37-1/4\" × 8-1/2\"",
+          "group": "sides",
+          "slice": 1,
+          "x": 0.0,
+          "y": 39.0,
+          "w": 37.25,
+          "h": 8.5
+        },
+        {
+          "placementId": "HR#0",
+          "cutId": "cut-housing-right",
+          "instanceIndex": 0,
+          "code": "H-R",
+          "name": "Housing Cabinet Right Side Panel",
+          "shortName": "Right Housing Side",
+          "dimLabel": "37-1/4\" × 29\"",
+          "group": "sides",
+          "slice": 2,
+          "x": 37.5,
+          "y": 0.0,
+          "w": 37.25,
+          "h": 29.0
+        },
+        {
+          "placementId": "HTOP#0",
+          "cutId": "cut-housing-top",
+          "instanceIndex": 0,
+          "code": "H-TOP",
+          "name": "Housing Countertop Deck",
+          "shortName": "Countertop Deck",
+          "dimLabel": "29\" × 10\"",
+          "group": "decks",
+          "slice": 2,
+          "x": 37.5,
+          "y": 29.125,
+          "w": 29.0,
+          "h": 10.0
+        },
+        {
+          "placementId": "HCL#0",
+          "cutId": "cut-wall-cleat",
+          "instanceIndex": 0,
+          "code": "H-CL",
+          "name": "Top-Rear Wall Anchor Cleat",
+          "shortName": "Wall Cleat",
+          "dimLabel": "8-1/2\" × 4\"",
+          "group": "header",
+          "slice": 2,
+          "x": 66.625,
+          "y": 29.125,
+          "w": 8.5,
+          "h": 4.0
+        },
+        {
+          "placementId": "HTRK#0",
+          "cutId": "cut-track-cleat",
+          "instanceIndex": 0,
+          "code": "H-TRK",
+          "name": "Overhead Guide Slide Mounting Cleat",
+          "shortName": "Track Cleat",
+          "dimLabel": "28\" × 4\"",
+          "group": "header",
+          "slice": 2,
+          "x": 37.5,
+          "y": 39.25,
+          "w": 28.0,
+          "h": 4.0
+        },
+        {
+          "placementId": "G1#0",
+          "cutId": "cut-guide-strips",
+          "instanceIndex": 0,
+          "code": "G1",
+          "name": "Left Bay Alignment Guide Strip",
+          "shortName": "Guide L",
+          "dimLabel": "26\" × 1-1/2\"",
+          "group": "shelves",
+          "slice": 2,
+          "x": 37.5,
+          "y": 43.375,
+          "w": 26.0,
+          "h": 1.5
+        },
+        {
+          "placementId": "G2#0",
+          "cutId": "cut-guide-strips",
+          "instanceIndex": 1,
+          "code": "G2",
+          "name": "Right Bay Alignment Guide Strip",
+          "shortName": "Guide R",
+          "dimLabel": "26\" × 1-1/2\"",
+          "group": "shelves",
+          "slice": 2,
+          "x": 37.5,
+          "y": 45.0,
+          "w": 26.0,
+          "h": 1.5
+        }
+      ],
+      "offcuts": [
+        {
+          "label": "Spare White Oak Panel",
+          "slice": 3,
+          "x": 75.0,
+          "y": 0.0,
+          "w": 21.0,
+          "h": 48.0
+        }
+      ]
+    }
+  ],
+  "shoppingList": [
+    {
+      "id": "shop-rack-ply-34",
+      "category": "Lumber & Sheet Goods",
+      "name": "3/4\" Rift-Cut White Oak Plywood (4' × 8')",
+      "qty": "1 sheet",
+      "spec": "Veneer core · straight grain",
+      "estCost": 145,
+      "notes": "Yields the full 10\" housing bay, flush oak front FP1, track cleat, wall cleat, and guide strips with a 21\" × 48\" spare panel left over."
+    },
+    {
+      "id": "shop-rack-oak-54",
+      "category": "Lumber & Sheet Goods",
+      "name": "5/4 (1\" Finished) Solid White Oak Lumber",
+      "qty": "~10–12 bf (plus 2 lf 4/4 for caster shoes)",
+      "spec": "Straight-grain kiln-dried white oak",
+      "estCost": 92,
+      "notes": "Milled to 1\" × 1-3/4\" for all 4 folding wings (W-L, W-R, U-L, U-R) and laminated to 2\" × 2-3/4\" for Rear Spine SP1."
+    },
+    {
+      "id": "shop-rack-alum-tubes",
+      "category": "Aluminum Rods & Hardware",
+      "name": "1/2\" OD × 0.065\" Wall Clear-Anodized Aluminum Tubing (6061/6063)",
+      "qty": "5× 6-ft tubes (or 4× 8-ft tubes)",
+      "spec": "Brushed satin anodized · 27+ lf needed for 14× 23\" rods",
+      "estCost": 48,
+      "notes": "Buy ANODIZED (not raw mill-finish) aluminum so wet white shirts never pick up gray aluminum oxide smudge marks! Available from OnlineMetals, McMaster-Carr, or Metal Supermarkets Atlanta."
+    },
+    {
+      "id": "shop-rack-casters",
+      "category": "Aluminum Rods & Hardware",
+      "name": "1-1/2\" Non-Marking Soft Polyurethane (PU) Plate Swivel Casters",
+      "qty": "4 casters",
+      "spec": "2\" overall mount H · 1-1/2\" plate width · 75+ lb ea",
+      "estCost": 24,
+      "notes": "Staggered underneath W-L & W-R caster shoes so wheels never collide while swiveling and never scuff oak/tile floors."
+    },
+    {
+      "id": "shop-rack-top-slide",
+      "category": "Aluminum Rods & Hardware",
+      "name": "26\" Heavy-Duty Full-Extension Ball-Bearing Slide (1 pc / 1 pair)",
+      "qty": "1 slide (buy 1 pair, keep spare)",
+      "spec": "Lock-out or standard 100–250 lb · mounted flat overhead under H-TRK",
+      "estCost": 28,
+      "notes": "Strictly an anti-tip, straight-tracking overhead guide attached to the top of Rear Spine SP1 via a slotted 1/4\"-vertical-slip steel L-bracket."
+    },
+    {
+      "id": "shop-rack-hinges",
+      "category": "Aluminum Rods & Hardware",
+      "name": "304 Stainless Steel Mortise Hinges (3× Spine + 4× 180° Flip-Up)",
+      "qty": "7 hinges total",
+      "spec": "2\"–2-1/2\" brushed 304 stainless non-removable/tight pin",
+      "estCost": 26,
+      "notes": "3 hinges connect W-L & W-R to Rear Spine SP1; 4 hinges (2 per side) fold U-L & U-R 180° flat against the outer wing faces."
+    },
+    {
+      "id": "shop-rack-lockbolts",
+      "category": "Aluminum Rods & Hardware",
+      "name": "304 Stainless Slide Barrel Lock Bolts (2\"–2-1/2\")",
+      "qty": "4 bolts (2 per wing)",
+      "spec": "Brushed stainless · locks flipped-up wings dead rigid",
+      "estCost": 18,
+      "notes": "Mount on the front & rear stile edges across each horizontal fold seam so U-L & U-R lock rock-solid when flipped up 180°."
+    },
+    {
+      "id": "shop-rack-pull-mag",
+      "category": "Aluminum Rods & Hardware",
+      "name": "Brushed Aluminum Edge Finger Pull + Rare-Earth Catch Magnets + UHMW Tape",
+      "qty": "1 pull + 2 magnets + 1 roll slick tape",
+      "spec": "4\"–6\" top edge pull · 1/2\" cup magnets · 1\" UHMW tape",
+      "estCost": 24,
+      "notes": "Magnets hold Right Wing W-R snug against the flush oak front FP1 during pull-out; UHMW slick tape lines guide strips G1/G2."
+    },
+    {
+      "id": "shop-rack-finish",
+      "category": "Fasteners & Finishing",
+      "name": "Titebond III Waterproof Glue, Stainless Screws & Hardwax Oil / Waterborne Poly",
+      "qty": "Glue + screws + 1 can finish",
+      "spec": "Waterproof PVA + Rubio/Osmo or General Finishes High Performance Matte",
+      "estCost": 42,
+      "notes": "Laundry humidity + damp garments require waterproof Titebond III glue and 2–3 well-sealed matte topcoats on every oak rail & stile!"
+    }
+  ],
+  "transportChecklist": [
+    {
+      "id": "tr-rack-cargo",
+      "title": "Verify 39\" × 49\" cargo area + 6' lane for aluminum tubes",
+      "detail": "The 2 rough oak plywood slices are only 38-1/4\" × 48\" — they stack flat in almost any SUV or hatchback! 6-ft aluminum tubes slide easily over a folded seat.",
+      "tag": "Vehicle fit"
+    },
+    {
+      "id": "tr-rack-yard",
+      "title": "Confirm 3/4\" rift oak ply + 5/4 solid white oak availability",
+      "detail": "Ask Peach State or Georgia Hardwoods for 5/4 (1\" finished S4S or skip-planed) straight-grain white oak alongside 1 sheet of 3/4\" rift white oak ply.",
+      "tag": "Before leaving"
+    },
+    {
+      "id": "tr-rack-cuts",
+      "title": "Request ONLY 2 rough crosscuts on the 3/4\" oak ply sheet",
+      "detail": "Cut 1 at 38-1/4\", Cut 2 at 76-1/2\" — leaves two 38-1/4\" × 48\" panels (+1\" safety margin!) plus a ~19-1/2\" × 48\" spare panel.",
+      "tag": "At yard"
+    },
+    {
+      "id": "tr-rack-tubes",
+      "title": "Inspect anodized aluminum tubing for dents or scratches",
+      "detail": "Confirm satin clear-anodized finish (not raw mill aluminum) and straightness before loading; wrap in a moving blanket.",
+      "tag": "Metal check"
+    },
+    {
+      "id": "tr-rack-acclimate",
+      "title": "Acclimate oak plywood & 5/4 solid oak flat indoors 48 hrs",
+      "detail": "Prevents thin ladder stiles from bowing after ripping to 1-3/4\" widths.",
+      "tag": "Home storage"
+    }
+  ],
+  "transportNotes": [
+    {
+      "title": "Easiest Transport Yet — Only 2 Rough Crosscuts!",
+      "badge": "Max 38-1/4\" × 48\"",
+      "body": "Two simple panel-saw crosscuts at 38-1/4\" and 76-1/2\" turn the 4'×8' oak sheet into two compact 38-1/4\" × 48\" panels plus a 19-1/2\" × 48\" spare — zero long lengthwise rips required!"
+    },
+    {
+      "title": "Where to Get 1/2\" Anodized Aluminum Tubing",
+      "badge": "Anodized ONLY!",
+      "body": "Skip raw un-anodized Home Depot aluminum rods (they oxidize and leave faint gray streaks on damp white cotton!). Order 1/2\" OD × 0.065\" wall clear-anodized 6061/6063 tubing online (OnlineMetals / McMaster-Carr, cut to 23\" or 6-ft sticks) or pick up locally at Metal Supermarkets Atlanta."
+    }
+  ],
+  "suppliers": [
+    {
+      "name": "Peach State Lumber Products Inc",
+      "rating": "4.7 ★",
+      "location": "Kennesaw, GA",
+      "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8–11:30 AM (Closed Sun)",
+      "notes": "Carries 3/4\" rift-cut white oak ply and 5/4 straight-grain solid white oak lumber."
+    },
+    {
+      "name": "Georgia Hardwoods",
+      "rating": "4.5 ★",
+      "location": "Buford, GA",
+      "hours": "Mon–Fri 8 AM–5 PM · Sat 8:30 AM–1 PM (Closed Sun)",
+      "notes": "Great stock of kiln-dried 5/4 white oak and veneer-core oak plywood."
+    },
+    {
+      "name": "Metal Supermarkets - Atlanta",
+      "rating": "4.7 ★",
+      "location": "Norcross / Marietta, GA",
+      "hours": "Mon–Fri 8 AM–5 PM (Closed weekends)",
+      "notes": "No minimum order — can supply 1/2\" OD anodized aluminum tubing and cut all 14× 23\" rods to exact length for a small cut fee."
+    }
+  ],
+  "tools": [
+    { "id": "tool-rack-acs", "name": "Kreg ACS Track Saw" },
+    { "id": "tool-rack-forstner", "name": "1/2\" Forstner Bit + Drill Press / Drill Guide" },
+    { "id": "tool-rack-tubecut", "name": "Tubing Cutter or Non-Ferrous Saw Blade" },
+    { "id": "tool-rack-pocket", "name": "Dowel Jig / Domino / Pocket-Hole Jig" },
+    { "id": "tool-rack-chisel", "name": "Trim Router / Chisel (Flush Hinge Mortises)" },
+    { "id": "tool-rack-clamps", "name": "36\"+ Parallel Clamps (4× for Wing Glue-Up)" },
+    { "id": "tool-rack-iron", "name": "Iron (Oak Veneer Edge Banding)" }
+  ],
+  "phases": [
+    {
+      "id": "phase-r1",
+      "title": "Washer/Dryer Gap Audit & Hardware Check",
+      "summary": "Confirm gap width, height, floor level, and actual caster + slide dimensions",
+      "steps": [
+        {
+          "id": "step-r1-measure",
+          "title": "Measure Exact Washer/Dryer Gap, Depth & Counter Height",
+          "body": "Measure clear width between the washer and dryer at front and back (baseline housing = 10.0\" W), machine height (baseline = 38.0\" H), and wall-to-front depth (baseline = 29.0\" D). Check behind the gap for dryer vent hoses, water valves, or electrical outlets that could affect rear depth.",
+          "measurements": ["10.0\" W × 38.0\" H × 29.0\" D baseline", "Check rear vent/valve clearance"],
+          "warning": "Leave at least 1/4\" breathing space on each side of the housing so washer spin vibration never rattles the cabinet!"
+        },
+        {
+          "id": "step-r1-hardware",
+          "title": "Verify 1-1/2\" Caster Height & 1/2\" Aluminum Tube Fit",
+          "body": "Measure your 4× 1-1/2\" soft-PU plate swivel casters (baseline = 2.0\" total height) and test-drill one 1/2\" Forstner hole in oak scrap to verify a crisp, snug slip-fit for your 1/2\" OD anodized aluminum tubes.",
+          "measurements": ["Caster mount H = 2.0\"", "Snug 1/2\" Forstner blind bore"]
+        }
+      ]
+    },
+    {
+      "id": "phase-r2",
+      "title": "10\" White Oak Housing Cabinet Build",
+      "summary": "Break down 1 sheet of 3/4\" white oak ply, edge-band, and assemble plumb open-floor housing",
+      "steps": [
+        {
+          "id": "step-r2-sheet",
+          "title": "Cut All 9 Housing Parts from Slices 1 & 2 on Kreg ACS",
+          "body": "Trim Slices 1 & 2 to exact 37-1/4\" width. Cut H-L & H-R identically (37-1/4\" × 29\"), Flush Front FP1 (36-3/4\" × 9-3/4\"), Rear Shear Back H-BK (37-1/4\" × 8-1/2\"), Countertop H-TOP (29\" × 10\"), Overhead Track Cleat H-TRK (28\" × 4\"), Wall Anchor Cleat H-CL (8-1/2\" × 4\"), and Guide Strips G1/G2 (2× 26\" × 1-1/2\"). Apply 7/8\" white oak veneer banding to exposed front edges.",
+          "measurements": ["H-L & H-R: 37-1/4\" × 29\"", "Interior width = 8-1/2\" exact"]
+        },
+        {
+          "id": "step-r2-assemble",
+          "title": "Assemble Open-Floor Housing & Mount Overhead 26\" Guide Slide",
+          "body": "Glue & screw H-BK flush between H-L & H-R at the rear edge (keeping the entire floor open with zero threshold!). Attach Wall Anchor Cleat H-CL inside top-rear, fasten Countertop H-TOP flush on top, and glue/screw Track Cleat H-TRK centered under H-TOP. Bolt one 26\" heavy-duty ball-bearing slide DEAD CENTERED flat onto the underside of H-TRK. Screw alignment strips G1 & G2 flush along the inside bottom edges and apply slick UHMW tape to their inner faces.",
+          "measurements": ["8-1/2\" clear front & back", "Guide slide underside at z = 36.0\""],
+          "warning": "Verify exact 8-1/2\" width at both front-bottom and rear-bottom before screwing H-TOP so the housing stays square."
+        }
+      ]
+    },
+    {
+      "id": "phase-r3",
+      "title": "5/4 Solid Oak Twin Butterfly & Flip-Up Wings",
+      "summary": "Mill 1\" × 1-3/4\" white oak frames, drill blind rod sockets, and assemble with 14 anodized rods",
+      "steps": [
+        {
+          "id": "step-r3-mill",
+          "title": "Mill 5/4 White Oak Stiles, Rails, Spine SP1 & Caster Shoes",
+          "body": "Mill 5/4 white oak to 1\" thick × 1-3/4\" wide: four Lower Stiles (WL-S: 33-3/4\"), four Upper Stiles (UL-S: 26\"), and eight Rails (WL-R & UL-R: 22\"). Glue two 5/4 strips face-to-face and trim to 2-3/4\" W × 2\" D × 33-3/4\" H for Rear Spine Post SP1. Cut two 3/4\" × 1-1/2\" × 25-1/2\" oak Caster Shoes (CS1–2).",
+          "measurements": ["All 4 wings = 25-1/2\" outer width", "Lower = 33-3/4\" H · Upper = 26\" H"]
+        },
+        {
+          "id": "step-r3-drill",
+          "title": "Gang-Drill 1/2\" Blind Rod Sockets & Cut 14× 23\" Aluminum Rods",
+          "body": "Clamp all four lower stiles WL-S together and drill four 1/2\" dia × 1/2\" deep blind holes spaced 6-1/4\" on center (starting 6-1/2\" from bottom) using a drill press or portable drill guide so every hole is dead perpendicular. Repeat on the four upper stiles UL-S (three holes spaced 6-1/4\" on center starting 6-3/4\" from bottom). Cut 14× 1/2\" OD anodized aluminum tubes to exact 23\" length and deburr ends.",
+          "measurements": ["1/2\" dia × 1/2\" deep blind sockets", "14× rods @ 23\" cut (22\" clear span)"]
+        },
+        {
+          "id": "step-r3-glueup",
+          "title": "Assemble All 4 Ladder Frames with Waterproof Titebond III & Rods",
+          "body": "Join rails to stiles using dowels, loose tenons, or hidden pocket screws + waterproof Titebond III glue. Drop a tiny dab of clear silicone into each blind socket and insert the 23\" anodized aluminum rods right as you clamp each frame square! Check diagonals on all 4 frames, let cure, sand to 180 grit, and apply 2–3 moisture-resistant coats of hardwax oil or matte waterborne poly.",
+          "measurements": ["Check equal diagonals on W-L, W-R, U-L & U-R", "Waterproof glue + 2–3 matte moisture-resistant coats"]
+        }
+      ]
+    },
+    {
+      "id": "phase-r4",
+      "title": "Hinges, Lock-Bolts, Staggered Casters & Flush Front",
+      "summary": "Hinge upper wings to outer faces, connect butterfly wings to spine, bolt casters & mount oak front",
+      "steps": [
+        {
+          "id": "step-r4-flipup",
+          "title": "Mortise 180° Flip-Up Stainless Hinges & Slide Lock-Bolts",
+          "body": "Stand Upper Wing U-L directly on top of Lower Wing W-L (wood-to-wood!). Mortise two 304 stainless hinges on the OUTER face across the top/bottom rail seam (4\" from each end) so U-L folds 180° flat downward against the outside of W-L. Mount two stainless slide barrel lock-bolts across the front and rear stile edges to lock U-L rigid when flipped up. Repeat identically for U-R on W-R, and stick thin 1/8\" silicone bumpers on outer faces so folded wings don't clack.",
+          "measurements": ["Folded downward: z = 9-3/4\"..35-3/4\"", "Flipped up: z = 35-3/4\"..61-3/4\""]
+        },
+        {
+          "id": "step-r4-spine",
+          "title": "Hinge W-L & W-R to Rear Spine SP1 & Bolt Staggered Casters",
+          "body": "Mortise 3× 304 stainless hinges along the front-left corner of Spine SP1 to W-L and 3× along the front-right corner to W-R so the two lower wings sit parallel with 1\" air gap between them (2.0\" centerline-to-centerline) and swing smoothly open into a wide V! Glue & screw Caster Shoes CS1–2 along the bottom rails, then bolt the 4× 1-1/2\" soft-PU plate swivel casters at STAGGERED depths measured from Spine SP1: W-L at 3-1/2\" & 19-1/2\"; W-R at 7-1/2\" & 23-1/2\". Spin all 4 casters 360° to confirm zero interference!",
+          "measurements": ["W-L casters: 3-1/2\" & 19-1/2\"", "W-R casters: 7-1/2\" & 23-1/2\"", "+1.57\" clear between wheels"]
+        },
+        {
+          "id": "step-r4-front",
+          "title": "Attach Flush Oak Front Panel (FP1) & Rare-Earth Magnet Catch",
+          "body": "With W-L and W-R folded parallel, center Flush Oak Front FP1 (9-3/4\" × 36-3/4\") across both fronts (bottom 1/2\" off floor) and screw permanently from behind into the front stile of Left Wing W-L only. Recess a 1/2\" rare-earth cup magnet into the back-right of FP1 and a flush steel striker on the front stile of Right Wing W-R so both wings roll out cleanly as one seamless unit until you swing W-R open. Mount the brushed aluminum finger pull on the top edge of FP1.",
+          "measurements": ["1/8\" perimeter reveal inside 10\" housing", "Bottom 1/2\" above floor"]
+        }
+      ]
+    },
+    {
+      "id": "phase-r5",
+      "title": "Install Between Washer & Dryer & Connect Overhead Guide",
+      "summary": "Anchor housing to wall stud, roll folded cart in, bolt 1/4\" slip anti-tip bracket & test all 3 modes",
+      "steps": [
+        {
+          "id": "step-r5-anchor",
+          "title": "Position Housing Between Machines & Lag H-CL to Wall Stud",
+          "body": "Slide the finished 10\" white oak housing cleanly into the gap between your washer and dryer, verify plumbness with a 4' level, and drive two 3\" structural screws through Wall Anchor Cleat H-CL and H-BK into a rear wall stud. (Critical so the housing serves as an unmovable anchor for the 62\" unfurled rack!)",
+          "measurements": ["2× 3\" structural screws into wall stud"],
+          "warning": "Do not skip anchoring the housing to the rear wall — it stabilizes the entire rack when both 62\" wings are loaded with wet denim."
+        },
+        {
+          "id": "step-r5-connect",
+          "title": "Connect Spine SP1 to 26\" Overhead Guide Slide with 1/4\" Vertical Slip",
+          "body": "Extend the ceiling-mounted 26\" guide slide forward, roll the folded twin rack up to the front of the bay, and bolt a small steel L-bracket with a vertical slot (1/4\" play) connecting the moving slide rail to the top of Rear Spine SP1. That 1/4\" vertical play guarantees floor casters carry 100% of wet laundry weight while the slide tracks laser-straight and locks against tipping!",
+          "measurements": ["1/4\" vertical slip slot on L-bracket", "Test pull-out, V-butterfly & 62\" flip-up!"]
+        }
+      ]
+    }
+  ],
+  "operationalNotes": [
+    "Always roll the cart fully out (~26\") past the washer and dryer doors before swinging the butterfly wings open.",
+    "For quick small loads (towels, gym gear, delicates), leave upper wings folded down and use the 8 lower rods in compact 35-3/4\" butterfly mode.",
+    "For long dress shirts, hoodies, or pants, flip up one or both upper extensions 180° and slide the stainless lock-bolts shut — total height reaches 61-3/4\"!",
+    "Keep the two wings angled in a gentle V-shape (90°–140°) rather than dead flat 180° so the 4 floor casters form a wide tripod-like stance with zero sway.",
+    "Wipe down anodized aluminum rods and sealed oak rails occasionally; leave a tiny crack or roll open briefly after drying soaking-wet items to keep the bay fresh."
+  ]
+}
