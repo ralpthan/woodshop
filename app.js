@@ -35,6 +35,10 @@
   let shopSearch = '';
   let selectedPlacementId = null;
   let activeRenderId = null;
+  let renderViewMode = 'blueprint'; // 'blueprint' | 'photo'
+  let explodeFactor = 0.55;
+  let showPaperGhosts = true;
+  let selectedAsmPartId = null;
   let editingPriceId = null;
   let collapsedPhases = new Set();
   let openNoteSteps = new Set();
@@ -548,18 +552,76 @@
     }
 
     const active = renders.find((r) => r.id === activeRenderId) || renders[0];
+    const hasBlueprint = Boolean(window.WoodshopBlueprints?.ASSEMBLIES?.[active.id]);
+    const effectiveMode = hasBlueprint ? renderViewMode : 'photo';
+
     const sheet = getActiveSheet();
     const sheetCutIds = new Set((sheet?.placements || []).map((pl) => pl.cutId));
     const cutMap = new Map((activeProject.cutList || []).map((c) => [c.id, c]));
+
+    const asm = hasBlueprint ? window.WoodshopBlueprints.ASSEMBLIES[active.id] : null;
+    if (asm && !asm.parts.some((pt) => pt.id === selectedAsmPartId)) {
+      selectedAsmPartId = asm.parts.find((pt) => pt.code === 'T6' || pt.code === 'M1' || pt.code === 'T-SLED')?.id || asm.parts[0]?.id || null;
+    }
+    const selectedAsmPart = asm ? asm.parts.find((pt) => pt.id === selectedAsmPartId) : null;
 
     const partChips = (active.cutIds || [])
       .map((cid) => cutMap.get(cid))
       .filter(Boolean)
       .map((c) => {
-        const onSheet = sheetCutIds.has(c.id);
-        return `<button class="render-part-chip" type="button" data-action="render-jump-part" data-cut-id="${escapeHtml(c.id)}" title="${onSheet ? 'Highlight on 2D sheet map below' : 'Jump to cut list'}"><span>${escapeHtml(c.code)}</span><span>·</span><span>${escapeHtml(c.cutSize.split('(')[0].trim())}</span></button>`;
+        const isAsmActive = effectiveMode === 'blueprint' && selectedAsmPart?.cutId === c.id;
+        return `<button class="render-part-chip${isAsmActive ? ' active' : ''}" type="button" data-action="render-jump-part" data-cut-id="${escapeHtml(c.id)}" title="${effectiveMode === 'blueprint' ? 'Highlight in 3D blueprint (click again for 2D sheet)' : 'Highlight on 2D sheet map below'}"><span>${escapeHtml(c.code)}</span><span>·</span><span>${escapeHtml(c.cutSize.split('(')[0].trim())}</span></button>`;
       })
       .join('');
+
+    const leftStageHtml =
+      effectiveMode === 'blueprint'
+        ? `
+          <div class="blueprint-stage-wrap">
+            <div class="assembly-controls">
+              <div class="explode-slider-wrap">
+                <button class="ghost-btn" type="button" data-action="set-explode" data-val="0">Assembled</button>
+                <label for="explode-range" class="sr-only">Explode assembly view</label>
+                <input id="explode-range" class="explode-range" type="range" min="0" max="100" value="${Math.round(explodeFactor * 100)}">
+                <button class="ghost-btn" type="button" data-action="set-explode" data-val="100">Exploded</button>
+              </div>
+              ${
+                asm.parts.some((pt) => pt.ghost)
+                  ? `<label class="toggle-pill" for="toggle-paper-ghosts">
+                      <input id="toggle-paper-ghosts" type="checkbox"${showPaperGhosts ? ' checked' : ''}>
+                      <span>Paper Ref</span>
+                    </label>`
+                  : ''
+              }
+            </div>
+
+            <div id="assembly-svg-stage" class="assembly-svg-stage"></div>
+
+            <div id="assembly-inspector" class="assembly-inspector">
+              ${
+                selectedAsmPart
+                  ? `<div class="assembly-inspector-head">
+                      <div class="assembly-inspector-title">
+                        <span class="mono-tag">${escapeHtml(selectedAsmPart.code)}</span>
+                        <span>${escapeHtml(selectedAsmPart.name)}</span>
+                        <span class="meta-chip mono">${escapeHtml(selectedAsmPart.dim)}</span>
+                      </div>
+                      ${
+                        selectedAsmPart.cutId && sheetCutIds.has(selectedAsmPart.cutId)
+                          ? `<button class="sheet-jump-btn" type="button" data-action="asm-jump-sheet" data-cut-id="${escapeHtml(selectedAsmPart.cutId)}">Locate on 2D Sheet →</button>`
+                          : ''
+                      }
+                    </div>
+                    <p class="assembly-inspector-note">${escapeHtml(selectedAsmPart.joinery || '')}</p>`
+                  : '<p class="assembly-inspector-note">Tap any labeled piece on the 3D blueprint above to inspect exact dimensions and joinery.</p>'
+              }
+            </div>
+          </div>`
+        : `
+          <button class="render-media-btn" type="button" data-action="open-lightbox" data-render-id="${escapeHtml(active.id)}" aria-label="Zoom ${escapeHtml(active.title)}">
+            <img class="render-img" src="${escapeHtml(active.image)}" alt="${escapeHtml(active.title)}" loading="eager">
+            <span class="render-zoom-pill">Tap to Zoom ⤢</span>
+          </button>`;
 
     container.innerHTML = `
       <article class="group-card">
@@ -567,14 +629,21 @@
           <div class="group-header-left">
             <span class="group-dot" style="background:#9F6229"></span>
             <div>
-              <h2 class="group-title">Component Renderings</h2>
-              <div class="group-sub">Visual reference for each drawer sled &amp; finished cabinet · tap image to zoom</div>
+              <h2 class="group-title">Drawer Blueprints &amp; Renderings</h2>
+              <div class="group-sub">${effectiveMode === 'blueprint' ? 'Labeled 3D assembly — drag Exploded slider or tap any part badge to inspect joinery' : 'Photorealistic visual reference — tap image to zoom'}</div>
             </div>
           </div>
-          <span class="group-count">${renders.length} views</span>
+          ${
+            hasBlueprint
+              ? `<div class="segmented-group" role="group" aria-label="Visual display mode">
+                  <button class="seg-btn${effectiveMode === 'blueprint' ? ' active' : ''}" type="button" data-action="set-render-mode" data-mode="blueprint" id="mode-blueprint-btn">Labeled Blueprint</button>
+                  <button class="seg-btn${effectiveMode === 'photo' ? ' active' : ''}" type="button" data-action="set-render-mode" data-mode="photo" id="mode-photo-btn">Photo Render</button>
+                </div>`
+              : `<span class="group-count">${renders.length} views</span>`
+          }
         </div>
 
-        <div class="render-tabs" role="tablist" aria-label="Component renderings">
+        <div class="render-tabs" role="tablist" aria-label="Component views">
           ${renders
             .map(
               (r) => `
@@ -586,10 +655,7 @@
         </div>
 
         <div class="render-stage">
-          <button class="render-media-btn" type="button" data-action="open-lightbox" data-render-id="${escapeHtml(active.id)}" aria-label="Zoom ${escapeHtml(active.title)}">
-            <img class="render-img" src="${escapeHtml(active.image)}" alt="${escapeHtml(active.title)}" loading="eager">
-            <span class="render-zoom-pill">Tap to Zoom ⤢</span>
-          </button>
+          ${leftStageHtml}
 
           <div class="render-details">
             <div class="render-head-row">
@@ -607,7 +673,7 @@
             ${
               partChips
                 ? `<div class="render-parts-block">
-                    <div class="render-parts-label">Key Parts (Tap to Highlight on 2D Sheet)</div>
+                    <div class="render-parts-label">${effectiveMode === 'blueprint' ? 'Parts in This Assembly (Tap to Inspect / Highlight)' : 'Key Parts (Tap to Highlight on 2D Sheet)'}</div>
                     <div class="render-parts-row">${partChips}</div>
                   </div>`
                 : ''
@@ -615,6 +681,58 @@
           </div>
         </div>
       </article>`;
+
+    // Mount live 3D SVG when in Labeled Blueprint mode
+    if (effectiveMode === 'blueprint') {
+      const svgStage = $('assembly-svg-stage');
+      if (svgStage && window.WoodshopBlueprints) {
+        window.WoodshopBlueprints.renderAssemblySVG(svgStage, {
+          assemblyId: active.id,
+          explodeFactor,
+          showGhosts: showPaperGhosts,
+          selectedPartId: selectedAsmPartId,
+          isCutDone: (cid) => {
+            const c = cutMap.get(cid);
+            return c ? getCutQtyDone(c) >= (c.qty || 1) : false;
+          },
+          onSelectPart: (part) => {
+            selectedAsmPartId = part.id;
+            renderComponentRenders();
+          },
+        });
+      }
+
+      const rangeEl = $('explode-range');
+      if (rangeEl) {
+        rangeEl.addEventListener('input', (ev) => {
+          explodeFactor = Number(ev.target.value) / 100;
+          if (svgStage && window.WoodshopBlueprints) {
+            window.WoodshopBlueprints.renderAssemblySVG(svgStage, {
+              assemblyId: active.id,
+              explodeFactor,
+              showGhosts: showPaperGhosts,
+              selectedPartId: selectedAsmPartId,
+              isCutDone: (cid) => {
+                const c = cutMap.get(cid);
+                return c ? getCutQtyDone(c) >= (c.qty || 1) : false;
+              },
+              onSelectPart: (part) => {
+                selectedAsmPartId = part.id;
+                renderComponentRenders();
+              },
+            });
+          }
+        });
+      }
+
+      const ghostToggle = $('toggle-paper-ghosts');
+      if (ghostToggle) {
+        ghostToggle.addEventListener('change', (ev) => {
+          showPaperGhosts = ev.target.checked;
+          renderComponentRenders();
+        });
+      }
+    }
   }
 
   function renderSheetTab() {
@@ -1350,8 +1468,27 @@
       }
     });
 
-    // Component Renderings controls & zoom lightbox
+    // Component Renderings & 3D Labeled Blueprint controls + zoom lightbox
     const lightbox = $('render-lightbox');
+    function jumpToSheetPart(cid) {
+      const sheet = getActiveSheet();
+      const pl = sheet?.placements?.find((p) => p.cutId === cid);
+      if (pl) {
+        state.sheetMode = 'final';
+        state.activeSlice = 'all';
+        selectedPlacementId = pl.placementId;
+        saveState();
+        renderSheetTab();
+        const anchor = $('sheet-map-anchor');
+        if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        showToast(`Highlighted ${pl.code} on 2D sheet`);
+      } else {
+        applyActiveTab('cuts');
+        const row = document.querySelector(`[data-cut-id="${CSS.escape(cid)}"]`);
+        if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
     $('component-renders-container').addEventListener('click', (e) => {
       const target = e.target.closest('[data-action]');
       if (!target || !activeProject) return;
@@ -1359,6 +1496,13 @@
 
       if (action === 'select-render') {
         activeRenderId = target.dataset.renderId;
+        selectedAsmPartId = null;
+        renderComponentRenders();
+      } else if (action === 'set-render-mode') {
+        renderViewMode = target.dataset.mode === 'photo' ? 'photo' : 'blueprint';
+        renderComponentRenders();
+      } else if (action === 'set-explode') {
+        explodeFactor = Number(target.dataset.val) / 100;
         renderComponentRenders();
       } else if (action === 'open-lightbox') {
         const r = (activeProject.renderings || []).find((item) => item.id === target.dataset.renderId);
@@ -1370,24 +1514,20 @@
           $('lightbox-caption').textContent = r.description || '';
           lightbox.showModal();
         }
+      } else if (action === 'asm-jump-sheet') {
+        jumpToSheetPart(target.dataset.cutId);
       } else if (action === 'render-jump-part') {
         const cid = target.dataset.cutId;
-        const sheet = getActiveSheet();
-        const pl = sheet?.placements?.find((p) => p.cutId === cid);
-        if (pl) {
-          state.sheetMode = 'final';
-          state.activeSlice = 'all';
-          selectedPlacementId = pl.placementId;
-          saveState();
-          renderSheetTab();
-          const anchor = $('sheet-map-anchor');
-          if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          showToast(`Highlighted ${pl.code} on 2D sheet`);
-        } else {
-          applyActiveTab('cuts');
-          const row = document.querySelector(`[data-cut-id="${CSS.escape(cid)}"]`);
-          if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const asm = window.WoodshopBlueprints?.ASSEMBLIES?.[activeRenderId];
+        if (renderViewMode === 'blueprint' && asm) {
+          const matchingPart = asm.parts.find((pt) => pt.cutId === cid);
+          if (matchingPart && matchingPart.id !== selectedAsmPartId) {
+            selectedAsmPartId = matchingPart.id;
+            renderComponentRenders();
+            return;
+          }
         }
+        jumpToSheetPart(cid);
       }
     });
 

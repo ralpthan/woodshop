@@ -1,0 +1,564 @@
+/* ==========================================================================
+   Woodshop Interactive 3D Isometric Labeled Drawer Blueprint Engine
+   Renders exact real-inch 3D exploded / assembled woodworking blueprints
+   with painter's-algorithm occlusion, leader-line piece labels, and click
+   inspection synchronized with the Cut List & 2D Plywood Sheet Map.
+   ========================================================================== */
+
+(function (global) {
+  'use strict';
+
+  const PALETTES = {
+    front:   { top: '#E8C69B', left: '#C8975E', right: '#D9AE79', stroke: '#7A4517', badgeBg: '#F3E5D5', badgeText: '#5F340F' },
+    deck:    { top: '#E2D0B6', left: '#BCA584', right: '#D1BC9E', stroke: '#6E5A3E', badgeBg: '#EFE5D6', badgeText: '#493A26' },
+    bridge:  { top: '#BDD4E7', left: '#82AACB', right: '#9EC0DC', stroke: '#244A6A', badgeBg: '#DCEAF6', badgeText: '#19354D' },
+    wall:    { top: '#CBE2D3', left: '#8FB9A0', right: '#AED1BC', stroke: '#23563D', badgeBg: '#DFF0E7', badgeText: '#18402C' },
+    post:    { top: '#ECC4B8', left: '#C98A78', right: '#DDA697', stroke: '#8A3722', badgeBg: '#F7E3DD', badgeText: '#6B2816' },
+    skirt:   { top: '#D0C8BC', left: '#9D9384', right: '#B7AEA0', stroke: '#544C42', badgeBg: '#EAE4DA', badgeText: '#3A342D' },
+    cleat:   { top: '#D7D2C9', left: '#AAA295', right: '#C2BAAF', stroke: '#5E574C', badgeBg: '#EAE6DF', badgeText: '#3E3932' },
+    paper:   { top: '#FBF9F5', left: '#DED8CE', right: '#ECE7DF', stroke: '#8D8477', badgeBg: '#F5F2EC', badgeText: '#5C544B' },
+  };
+
+  /**
+   * Exact real-inch 3D woodworking assembly definitions matching printer-cabinet.json (v2.1+).
+   * Coordinate convention (Front-Right 3/4 isometric view — open RIGHT side faces viewer!):
+   *   x: Left (0) -> Right (24.625")
+   *   y: Back (0) -> Front (25.5"+)
+   *   z: Bottom -> Top (vertical elevation in inches)
+   */
+  const ASSEMBLIES = {
+    'render-pixma-sled': {
+      title: 'Top Sled — Canon PRO-200 + Hidden 13"×19" Photo Paper Stand',
+      subtitle: 'Front-right 3/4 isometric view · Open right cubby (20-1/2" × 4-1/4") + 6-1/4" left cable/ink bay',
+      viewBox: { w: 720, h: 480 },
+      scale: 8.6,
+      origin: { x: 356, y: 178 },
+      parts: [
+        {
+          id: 'T2a', cutId: 'cut-top-skirts', code: 'T2a', name: 'Runner Skirt (Left)',
+          dim: '1/2" × 3/4" × 24"', palette: 'skirt',
+          box: [0, 1.5, -0.5, 0.75, 24.0, 0.5],
+          explode: [-1.5, 0, -4.2],
+          labelPos: [68, 412],
+          joinery: 'Glue + 1" countersunk screws straight up into underside of T1 flush left. Keep screw heads flush for Salice slide.'
+        },
+        {
+          id: 'T2b', cutId: 'cut-top-skirts', code: 'T2b', name: 'Runner Skirt (Right)',
+          dim: '1/2" × 3/4" × 24"', palette: 'skirt',
+          box: [23.875, 1.5, -0.5, 0.75, 24.0, 0.5],
+          explode: [1.5, 0, -4.2],
+          labelPos: [560, 452],
+          joinery: 'Flush right under T1 (SKW = 23-1/8" exact clear between T2a & T2b). Drill Salice rear hook hole at back end.'
+        },
+        {
+          id: 'T1', cutId: 'cut-top-deck', code: 'T1', name: 'Lower Sled Deck',
+          dim: '24-1/2" W × 25-1/2" D', palette: 'deck',
+          box: [0, 0, 0, 24.625, 25.5, 0.75],
+          explode: [0, 0, -1.6],
+          labelPos: [648, 376],
+          joinery: 'Main base (24-5/8" W w/ 1/8" oak strip on right edge). Overhangs 1-1/2" behind 24" Salice slides.'
+        },
+        {
+          id: 'T3', cutId: 'cut-top-left-wall', code: 'T3', name: 'Full-Height Left Wall',
+          dim: '8-1/2" H × 25-1/2" D', palette: 'wall',
+          box: [0, 0, 0.75, 0.75, 25.5, 8.5],
+          explode: [-4.6, 0, 0.6],
+          labelPos: [58, 178],
+          joinery: 'Sits flush left on T1; glue + 1-1/2" countersunk screws up from underneath T1. Pocket-hole into T4, T5a & T5b.'
+        },
+        {
+          id: 'T4', cutId: 'cut-top-back-wall', code: 'T4', name: 'Lower Cubby Back Wall',
+          dim: '4-1/4" H × 23-3/4" W', palette: 'wall',
+          box: [0.75, 0, 0.75, 23.75, 0.75, 4.25],
+          explode: [0, -4.4, 0.4],
+          labelPos: [478, 72],
+          joinery: 'Flush rear on T1 between T3 & right edge. Cut 2"×2" power-cord notch at bottom-left corner.'
+        },
+        {
+          id: 'T8', cutId: 'cut-top-divider', code: 'T8', name: 'Cubby Divider / Bridge Wall',
+          dim: '4-1/4" H × 24" D', palette: 'wall',
+          box: [7.0, 0.75, 0.75, 0.75, 24.0, 4.25],
+          explode: [-1.0, 0, 0.6],
+          labelPos: [252, 68],
+          joinery: 'Set 6-1/4" inside T3 (between T5a & T4). Supports left edge of bridge T6 and separates paper cubby from left bay.'
+        },
+        {
+          id: 'PAPER', cutId: null, code: '13×19', name: 'Photo Paper Boxes (Ref)',
+          dim: '3–4× 13.5" × 19.5" × 1"', palette: 'paper', ghost: true,
+          box: [9.8, 3.0, 0.85, 13.5, 19.5, 3.2],
+          explode: [3.2, 0, 0.2],
+          labelPos: [652, 244],
+          joinery: 'Reference stack: 3–4 flat 13"×19" boxes slide effortlessly through the 20-1/2" × 4-1/4" right cubby opening.'
+        },
+        {
+          id: 'T7b', cutId: 'cut-top-posts', code: 'T7b', name: 'Back-Right Corner Post',
+          dim: '4-1/4" H × 1-3/4" W', palette: 'post',
+          box: [23.75, 0.75, 0.75, 0.75, 1.75, 4.25],
+          explode: [2.4, -2.0, 0.5],
+          labelPos: [648, 178],
+          joinery: 'Glue + pocket/face screw against T4 flush at back-right edge; bears back-right corner of bridge T6.'
+        },
+        {
+          id: 'T7a', cutId: 'cut-top-posts', code: 'T7a', name: 'Front-Right Corner Post',
+          dim: '4-1/4" H × 1-3/4" W', palette: 'post',
+          box: [23.75, 23.0, 0.75, 0.75, 1.75, 4.25],
+          explode: [2.4, 1.8, 0.5],
+          labelPos: [648, 314],
+          joinery: 'Glue + screw against T5a flush at front-right edge; leaves 20-1/2" clear side opening to T7b.'
+        },
+        {
+          id: 'T5a', cutId: 'cut-top-front-sub', code: 'T5a', name: 'Lower Front Cubby Wall',
+          dim: '4-1/4" H × 23-3/4" W', palette: 'wall',
+          box: [0.75, 24.75, 0.75, 23.75, 0.75, 4.25],
+          explode: [0, 3.2, 0.4],
+          labelPos: [252, 452],
+          joinery: 'Flush front on T1. Supports front of bridge T6 and takes 4× 1-1/4" pan-head screws into oak front F1.'
+        },
+        {
+          id: 'T6', cutId: 'cut-top-bridge', code: 'T6', name: 'Upper Printer Bridge Shelf',
+          dim: '17-1/2" W × 25-1/2" D', palette: 'bridge',
+          box: [7.0, 0, 5.0, 17.625, 25.5, 0.75],
+          explode: [0.8, 0, 6.2],
+          labelPos: [604, 108],
+          joinery: 'Rests DIRECTLY ON TOP of T4, T5a, T8 & T7a/b (glue + 1-1/2" countersunk screws straight down). 100% wood-to-wood bearing for 32 lb PRO-200.'
+        },
+        {
+          id: 'T5b', cutId: 'cut-top-upper-sub', code: 'T5b', name: 'Upper-Left Front Sub-Panel',
+          dim: '6" H × 6-1/4" W', palette: 'post',
+          box: [0.75, 24.75, 5.0, 6.25, 0.75, 6.0],
+          explode: [-1.4, 3.4, 5.4],
+          labelPos: [108, 96],
+          joinery: 'Stacks on top of T5a strictly inside the 6-1/4" left bay (never blocks 25.2" PRO-200!). Gives 2 high pan-head screw anchors into F1.'
+        },
+        {
+          id: 'F1', cutId: 'cut-front-top', code: 'F1', name: 'Inset White Oak Front',
+          dim: '18-1/2" H × 24-3/4" W (fin)', palette: 'front', translucent: true,
+          box: [-0.0625, 25.5, -0.5, 24.75, 0.75, 18.5],
+          explode: [0, 9.2, 0.5],
+          labelPos: [58, 286],
+          joinery: 'Attach from behind (no glue!) with 4× 1-1/4" pan-head screws via T5a + 2× high via T5b. Shown translucent so interior joints stay visible.'
+        }
+      ]
+    },
+
+    'render-brother-sled': {
+      title: 'Bottom Sled — Brother HL-2280DW L-Tray',
+      subtitle: 'Front-right 3/4 isometric view · 5-1/4" walls on 3 sides · Completely open right side for paper trays',
+      viewBox: { w: 720, h: 460 },
+      scale: 9.0,
+      origin: { x: 356, y: 162 },
+      parts: [
+        {
+          id: 'M2a', cutId: 'cut-mid-skirts', code: 'M2a', name: 'Runner Skirt (Left)',
+          dim: '1/2" × 3/4" × 24"', palette: 'skirt',
+          box: [0, 0, -0.5, 0.75, 24.0, 0.5],
+          explode: [-1.6, 0, -4.0],
+          labelPos: [76, 386],
+          joinery: 'Glue + 1" countersunk screws straight up into underside of M1 flush left.'
+        },
+        {
+          id: 'M2b', cutId: 'cut-mid-skirts', code: 'M2b', name: 'Runner Skirt (Right)',
+          dim: '1/2" × 3/4" × 24"', palette: 'skirt',
+          box: [23.875, 0, -0.5, 0.75, 24.0, 0.5],
+          explode: [1.6, 0, -4.0],
+          labelPos: [576, 424],
+          joinery: 'Flush right under M1 (SKW = 23-1/8" exact between M2a & M2b). Drill Salice rear hook hole at rear.'
+        },
+        {
+          id: 'M1', cutId: 'cut-mid-deck', code: 'M1', name: 'Brother Bottom Deck',
+          dim: '24-1/2" W × 24" D', palette: 'deck',
+          box: [0, 0, 0, 24.625, 24.0, 0.75],
+          explode: [0, 0, -1.2],
+          labelPos: [646, 336],
+          joinery: '24-5/8" W after 1/8" solid oak strip on exposed right edge. Leaves ~8" behind printer for sideways letter paper.'
+        },
+        {
+          id: 'M3', cutId: 'cut-mid-left-wall', code: 'M3', name: 'Brother Left Wall',
+          dim: '5-1/4" H × 24" D', palette: 'wall',
+          box: [0, 0, 0.75, 0.75, 24.0, 5.25],
+          explode: [-4.2, 0, 1.4],
+          labelPos: [76, 154],
+          joinery: 'Sits on top of M1 flush left; glue + 1-1/2" countersunk screws straight up from underneath M1.'
+        },
+        {
+          id: 'M4', cutId: 'cut-mid-back-wall', code: 'M4', name: 'Brother Back Wall',
+          dim: '5-1/4" H × 23-1/8" W', palette: 'wall',
+          box: [0.75, 0, 0.75, 23.125, 0.75, 5.25],
+          explode: [0, -4.2, 1.4],
+          labelPos: [534, 92],
+          joinery: 'Pocket-hole vertical corner into M3 + screw up through M1. Cut 2"×2" cord notch at left corner.'
+        },
+        {
+          id: 'LETTER', cutId: null, code: '8.5×11', name: 'Letter Paper Reams (Ref)',
+          dim: '2–3× 11" × 8.5" flat sideways', palette: 'paper', ghost: true,
+          box: [11.0, 1.6, 0.85, 11.0, 8.5, 4.0],
+          explode: [2.2, -1.2, 1.4],
+          labelPos: [646, 206],
+          joinery: '2–3 reams of 8.5"×11" letter paper stack flat sideways in the ~8" open space behind the Brother laser.'
+        },
+        {
+          id: 'M5', cutId: 'cut-mid-front-sub', code: 'M5', name: 'Brother Front Sub-Panel',
+          dim: '5-1/4" H × 23-1/8" W', palette: 'bridge',
+          box: [0.75, 23.25, 0.75, 23.125, 0.75, 5.25],
+          explode: [0, 3.0, 1.4],
+          labelPos: [262, 428],
+          joinery: 'Pocket-hole vertical corner into M3 + screw up through M1. Takes 4–6× 1-1/4" pan-head screws into oak front F2.'
+        },
+        {
+          id: 'F2', cutId: 'cut-front-mid', code: 'F2', name: 'Inset White Oak Front',
+          dim: '15-1/2" H × 24-3/4" W (fin)', palette: 'front', translucent: true,
+          box: [-0.0625, 24.0, -0.5, 24.75, 0.75, 15.5],
+          explode: [0, 8.8, 0.8],
+          labelPos: [68, 272],
+          joinery: 'Shim 1/4" off bottom rail & 1/8" on sides with double-sided tape, then drive 4–6× 1-1/4" pan-head screws from behind.'
+        }
+      ]
+    },
+
+    'render-cabinet-closed': {
+      title: 'Full 2-Drawer Cabinet Stack & Cleat Blocking',
+      subtitle: 'Inside 26.0" cavity / 25.0" face-frame opening (34.75" H) · 4× 1/2" spacer cleats (C1) + 2 sled tiers',
+      viewBox: { w: 720, h: 490 },
+      scale: 7.0,
+      origin: { x: 360, y: 246 },
+      parts: [
+        {
+          id: 'C1-BL', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Bot-Left)',
+          dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
+          box: [-0.5, 0, 0, 0.5, 25.5, 2.5],
+          explode: [-4.5, 0, 0],
+          labelPos: [76, 338],
+          joinery: 'Shim behind left face-frame stile so inner face is dead-flush with 25.0" opening front & back.'
+        },
+        {
+          id: 'C1-BR', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Bot-Right)',
+          dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
+          box: [24.75, 0, 0, 0.5, 25.5, 2.5],
+          explode: [4.5, 0, 0],
+          labelPos: [638, 376],
+          joinery: 'Verify exact 25.0" clear between opposite C1 cleats at both front and rear before mounting bottom slides.'
+        },
+        {
+          id: 'M-SLED', cutId: 'cut-mid-deck', code: 'M1–M5', name: 'Bottom Brother Sled Box',
+          dim: '24-5/8" W × 24" D × 6" H', palette: 'wall',
+          box: [0.06, 1.0, 0.5, 24.625, 24.0, 6.0],
+          explode: [0, 3.2, 0],
+          labelPos: [628, 310],
+          joinery: 'Mounts on bottom Salice slides (5.25" floor elevation). Holds Brother HL-2280DW + letter paper.'
+        },
+        {
+          id: 'F2-CAB', cutId: 'cut-front-mid', code: 'F2', name: 'Bottom Oak Front (Brother)',
+          dim: '15-1/2" H × 24-3/4" W', palette: 'front', translucent: true,
+          box: [0, 25.0, 0.25, 24.75, 0.75, 15.5],
+          explode: [0, 9.5, 0],
+          labelPos: [108, 434],
+          joinery: 'Bottom waterfall-grain panel: 1/4" reveal at bottom rail, 1/8" gaps at left & right face-frame stiles.'
+        },
+        {
+          id: 'C1-TL', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Top-Left)',
+          dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
+          box: [-0.5, 0, 16.0, 0.5, 25.5, 2.5],
+          explode: [-4.5, 0, 2.0],
+          labelPos: [76, 198],
+          joinery: 'Mount at top slide height (21.00" floor elevation) dead-flush behind left face-frame stile.'
+        },
+        {
+          id: 'C1-TR', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Top-Right)',
+          dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
+          box: [24.75, 0, 16.0, 0.5, 25.5, 2.5],
+          explode: [4.5, 0, 2.0],
+          labelPos: [638, 224],
+          joinery: 'Check 25.0" parallel width front & back before screwing top 170 lb Salice slides.'
+        },
+        {
+          id: 'T-SLED', cutId: 'cut-top-deck', code: 'T1–T8', name: 'Top PRO-200 + Paper Stand',
+          dim: '24-5/8" W × 25-1/2" D × 11" H', palette: 'bridge',
+          box: [0.06, -0.5, 16.5, 24.625, 25.5, 5.75],
+          explode: [0, 3.2, 2.2],
+          labelPos: [618, 134],
+          joinery: '2-level sled (4-1/4" paper cubby + 3/4" printer bridge T6). Rides on top Salice slides at 21.00" elevation.'
+        },
+        {
+          id: 'F1-CAB', cutId: 'cut-front-top', code: 'F1', name: 'Top Oak Front (PRO-200)',
+          dim: '18-1/2" H × 24-3/4" W', palette: 'front', translucent: true,
+          box: [0, 25.0, 16.0, 24.75, 0.75, 18.5],
+          explode: [0, 9.5, 2.2],
+          labelPos: [108, 92],
+          joinery: 'Top waterfall-grain panel: 1/4" reveal above F2 and 1/4" reveal below top cabinet rail (total 34.75").'
+        }
+      ]
+    }
+  };
+
+  /**
+   * Project 3D inches (x: left->right, y: back->front, z: bottom->top)
+   * onto 2D SVG screen coordinates from a clean Front-Right 3/4 isometric angle.
+   */
+  function makeProjector(scale, origin) {
+    const cos30 = 0.8660254;
+    const sin30 = 0.5;
+    return function project(x, y, z) {
+      // Looking from front-right (+X, +Y, +Z):
+      // +X goes down-right, +Y goes down-left, +Z goes straight up
+      const sx = origin.x + (x - y) * cos30 * scale;
+      const sy = origin.y + (x + y) * sin30 * scale - z * scale;
+      return [sx, sy];
+    };
+  }
+
+  function ptsStr(pts) {
+    return pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(' ');
+  }
+
+  /**
+   * Render interactive 3D Isometric Labeled Assembly Blueprint into container.
+   */
+  function renderAssemblySVG(container, options) {
+    const {
+      assemblyId,
+      explodeFactor = 0.65,
+      showGhosts = true,
+      selectedPartId = null,
+      isCutDone = () => false,
+      onSelectPart = () => {},
+    } = options;
+
+    const asm = ASSEMBLIES[assemblyId];
+    if (!asm) {
+      container.innerHTML = '<div class="empty-state">No labeled assembly blueprint available for this component yet.</div>';
+      return null;
+    }
+
+    const { w: vbW, h: vbH } = asm.viewBox;
+    const project = makeProjector(asm.scale, asm.origin);
+
+    const ns = 'http://www.w3.org/2000/svg';
+    const el = (tag, attrs = {}, text = null) => {
+      const node = document.createElementNS(ns, tag);
+      Object.entries(attrs).forEach(([k, v]) => {
+        if (v !== undefined && v !== null) node.setAttribute(k, String(v));
+      });
+      if (text !== null) node.textContent = text;
+      return node;
+    };
+
+    const svg = el('svg', {
+      class: 'assembly-svg',
+      viewBox: `0 0 ${vbW} ${vbH}`,
+      role: 'img',
+      'aria-label': `${asm.title} labeled 3D assembly blueprint`,
+    });
+
+    // Subtle orientation axes hint in top-left corner
+    const hintG = el('g', { opacity: '0.78' });
+    hintG.appendChild(el('text', {
+      x: 16, y: 24,
+      fill: 'var(--ink-muted)',
+      'font-size': '11',
+      'font-weight': '600',
+      'font-family': 'IBM Plex Mono, monospace',
+    }, 'FRONT-RIGHT 3/4 VIEW · OPEN RIGHT SIDE →'));
+    svg.appendChild(hintG);
+
+    // Compute exploded 3D coordinates & sort back-to-front using centroid depth (x + y + z*0.9)
+    const activeParts = asm.parts
+      .filter((p) => showGhosts || !p.ghost)
+      .map((p) => {
+        const [bx, by, bz, dx, dy, dz] = p.box;
+        const [ex, ey, ez] = p.explode || [0, 0, 0];
+        const x0 = bx + ex * explodeFactor;
+        const y0 = by + ey * explodeFactor;
+        const z0 = bz + ez * explodeFactor;
+        const x1 = x0 + dx;
+        const y1 = y0 + dy;
+        const z1 = z0 + dz;
+        const cx = (x0 + x1) / 2;
+        const cy = (y0 + y1) / 2;
+        const cz = (z0 + z1) / 2;
+        // Painter's sort key for camera at (+X, +Y, +Z)
+        const depth = (x0 + x1) * 0.5 + (y0 + y1) * 0.5 + z0 * 0.45 + z1 * 0.45;
+        return { ...p, x0, y0, z0, x1, y1, z1, cx, cy, cz, depth };
+      });
+
+    // Sort back-to-front, keeping translucent oak fronts last so they overlay cleanly
+    activeParts.sort((a, b) => {
+      if (a.translucent !== b.translucent) return a.translucent ? 1 : -1;
+      return a.depth - b.depth;
+    });
+
+    const partsLayer = el('g', { class: 'assembly-parts-layer' });
+    const labelsLayer = el('g', { class: 'assembly-labels-layer' });
+
+    activeParts.forEach((p) => {
+      const pal = PALETTES[p.palette] || PALETTES.deck;
+      const isSelected = selectedPartId === p.id;
+      const cutDone = p.cutId ? isCutDone(p.cutId) : false;
+
+      // 8 corners of the 3D box
+      const p000 = project(p.x0, p.y0, p.z0);
+      const p100 = project(p.x1, p.y0, p.z0);
+      const p110 = project(p.x1, p.y1, p.z0);
+      const p010 = project(p.x0, p.y1, p.z0);
+      const p001 = project(p.x0, p.y0, p.z1);
+      const p101 = project(p.x1, p.y0, p.z1);
+      const p111 = project(p.x1, p.y1, p.z1);
+      const p011 = project(p.x0, p.y1, p.z1);
+
+      const g = el('g', {
+        class: `asm-part${isSelected ? ' is-selected' : ''}`,
+        tabindex: '0',
+        role: 'button',
+        'aria-label': `${p.code} ${p.name}, ${p.dim}`,
+      });
+
+      const fillOp = p.translucent ? (isSelected ? '0.42' : '0.26') : p.ghost ? '0.68' : '0.96';
+      const strokeCol = isSelected ? 'var(--oak)' : pal.stroke;
+      const strokeW = isSelected ? '2.2' : p.ghost ? '1.1' : '1.2';
+      const dash = p.ghost ? '4 3' : p.translucent ? '5 3' : null;
+
+      // Visible 3 faces from (+X, +Y, +Z) camera:
+      // 1. Front-Left face (y = y1): p010, p110, p111, p011
+      g.appendChild(el('polygon', {
+        points: ptsStr([p010, p110, p111, p011]),
+        fill: pal.left,
+        'fill-opacity': fillOp,
+        stroke: strokeCol,
+        'stroke-width': strokeW,
+        'stroke-dasharray': dash,
+        'stroke-linejoin': 'round',
+      }));
+
+      // 2. Front-Right face (x = x1): p100, p110, p111, p101
+      g.appendChild(el('polygon', {
+        points: ptsStr([p100, p110, p111, p101]),
+        fill: pal.right,
+        'fill-opacity': fillOp,
+        stroke: strokeCol,
+        'stroke-width': strokeW,
+        'stroke-dasharray': dash,
+        'stroke-linejoin': 'round',
+      }));
+
+      // 3. Top face (z = z1): p001, p101, p111, p011
+      g.appendChild(el('polygon', {
+        points: ptsStr([p001, p101, p111, p011]),
+        fill: pal.top,
+        'fill-opacity': fillOp,
+        stroke: strokeCol,
+        'stroke-width': strokeW,
+        'stroke-dasharray': dash,
+        'stroke-linejoin': 'round',
+      }));
+
+      // Add subtle stacked box lines on reference photo paper stack
+      if (p.id === 'PAPER') {
+        [1, 2].forEach((layer) => {
+          const lz = p.z0 + (p.z1 - p.z0) * (layer / 3);
+          const a = project(p.x1, p.y0, lz);
+          const b = project(p.x1, p.y1, lz);
+          const c = project(p.x0, p.y1, lz);
+          g.appendChild(el('polyline', {
+            points: ptsStr([a, b, c]),
+            fill: 'none',
+            stroke: pal.stroke,
+            'stroke-width': '0.9',
+            'stroke-opacity': '0.6',
+          }));
+        });
+      }
+
+      // Compute anchor point on visible top/side surface for leader line
+      const anchor = project(
+        p.x0 + (p.x1 - p.x0) * (p.labelPos[0] > 360 ? 0.78 : 0.28),
+        p.y0 + (p.y1 - p.y0) * (p.labelPos[1] > 280 ? 0.75 : 0.28),
+        p.z0 + (p.z1 - p.z0) * 0.65
+      );
+
+      g.addEventListener('click', () => onSelectPart(p));
+      g.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onSelectPart(p);
+        }
+      });
+
+      partsLayer.appendChild(g);
+
+      // Leader line + Crisp Piece Callout Badge
+      const [lx, ly] = p.labelPos;
+      const lg = el('g', {
+        class: `asm-label${isSelected ? ' is-selected' : ''}`,
+        tabindex: '0',
+        role: 'button',
+        'aria-label': `Select ${p.code} ${p.name}`,
+      });
+
+      // Leader line
+      lg.appendChild(el('line', {
+        x1: anchor[0].toFixed(1),
+        y1: anchor[1].toFixed(1),
+        x2: lx,
+        y2: ly,
+        stroke: isSelected ? 'var(--oak)' : 'var(--ink-muted)',
+        'stroke-width': isSelected ? '1.8' : '1.1',
+        'stroke-dasharray': isSelected ? 'none' : '3 2',
+      }));
+
+      // Anchor dot on piece
+      lg.appendChild(el('circle', {
+        cx: anchor[0].toFixed(1),
+        cy: anchor[1].toFixed(1),
+        r: isSelected ? '3.4' : '2.4',
+        fill: isSelected ? 'var(--oak)' : pal.stroke,
+      }));
+
+      // Pill badge
+      const badgeLabel = `${p.code}${cutDone ? ' ✓' : ''}`;
+      const pillW = Math.max(46, badgeLabel.length * 8.4 + 16);
+      const pillH = 22;
+
+      lg.appendChild(el('rect', {
+        x: (lx - pillW / 2).toFixed(1),
+        y: (ly - pillH / 2).toFixed(1),
+        width: pillW.toFixed(1),
+        height: pillH,
+        rx: '6',
+        fill: isSelected ? 'var(--ink)' : pal.badgeBg,
+        stroke: isSelected ? 'var(--oak)' : pal.stroke,
+        'stroke-width': isSelected ? '1.8' : '1.15',
+      }));
+
+      lg.appendChild(el('text', {
+        x: lx,
+        y: ly + 4,
+        'text-anchor': 'middle',
+        fill: isSelected ? 'var(--surface)' : pal.badgeText,
+        'font-size': '11.5',
+        'font-weight': '700',
+        'font-family': 'IBM Plex Mono, monospace',
+      }, badgeLabel));
+
+      lg.addEventListener('click', () => onSelectPart(p));
+      lg.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onSelectPart(p);
+        }
+      });
+
+      labelsLayer.appendChild(lg);
+    });
+
+    svg.appendChild(partsLayer);
+    svg.appendChild(labelsLayer);
+
+    container.innerHTML = '';
+    container.appendChild(svg);
+    return asm;
+  }
+
+  global.WoodshopBlueprints = {
+    ASSEMBLIES,
+    renderAssemblySVG,
+  };
+})(window);

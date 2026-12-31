@@ -1992,7 +1992,8 @@ button {
   transition: all 0.14s ease;
 }
 
-.render-part-chip:hover {
+.render-part-chip:hover,
+.render-part-chip.active {
   border-color: var(--oak);
   background: var(--oak-soft);
   color: var(--oak-ink);
@@ -2057,6 +2058,108 @@ button {
   margin: 12px 0 0;
   font-size: 0.88rem;
   color: var(--ink-secondary);
+}
+
+/* Interactive 3D Labeled Assembly Blueprint */
+.blueprint-stage-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.assembly-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+}
+
+.explode-slider-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 190px;
+}
+
+.explode-slider-wrap label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.explode-range {
+  flex: 1;
+  accent-color: var(--oak);
+  cursor: pointer;
+}
+
+.assembly-svg-stage {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 8px;
+}
+
+.assembly-svg {
+  width: 100%;
+  min-width: 480px;
+  height: auto;
+  display: block;
+}
+
+.asm-part, .asm-label {
+  cursor: pointer;
+  transition: opacity 0.14s ease;
+}
+
+.asm-part:hover polygon {
+  filter: brightness(0.95);
+}
+
+.asm-label:hover rect {
+  filter: brightness(0.96);
+}
+
+.assembly-inspector {
+  padding: 12px 14px;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--oak);
+  border-radius: var(--r-sm);
+}
+
+.assembly-inspector-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.assembly-inspector-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.assembly-inspector-note {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--ink-secondary);
+  line-height: 1.45;
 }
 
 @media (max-width: 820px) {
