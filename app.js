@@ -824,6 +824,55 @@
         .join('');
     }
 
+    // Transport & Pickup Notes Card
+    const transportEl = $('transport-container');
+    if (p.transportNotes?.length) {
+      const hasRough = Array.isArray(getActiveSheet()?.roughSlices) && getActiveSheet().roughSlices.length > 0;
+      transportEl.innerHTML = `
+        <article class="group-card">
+          <div class="group-header">
+            <div class="group-header-left">
+              <span class="group-dot" style="background:#355C7D"></span>
+              <div>
+                <h2 class="group-title">Transport &amp; Pickup Notes</h2>
+                <div class="group-sub">Vehicle sizing, rough breakdown cuts, veneer protection &amp; acclimation</div>
+              </div>
+            </div>
+            ${
+              hasRough
+                ? `<button class="sheet-jump-btn" type="button" id="open-rough-map-btn">Rough Cut Map →</button>`
+                : ''
+            }
+          </div>
+          <div class="supplier-grid">
+            ${p.transportNotes
+              .map(
+                (tn) => `
+                <div class="supplier-card">
+                  <div class="supplier-top">
+                    <span class="supplier-name">${escapeHtml(tn.title)}</span>
+                    ${tn.badge ? `<span class="meta-chip mono">${escapeHtml(tn.badge)}</span>` : ''}
+                  </div>
+                  <p class="supplier-note">${escapeHtml(tn.body)}</p>
+                </div>`
+              )
+              .join('')}
+          </div>
+        </article>`;
+
+      const roughJump = $('open-rough-map-btn');
+      if (roughJump) {
+        roughJump.addEventListener('click', () => {
+          state.sheetMode = 'rough';
+          saveState();
+          renderSheetTab();
+          applyActiveTab('sheet');
+        });
+      }
+    } else {
+      transportEl.innerHTML = '';
+    }
+
     // Local Lumber Yards / Sourcing Card
     const supEl = $('suppliers-container');
     if (p.suppliers?.length) {

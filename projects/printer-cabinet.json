@@ -2,7 +2,7 @@
   "id": "printer-cabinet",
   "title": "Printer Cabinet",
   "subtitle": "3-Tier Inset White Oak Sleds & 13×19\" Photo Paper Drawer — Zero-Rabbet 1-Sheet Kreg ACS Build",
-  "revision": "v1.0",
+  "revision": "v1.1",
   "updatedAt": "2026-12-31",
   "sourceUrl": "https://share.gemini.google/Utphh9X09fRy",
   "budgetNote": "Est. retail baseline (~$140 ply + slides/edging/supplies); tap any price to log receipts",
@@ -958,6 +958,33 @@
       "notes": "Prevents fine-art photo paper from curling in humid Georgia summers."
     }
   ],
+  "transportNotes": [
+    {
+      "title": "Sheet Weight & Vehicle Fit",
+      "badge": "Max 26-1/2\" × 48\"",
+      "body": "A full 4'×8' sheet of 3/4\" veneer-core white oak ply weighs ~70–75 lbs. Making the 3 rough breakdown cuts shrinks the largest panel to 26-1/2\" × 48\", so all 4 slices stack flat in most SUVs, hatchbacks, or trunks with seats folded."
+    },
+    {
+      "title": "Store / Yard Panel Saw Cut Card",
+      "badge": "+1\" trim margin",
+      "body": "Ask for ONLY 3 rough crosscuts across the 48\" width: 26-1/2\", 25\", and 25-1/2\" (leaving ~18-1/2\" leftover). Never let a store panel saw cut final cabinet widths — they drift 1/8\"–1/4\" and chip oak veneer."
+    },
+    {
+      "title": "Parking-Lot Breakdown Kit (Backup)",
+      "badge": "If yard won't cut",
+      "body": "Pack your cordless circular saw or Kreg ACS track saw + charged battery (40T–60T fine-tooth blade), 2× rigid foam insulation boards or sawhorses, tape measure, pencil, and blue painter's tape for the cut lines."
+    },
+    {
+      "title": "Veneer & Solid Oak Edging Protection",
+      "badge": "Face-to-face",
+      "body": "Stack cut slices GOOD VENEER FACE-TO-FACE over a moving blanket or cardboard and strap them down so they can't slide or dent. For the 26–28 lf of 1/8\"×7/8\" solid oak edging, rough-cut 6'–8' sticks into 4' lengths if needed (longest strip is 25-1/2\")."
+    },
+    {
+      "title": "Unloading & Flat Acclimation",
+      "badge": "24–48 hrs flat",
+      "body": "Unload right away and stack the 4 slices flat on level stickers/floor in a dry room for 24–48 hrs before ripping your drawer fronts. Avoid leaning white oak ply steeply against a damp garage wall overnight."
+    }
+  ],
   "suppliers": [
     {
       "name": "Peach State Lumber Products Inc",
@@ -1028,9 +1055,15 @@
     },
     {
       "id": "phase-2",
-      "title": "Lumber Sourcing & Rough Transport Cuts",
-      "summary": "Inspect rift-cut veneer and leave 1\" trim margin on rough cuts",
+      "title": "Lumber Sourcing, Transport & Rough Cuts",
+      "summary": "Prep vehicle, inspect rift-cut veneer, rough-cut with 1\" margin, and acclimate flat",
       "steps": [
+        {
+          "id": "step-p2-vehicle",
+          "title": "Prep Vehicle & Parking-Lot Breakdown Kit",
+          "body": "Fold rear seats flat and lay down a moving blanket or cardboard plus tie-down straps. If the yard won't make rough cuts (call ahead!), pack your cordless track/circular saw, charged battery, 2× rigid foam insulation boards, tape measure, and blue painter's tape.",
+          "measurements": ["Largest rough piece: 26-1/2\" × 48\"", "Edging sticks: cut to 4' lengths if needed"]
+        },
         {
           "id": "step-p2-select",
           "title": "Hand-Select Straight-Grain Rift White Oak Sheet",
@@ -1043,6 +1076,12 @@
           "body": "Switch the Sheet Map tab to 'Rough Transport Cuts' and have the yard (or your track saw on foam blocks in the parking lot) make 3 rough crosscuts across the 48\" width: Slice 1 = 26-1/2\", Slice 2 = 25\", Slice 3 = 25-1/2\", Leftover Slice 4 ≈ 18-1/2\".",
           "measurements": ["Slice 1: 26-1/2\"", "Slice 2: 25\"", "Slice 3: 25-1/2\"", "Leftover: ~18-1/2\""],
           "warning": "Never let a store panel saw cut final cabinet widths — they drift 1/8\"–1/4\" and chip veneer."
+        },
+        {
+          "id": "step-p2-acclimate",
+          "title": "Load Face-to-Face & Acclimate Flat at Home",
+          "body": "Stack the 4 cut slices good veneer face-to-face over your moving blanket and strap securely so corners don't chip on the drive home. Unload indoors and stack flat on level stickers/floor for 24–48 hrs before ripping your drawer fronts.",
+          "warning": "Do not lean thin-veneer oak ply steeply against a damp garage wall overnight — it can bow before cutting."
         }
       ]
     },
