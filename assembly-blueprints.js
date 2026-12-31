@@ -31,111 +31,111 @@
       title: 'Top Sled — Canon PRO-200 + Hidden 13"×19" Photo Paper Stand',
       subtitle: 'Front-right 3/4 isometric view · Open right cubby (20-1/2" × 4-1/4") + 6-1/4" left cable/ink bay',
       viewBox: { w: 720, h: 480 },
-      scale: 8.6,
-      origin: { x: 356, y: 178 },
+      scale: 8.1,
+      origin: { x: 356, y: 186 },
       parts: [
         {
           id: 'T2a', cutId: 'cut-top-skirts', code: 'T2a', name: 'Runner Skirt (Left)',
           dim: '1/2" × 3/4" × 24"', palette: 'skirt',
           box: [0, 1.5, -0.5, 0.75, 24.0, 0.5],
-          explode: [-1.5, 0, -4.2],
-          labelPos: [68, 412],
+          explode: [-1.8, 0, -5.0],
+          labelPos: [68, 418],
           joinery: 'Glue + 1" countersunk screws straight up into underside of T1 flush left. Keep screw heads flush for Salice slide.'
         },
         {
           id: 'T2b', cutId: 'cut-top-skirts', code: 'T2b', name: 'Runner Skirt (Right)',
           dim: '1/2" × 3/4" × 24"', palette: 'skirt',
           box: [23.875, 1.5, -0.5, 0.75, 24.0, 0.5],
-          explode: [1.5, 0, -4.2],
-          labelPos: [560, 452],
+          explode: [1.8, 0, -5.0],
+          labelPos: [560, 454],
           joinery: 'Flush right under T1 (SKW = 23-1/8" exact clear between T2a & T2b). Drill Salice rear hook hole at back end.'
         },
         {
           id: 'T1', cutId: 'cut-top-deck', code: 'T1', name: 'Lower Sled Deck',
           dim: '24-1/2" W × 25-1/2" D', palette: 'deck',
           box: [0, 0, 0, 24.625, 25.5, 0.75],
-          explode: [0, 0, -1.6],
-          labelPos: [648, 376],
+          explode: [0, 0, -2.0],
+          labelPos: [652, 382],
           joinery: 'Main base (24-5/8" W w/ 1/8" oak strip on right edge). Overhangs 1-1/2" behind 24" Salice slides.'
         },
         {
           id: 'T3', cutId: 'cut-top-left-wall', code: 'T3', name: 'Full-Height Left Wall',
           dim: '8-1/2" H × 25-1/2" D', palette: 'wall',
           box: [0, 0, 0.75, 0.75, 25.5, 8.5],
-          explode: [-4.6, 0, 0.6],
-          labelPos: [58, 178],
+          explode: [-5.8, 0, 0.8],
+          labelPos: [54, 174],
           joinery: 'Sits flush left on T1; glue + 1-1/2" countersunk screws up from underneath T1. Pocket-hole into T4, T5a & T5b.'
         },
         {
           id: 'T4', cutId: 'cut-top-back-wall', code: 'T4', name: 'Lower Cubby Back Wall',
           dim: '4-1/4" H × 23-3/4" W', palette: 'wall',
           box: [0.75, 0, 0.75, 23.75, 0.75, 4.25],
-          explode: [0, -4.4, 0.4],
-          labelPos: [478, 72],
+          explode: [0, -5.2, 0.6],
+          labelPos: [478, 66],
           joinery: 'Flush rear on T1 between T3 & right edge. Cut 2"×2" power-cord notch at bottom-left corner.'
         },
         {
           id: 'T8', cutId: 'cut-top-divider', code: 'T8', name: 'Cubby Divider / Bridge Wall',
           dim: '4-1/4" H × 24" D', palette: 'wall',
           box: [7.0, 0.75, 0.75, 0.75, 24.0, 4.25],
-          explode: [-1.0, 0, 0.6],
-          labelPos: [252, 68],
+          explode: [-1.4, 0, 0.8],
+          labelPos: [248, 64],
           joinery: 'Set 6-1/4" inside T3 (between T5a & T4). Supports left edge of bridge T6 and separates paper cubby from left bay.'
         },
         {
           id: 'PAPER', cutId: null, code: '13×19', name: 'Photo Paper Boxes (Ref)',
           dim: '3–4× 13.5" × 19.5" × 1"', palette: 'paper', ghost: true,
           box: [9.8, 3.0, 0.85, 13.5, 19.5, 3.2],
-          explode: [3.2, 0, 0.2],
-          labelPos: [652, 244],
+          explode: [3.8, 0, 0.4],
+          labelPos: [656, 248],
           joinery: 'Reference stack: 3–4 flat 13"×19" boxes slide effortlessly through the 20-1/2" × 4-1/4" right cubby opening.'
         },
         {
           id: 'T7b', cutId: 'cut-top-posts', code: 'T7b', name: 'Back-Right Corner Post',
           dim: '4-1/4" H × 1-3/4" W', palette: 'post',
           box: [23.75, 0.75, 0.75, 0.75, 1.75, 4.25],
-          explode: [2.4, -2.0, 0.5],
-          labelPos: [648, 178],
+          explode: [3.6, -2.4, 0.7],
+          labelPos: [652, 180],
           joinery: 'Glue + pocket/face screw against T4 flush at back-right edge; bears back-right corner of bridge T6.'
         },
         {
           id: 'T7a', cutId: 'cut-top-posts', code: 'T7a', name: 'Front-Right Corner Post',
           dim: '4-1/4" H × 1-3/4" W', palette: 'post',
           box: [23.75, 23.0, 0.75, 0.75, 1.75, 4.25],
-          explode: [2.4, 1.8, 0.5],
-          labelPos: [648, 314],
+          explode: [3.6, 2.2, 0.7],
+          labelPos: [652, 318],
           joinery: 'Glue + screw against T5a flush at front-right edge; leaves 20-1/2" clear side opening to T7b.'
         },
         {
           id: 'T5a', cutId: 'cut-top-front-sub', code: 'T5a', name: 'Lower Front Cubby Wall',
           dim: '4-1/4" H × 23-3/4" W', palette: 'wall',
           box: [0.75, 24.75, 0.75, 23.75, 0.75, 4.25],
-          explode: [0, 3.2, 0.4],
-          labelPos: [252, 452],
+          explode: [0, 4.0, 0.5],
+          labelPos: [248, 454],
           joinery: 'Flush front on T1. Supports front of bridge T6 and takes 4× 1-1/4" pan-head screws into oak front F1.'
         },
         {
           id: 'T6', cutId: 'cut-top-bridge', code: 'T6', name: 'Upper Printer Bridge Shelf',
           dim: '17-1/2" W × 25-1/2" D', palette: 'bridge',
           box: [7.0, 0, 5.0, 17.625, 25.5, 0.75],
-          explode: [0.8, 0, 6.2],
-          labelPos: [604, 108],
+          explode: [1.2, 0, 7.6],
+          labelPos: [612, 102],
           joinery: 'Rests DIRECTLY ON TOP of T4, T5a, T8 & T7a/b (glue + 1-1/2" countersunk screws straight down). 100% wood-to-wood bearing for 32 lb PRO-200.'
         },
         {
           id: 'T5b', cutId: 'cut-top-upper-sub', code: 'T5b', name: 'Upper-Left Front Sub-Panel',
           dim: '6" H × 6-1/4" W', palette: 'post',
           box: [0.75, 24.75, 5.0, 6.25, 0.75, 6.0],
-          explode: [-1.4, 3.4, 5.4],
-          labelPos: [108, 96],
+          explode: [-2.0, 4.2, 6.6],
+          labelPos: [104, 92],
           joinery: 'Stacks on top of T5a strictly inside the 6-1/4" left bay (never blocks 25.2" PRO-200!). Gives 2 high pan-head screw anchors into F1.'
         },
         {
           id: 'F1', cutId: 'cut-front-top', code: 'F1', name: 'Inset White Oak Front',
           dim: '18-1/2" H × 24-3/4" W (fin)', palette: 'front', translucent: true,
           box: [-0.0625, 25.5, -0.5, 24.75, 0.75, 18.5],
-          explode: [0, 9.2, 0.5],
-          labelPos: [58, 286],
+          explode: [0, 10.6, 0.6],
+          labelPos: [54, 290],
           joinery: 'Attach from behind (no glue!) with 4× 1-1/4" pan-head screws via T5a + 2× high via T5b. Shown translucent so interior joints stay visible.'
         }
       ]
@@ -145,71 +145,71 @@
       title: 'Bottom Sled — Brother HL-2280DW L-Tray',
       subtitle: 'Front-right 3/4 isometric view · 5-1/4" walls on 3 sides · Completely open right side for paper trays',
       viewBox: { w: 720, h: 460 },
-      scale: 9.0,
-      origin: { x: 356, y: 162 },
+      scale: 8.5,
+      origin: { x: 356, y: 170 },
       parts: [
         {
           id: 'M2a', cutId: 'cut-mid-skirts', code: 'M2a', name: 'Runner Skirt (Left)',
           dim: '1/2" × 3/4" × 24"', palette: 'skirt',
           box: [0, 0, -0.5, 0.75, 24.0, 0.5],
-          explode: [-1.6, 0, -4.0],
-          labelPos: [76, 386],
+          explode: [-2.0, 0, -4.8],
+          labelPos: [74, 392],
           joinery: 'Glue + 1" countersunk screws straight up into underside of M1 flush left.'
         },
         {
           id: 'M2b', cutId: 'cut-mid-skirts', code: 'M2b', name: 'Runner Skirt (Right)',
           dim: '1/2" × 3/4" × 24"', palette: 'skirt',
           box: [23.875, 0, -0.5, 0.75, 24.0, 0.5],
-          explode: [1.6, 0, -4.0],
-          labelPos: [576, 424],
+          explode: [2.0, 0, -4.8],
+          labelPos: [580, 428],
           joinery: 'Flush right under M1 (SKW = 23-1/8" exact between M2a & M2b). Drill Salice rear hook hole at rear.'
         },
         {
           id: 'M1', cutId: 'cut-mid-deck', code: 'M1', name: 'Brother Bottom Deck',
           dim: '24-1/2" W × 24" D', palette: 'deck',
           box: [0, 0, 0, 24.625, 24.0, 0.75],
-          explode: [0, 0, -1.2],
-          labelPos: [646, 336],
+          explode: [0, 0, -1.6],
+          labelPos: [650, 342],
           joinery: '24-5/8" W after 1/8" solid oak strip on exposed right edge. Leaves ~8" behind printer for sideways letter paper.'
         },
         {
           id: 'M3', cutId: 'cut-mid-left-wall', code: 'M3', name: 'Brother Left Wall',
           dim: '5-1/4" H × 24" D', palette: 'wall',
           box: [0, 0, 0.75, 0.75, 24.0, 5.25],
-          explode: [-4.2, 0, 1.4],
-          labelPos: [76, 154],
+          explode: [-5.2, 0, 2.0],
+          labelPos: [70, 148],
           joinery: 'Sits on top of M1 flush left; glue + 1-1/2" countersunk screws straight up from underneath M1.'
         },
         {
           id: 'M4', cutId: 'cut-mid-back-wall', code: 'M4', name: 'Brother Back Wall',
           dim: '5-1/4" H × 23-1/8" W', palette: 'wall',
           box: [0.75, 0, 0.75, 23.125, 0.75, 5.25],
-          explode: [0, -4.2, 1.4],
-          labelPos: [534, 92],
+          explode: [0, -5.0, 2.0],
+          labelPos: [534, 84],
           joinery: 'Pocket-hole vertical corner into M3 + screw up through M1. Cut 2"×2" cord notch at left corner.'
         },
         {
           id: 'LETTER', cutId: null, code: '8.5×11', name: 'Letter Paper Reams (Ref)',
           dim: '2–3× 11" × 8.5" flat sideways', palette: 'paper', ghost: true,
           box: [11.0, 1.6, 0.85, 11.0, 8.5, 4.0],
-          explode: [2.2, -1.2, 1.4],
-          labelPos: [646, 206],
+          explode: [2.8, -1.4, 2.0],
+          labelPos: [650, 206],
           joinery: '2–3 reams of 8.5"×11" letter paper stack flat sideways in the ~8" open space behind the Brother laser.'
         },
         {
           id: 'M5', cutId: 'cut-mid-front-sub', code: 'M5', name: 'Brother Front Sub-Panel',
           dim: '5-1/4" H × 23-1/8" W', palette: 'bridge',
           box: [0.75, 23.25, 0.75, 23.125, 0.75, 5.25],
-          explode: [0, 3.0, 1.4],
-          labelPos: [262, 428],
+          explode: [0, 3.8, 2.0],
+          labelPos: [256, 430],
           joinery: 'Pocket-hole vertical corner into M3 + screw up through M1. Takes 4–6× 1-1/4" pan-head screws into oak front F2.'
         },
         {
           id: 'F2', cutId: 'cut-front-mid', code: 'F2', name: 'Inset White Oak Front',
           dim: '15-1/2" H × 24-3/4" W (fin)', palette: 'front', translucent: true,
           box: [-0.0625, 24.0, -0.5, 24.75, 0.75, 15.5],
-          explode: [0, 8.8, 0.8],
-          labelPos: [68, 272],
+          explode: [0, 10.2, 1.0],
+          labelPos: [64, 274],
           joinery: 'Shim 1/4" off bottom rail & 1/8" on sides with double-sided tape, then drive 4–6× 1-1/4" pan-head screws from behind.'
         }
       ]
@@ -219,71 +219,71 @@
       title: 'Full 2-Drawer Cabinet Stack & Cleat Blocking',
       subtitle: 'Inside 26.0" cavity / 25.0" face-frame opening (34.75" H) · 4× 1/2" spacer cleats (C1) + 2 sled tiers',
       viewBox: { w: 720, h: 490 },
-      scale: 7.0,
-      origin: { x: 360, y: 246 },
+      scale: 6.8,
+      origin: { x: 360, y: 248 },
       parts: [
         {
           id: 'C1-BL', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Bot-Left)',
           dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
           box: [-0.5, 0, 0, 0.5, 25.5, 2.5],
-          explode: [-4.5, 0, 0],
-          labelPos: [76, 338],
+          explode: [-5.2, 0, 0],
+          labelPos: [72, 340],
           joinery: 'Shim behind left face-frame stile so inner face is dead-flush with 25.0" opening front & back.'
         },
         {
           id: 'C1-BR', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Bot-Right)',
           dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
           box: [24.75, 0, 0, 0.5, 25.5, 2.5],
-          explode: [4.5, 0, 0],
-          labelPos: [638, 376],
+          explode: [5.2, 0, 0],
+          labelPos: [642, 380],
           joinery: 'Verify exact 25.0" clear between opposite C1 cleats at both front and rear before mounting bottom slides.'
         },
         {
           id: 'M-SLED', cutId: 'cut-mid-deck', code: 'M1–M5', name: 'Bottom Brother Sled Box',
           dim: '24-5/8" W × 24" D × 6" H', palette: 'wall',
           box: [0.06, 1.0, 0.5, 24.625, 24.0, 6.0],
-          explode: [0, 3.2, 0],
-          labelPos: [628, 310],
+          explode: [0, 3.8, 0],
+          labelPos: [630, 312],
           joinery: 'Mounts on bottom Salice slides (5.25" floor elevation). Holds Brother HL-2280DW + letter paper.'
         },
         {
           id: 'F2-CAB', cutId: 'cut-front-mid', code: 'F2', name: 'Bottom Oak Front (Brother)',
           dim: '15-1/2" H × 24-3/4" W', palette: 'front', translucent: true,
           box: [0, 25.0, 0.25, 24.75, 0.75, 15.5],
-          explode: [0, 9.5, 0],
-          labelPos: [108, 434],
+          explode: [0, 10.6, 0],
+          labelPos: [104, 438],
           joinery: 'Bottom waterfall-grain panel: 1/4" reveal at bottom rail, 1/8" gaps at left & right face-frame stiles.'
         },
         {
           id: 'C1-TL', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Top-Left)',
           dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
           box: [-0.5, 0, 16.0, 0.5, 25.5, 2.5],
-          explode: [-4.5, 0, 2.0],
-          labelPos: [76, 198],
+          explode: [-5.2, 0, 2.4],
+          labelPos: [72, 194],
           joinery: 'Mount at top slide height (21.00" floor elevation) dead-flush behind left face-frame stile.'
         },
         {
           id: 'C1-TR', cutId: 'cut-cleats', code: 'C1', name: 'Spacer Cleat (Top-Right)',
           dim: '1/2" × 2-1/2" × 25-1/2"', palette: 'cleat',
           box: [24.75, 0, 16.0, 0.5, 25.5, 2.5],
-          explode: [4.5, 0, 2.0],
-          labelPos: [638, 224],
+          explode: [5.2, 0, 2.4],
+          labelPos: [642, 224],
           joinery: 'Check 25.0" parallel width front & back before screwing top 170 lb Salice slides.'
         },
         {
           id: 'T-SLED', cutId: 'cut-top-deck', code: 'T1–T8', name: 'Top PRO-200 + Paper Stand',
           dim: '24-5/8" W × 25-1/2" D × 11" H', palette: 'bridge',
           box: [0.06, -0.5, 16.5, 24.625, 25.5, 5.75],
-          explode: [0, 3.2, 2.2],
-          labelPos: [618, 134],
+          explode: [0, 3.8, 2.6],
+          labelPos: [620, 130],
           joinery: '2-level sled (4-1/4" paper cubby + 3/4" printer bridge T6). Rides on top Salice slides at 21.00" elevation.'
         },
         {
           id: 'F1-CAB', cutId: 'cut-front-top', code: 'F1', name: 'Top Oak Front (PRO-200)',
           dim: '18-1/2" H × 24-3/4" W', palette: 'front', translucent: true,
           box: [0, 25.0, 16.0, 24.75, 0.75, 18.5],
-          explode: [0, 9.5, 2.2],
-          labelPos: [108, 92],
+          explode: [0, 10.6, 2.6],
+          labelPos: [104, 88],
           joinery: 'Top waterfall-grain panel: 1/4" reveal above F2 and 1/4" reveal below top cabinet rail (total 34.75").'
         }
       ]

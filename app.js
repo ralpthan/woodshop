@@ -36,7 +36,7 @@
   let selectedPlacementId = null;
   let activeRenderId = null;
   let renderViewMode = 'blueprint'; // 'blueprint' | 'photo'
-  let explodeFactor = 0.55;
+  let explodeFactor = 1.0;
   let showPaperGhosts = true;
   let selectedAsmPartId = null;
   let editingPriceId = null;
