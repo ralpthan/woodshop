@@ -1,0 +1,25 @@
+{
+  "name": "Woodshop — Cut Lists, Layouts & Build Plans",
+  "short_name": "Woodshop",
+  "description": "Offline-first woodworking PWA for cut lists, 2D plywood sheet cut-layout diagrams, shopping lists, and step-by-step build instructions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F1EA",
+  "theme_color": "#1E1B18",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

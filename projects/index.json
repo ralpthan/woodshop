@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-31",
+  "projects": [
+    {
+      "id": "printer-cabinet",
+      "title": "Printer Cabinet",
+      "file": "printer-cabinet.json",
+      "revision": "v1.0",
+      "updatedAt": "2026-12-31"
+    }
+  ]
+}

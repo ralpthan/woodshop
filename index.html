@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Offline-first woodworking PWA for cut lists, interactive 2D plywood sheet cut-layout diagrams, shopping lists, and step-by-step build instructions.">
+  <meta name="theme-color" content="#1E1B18">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Woodshop">
+  <title>Woodshop — Cut Lists, Layouts &amp; Build Plans</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Sticky Bar -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-group">
+          <img src="icons/icon.svg" alt="" class="brand-mark" width="32" height="32">
+          <div class="project-picker-wrap">
+            <label for="project-select" class="sr-only">Active woodworking project</label>
+            <select id="project-select" class="project-select" aria-label="Select woodworking project"></select>
+            <svg class="select-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="sync-btn" class="icon-pill-btn" type="button" title="Pull latest pushed plans from GitHub">
+            <svg class="sync-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+              <path d="M3 3v5h5"/>
+              <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+              <path d="M16 16h5v5"/>
+            </svg>
+            <span class="btn-label">Sync</span>
+            <span id="connection-dot" class="status-dot" title="Online"></span>
+          </button>
+
+          <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="Toggle light or dark shop theme" title="Toggle Light / Dark Shop Theme">
+            <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+
+          <button id="settings-btn" class="icon-btn" type="button" aria-label="Backup and sync settings" title="Backup, Restore & Sync Info">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-wrap">
+      <!-- Project Masthead -->
+      <section class="masthead" aria-label="Project overview">
+        <div class="masthead-top">
+          <div class="masthead-titles">
+            <div class="masthead-meta-row">
+              <span id="project-rev-badge" class="mono-tag">v1.0</span>
+              <span id="project-updated" class="meta-subtle">Updated —</span>
+              <a id="project-source-link" class="source-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Gemini Plan ↗</a>
+            </div>
+            <h1 id="project-title" class="project-title">Loading project…</h1>
+            <p id="project-subtitle" class="project-subtitle"></p>
+          </div>
+          <button id="specs-toggle-btn" class="specs-toggle-btn" type="button" aria-expanded="false" aria-controls="specs-drawer">
+            <span>Specs &amp; Notes</span>
+            <svg class="specs-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+
+        <!-- Expandable Specs & Shop Scratchpad Drawer -->
+        <div id="specs-drawer" class="specs-drawer" hidden>
+          <div class="specs-grid" id="specs-cards"></div>
+          <div id="tier-stack-wrap" class="tier-stack-wrap" hidden></div>
+          <div class="scratchpad-box">
+            <div class="scratchpad-header">
+              <label for="project-scratchpad" class="scratchpad-label">Shop Scratchpad &amp; Actual Measurements</label>
+              <span id="scratchpad-saved" class="scratchpad-saved">Saved locally</span>
+            </div>
+            <textarea id="project-scratchpad" class="scratchpad-input" rows="3" placeholder="Log real tape-measure readings (e.g. actual ply thickness 23/32&quot;, exact opening width top vs bottom, finish coats)…"></textarea>
+          </div>
+        </div>
+
+        <!-- Progress Strip -->
+        <div class="progress-strip" role="region" aria-label="Build progress summary">
+          <button class="progress-tile" type="button" data-jump-tab="cuts" id="progress-cuts-btn">
+            <div class="progress-tile-head">
+              <span class="progress-label">Cuts</span>
+              <span id="stat-cuts" class="progress-num mono">0/0</span>
+            </div>
+            <div class="progress-track"><div id="bar-cuts" class="progress-fill fill-oak"></div></div>
+          </button>
+
+          <button class="progress-tile" type="button" data-jump-tab="shopping" id="progress-shop-btn">
+            <div class="progress-tile-head">
+              <span class="progress-label">Shopping</span>
+              <span id="stat-shop" class="progress-num mono">0/0</span>
+            </div>
+            <div class="progress-track"><div id="bar-shop" class="progress-fill fill-pine"></div></div>
+          </button>
+
+          <button class="progress-tile" type="button" data-jump-tab="build" id="progress-build-btn">
+            <div class="progress-tile-head">
+              <span class="progress-label">Build Steps</span>
+              <span id="stat-steps" class="progress-num mono">0/0</span>
+            </div>
+            <div class="progress-track"><div id="bar-steps" class="progress-fill fill-slate"></div></div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Desktop / Tablet Segmented Tab Rail (Bottom Nav on Mobile) -->
+      <nav class="tab-nav" role="tablist" aria-label="Workspace views">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-cuts" id="tab-cuts" data-tab="cuts" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg>
+          <span>Cut List</span>
+          <span id="badge-cuts" class="tab-badge mono">0</span>
+        </button>
+
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-sheet" id="tab-sheet" data-tab="sheet" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          <span>Sheet Map</span>
+          <span id="badge-sheet" class="tab-badge mono">2D</span>
+        </button>
+
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-shopping" id="tab-shopping" data-tab="shopping" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>Shopping</span>
+          <span id="badge-shop" class="tab-badge mono">0</span>
+        </button>
+
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-build" id="tab-build" data-tab="build" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          <span>Build Steps</span>
+          <span id="badge-steps" class="tab-badge mono">0</span>
+        </button>
+      </nav>
+
+      <!-- TAB 1: CUT LIST -->
+      <section id="panel-cuts" class="tab-panel active" role="tabpanel" aria-labelledby="tab-cuts">
+        <div class="toolbar">
+          <div class="segmented-group" role="group" aria-label="Group cut list by">
+            <button class="seg-btn active" type="button" data-cut-group="material" id="group-material-btn">Material</button>
+            <button class="seg-btn" type="button" data-cut-group="subassembly" id="group-subassembly-btn">Subassembly</button>
+            <button class="seg-btn" type="button" data-cut-group="slice" id="group-slice-btn">Cut Order</button>
+          </div>
+
+          <div class="toolbar-right">
+            <div class="chip-group" role="group" aria-label="Filter cuts by status">
+              <button class="filter-chip active" type="button" data-cut-filter="all">All</button>
+              <button class="filter-chip" type="button" data-cut-filter="remaining">To Cut</button>
+              <button class="filter-chip" type="button" data-cut-filter="done">Cut</button>
+            </div>
+            <div class="search-wrap">
+              <label for="cut-search" class="sr-only">Search cut list</label>
+              <input id="cut-search" class="search-input" type="search" placeholder="Search parts, sizes…" autocomplete="off">
+            </div>
+          </div>
+        </div>
+
+        <div id="cut-alerts" class="alert-stack"></div>
+        <div id="cut-list-container" class="section-stack"></div>
+      </section>
+
+      <!-- TAB 2: 2D SHEET VISUALIZER -->
+      <section id="panel-sheet" class="tab-panel" role="tabpanel" aria-labelledby="tab-sheet" hidden>
+        <div class="toolbar">
+          <div class="segmented-group" role="group" aria-label="Sheet breakdown mode">
+            <button class="seg-btn active" type="button" data-sheet-mode="final" id="sheet-mode-final">Final Kreg ACS</button>
+            <button class="seg-btn" type="button" data-sheet-mode="rough" id="sheet-mode-rough">Rough Transport (1" Margin)</button>
+          </div>
+
+          <div class="toolbar-right">
+            <label class="toggle-pill" for="toggle-kerf">
+              <input id="toggle-kerf" type="checkbox" checked>
+              <span>1/8" Kerf</span>
+            </label>
+            <label class="toggle-pill" for="toggle-grain">
+              <input id="toggle-grain" type="checkbox" checked>
+              <span>Grain</span>
+            </label>
+            <label class="toggle-pill" for="toggle-dim-cut">
+              <input id="toggle-dim-cut" type="checkbox" checked>
+              <span>Hatch Cut</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Slice Filter Pills -->
+        <div id="slice-filter-bar" class="slice-bar" role="group" aria-label="Filter sheet slices"></div>
+
+        <!-- Slice Step Banner -->
+        <div id="slice-callout" class="slice-callout" hidden></div>
+
+        <!-- Interactive SVG Canvas -->
+        <div class="sheet-card">
+          <div class="sheet-card-header">
+            <div>
+              <h2 id="sheet-title" class="sheet-title">48" × 96" Sheet Layout</h2>
+              <p id="sheet-subtitle" class="sheet-subtitle">Tap any piece to inspect dimensions or mark it cut</p>
+            </div>
+            <div id="sheet-legend" class="sheet-legend"></div>
+          </div>
+
+          <div id="sheet-svg-stage" class="sheet-svg-stage" aria-label="Interactive 2D plywood cut diagram"></div>
+
+          <!-- Selected Part Inspector -->
+          <div id="part-inspector" class="part-inspector">
+            <p class="inspector-placeholder">Tap any piece on the plywood sheet above to view exact cut dimensions, joinery notes, and mark it cut.</p>
+          </div>
+        </div>
+
+        <!-- Sheet Utilization Metrics -->
+        <div id="sheet-metrics" class="metrics-strip"></div>
+      </section>
+
+      <!-- TAB 3: SHOPPING LIST -->
+      <section id="panel-shopping" class="tab-panel" role="tabpanel" aria-labelledby="tab-shopping" hidden>
+        <div id="budget-bar" class="budget-bar"></div>
+
+        <div class="toolbar">
+          <div class="chip-group" role="group" aria-label="Filter shopping items">
+            <button class="filter-chip active" type="button" data-shop-filter="all">All Items</button>
+            <button class="filter-chip" type="button" data-shop-filter="remaining">Still Need</button>
+            <button class="filter-chip" type="button" data-shop-filter="done">Bought</button>
+          </div>
+          <div class="search-wrap">
+            <label for="shop-search" class="sr-only">Search shopping list</label>
+            <input id="shop-search" class="search-input" type="search" placeholder="Search lumber, slides, screws…" autocomplete="off">
+          </div>
+        </div>
+
+        <div id="shopping-list-container" class="section-stack"></div>
+        <div id="suppliers-container" class="suppliers-wrap"></div>
+      </section>
+
+      <!-- TAB 4: BUILD INSTRUCTIONS -->
+      <section id="panel-build" class="tab-panel" role="tabpanel" aria-labelledby="tab-build" hidden>
+        <div id="tools-staging-card" class="tools-card"></div>
+
+        <div class="toolbar">
+          <div class="chip-group" role="group" aria-label="Filter build steps">
+            <button class="filter-chip active" type="button" data-step-filter="all">All Steps</button>
+            <button class="filter-chip" type="button" data-step-filter="remaining">Remaining</button>
+            <button class="filter-chip" type="button" data-step-filter="done">Completed</button>
+          </div>
+          <div class="toolbar-right">
+            <button id="expand-all-phases-btn" class="ghost-btn" type="button">Expand All</button>
+            <button id="collapse-done-phases-btn" class="ghost-btn" type="button">Hide Completed</button>
+          </div>
+        </div>
+
+        <div id="build-phases-container" class="section-stack"></div>
+        <div id="operational-notes-container" class="ops-wrap"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Settings / Backup / Sync Modal -->
+  <dialog id="settings-dialog" class="modal-dialog" aria-labelledby="settings-title">
+    <div class="modal-surface">
+      <div class="modal-header">
+        <h2 id="settings-title" class="modal-title">Sync, Backup &amp; Workflow</h2>
+        <button id="close-settings-btn" class="icon-btn" type="button" aria-label="Close settings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-block">
+          <h3 class="modal-block-title">How Repo Updates Act as a Push</h3>
+          <p class="modal-text">Project plans live in <code>projects/*.json</code> in your GitHub repo. Whenever a new Gemini plan or edit is pushed to GitHub Pages, tap <strong>Sync</strong> (or reload) to fetch the latest version. Your local checkoffs, prices paid, and shop notes stay safely stored on this device.</p>
+          <p class="modal-meta mono" id="last-sync-info">Last synced: —</p>
+        </div>
+
+        <div class="modal-block">
+          <h3 class="modal-block-title">Transfer Progress Between Devices</h3>
+          <p class="modal-text">Export your checkoffs, actual costs, and shop notes as JSON to move progress between your phone and iPad.</p>
+          <div class="modal-btn-row">
+            <button id="export-progress-btn" class="primary-btn" type="button">Export Progress JSON</button>
+            <label class="secondary-btn" for="import-progress-input">
+              Import Backup JSON
+              <input id="import-progress-input" type="file" accept="application/json,.json" hidden>
+            </label>
+          </div>
+        </div>
+
+        <div class="modal-block modal-danger-zone">
+          <h3 class="modal-block-title">Reset Current Project Progress</h3>
+          <p class="modal-text">Clears cut checkoffs, shopping checkboxes, actual prices, and step notes for the active project only.</p>
+          <button id="reset-project-btn" class="danger-btn" type="button">Reset This Project's Progress</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="cut-visualizer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
