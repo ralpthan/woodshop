@@ -38,6 +38,8 @@
   let renderViewMode = 'blueprint'; // 'blueprint' | 'photo'
   let explodeFactor = 1.0;
   let showPaperGhosts = true;
+  let asmZoomed = false;
+  let sheetFit = window.innerWidth <= 720;
   let selectedAsmPartId = null;
   let editingPriceId = null;
   let collapsedPhases = new Set();
@@ -585,17 +587,20 @@
                 <input id="explode-range" class="explode-range" type="range" min="0" max="100" value="${Math.round(explodeFactor * 100)}">
                 <button class="ghost-btn" type="button" data-action="set-explode" data-val="100">Exploded</button>
               </div>
-              ${
-                asm.parts.some((pt) => pt.ghost)
-                  ? `<label class="toggle-pill" for="toggle-paper-ghosts">
-                      <input id="toggle-paper-ghosts" type="checkbox"${showPaperGhosts ? ' checked' : ''}>
-                      <span>Paper Ref</span>
-                    </label>`
-                  : ''
-              }
+              <div class="assembly-controls-right">
+                ${
+                  asm.parts.some((pt) => pt.ghost)
+                    ? `<label class="toggle-pill" for="toggle-paper-ghosts">
+                        <input id="toggle-paper-ghosts" type="checkbox"${showPaperGhosts ? ' checked' : ''}>
+                        <span>Paper Ref</span>
+                      </label>`
+                    : ''
+                }
+                <button class="ghost-btn" type="button" data-action="toggle-asm-zoom" aria-pressed="${asmZoomed}">${asmZoomed ? 'Fit Screen' : 'Zoom ↔'}</button>
+              </div>
             </div>
 
-            <div id="assembly-svg-stage" class="assembly-svg-stage"></div>
+            <div id="assembly-svg-stage" class="assembly-svg-stage${asmZoomed ? ' is-zoomed' : ''}"></div>
 
             <div id="assembly-inspector" class="assembly-inspector">
               ${
@@ -740,6 +745,7 @@
 
     const sheet = getActiveSheet();
     const stage = $('sheet-svg-stage');
+    stage.classList.toggle('is-fit', sheetFit);
 
     if (!sheet) {
       stage.innerHTML = '<div class="empty-state">This project does not include a plywood sheet layout.</div>';
@@ -1504,6 +1510,9 @@
       } else if (action === 'set-explode') {
         explodeFactor = Number(target.dataset.val) / 100;
         renderComponentRenders();
+      } else if (action === 'toggle-asm-zoom') {
+        asmZoomed = !asmZoomed;
+        renderComponentRenders();
       } else if (action === 'open-lightbox') {
         const r = (activeProject.renderings || []).find((item) => item.id === target.dataset.renderId);
         if (r && lightbox) {
@@ -1567,6 +1576,15 @@
       saveState();
       renderSheetTab();
     });
+
+    const sheetFitEl = $('toggle-sheet-fit');
+    if (sheetFitEl) {
+      sheetFitEl.checked = sheetFit;
+      sheetFitEl.addEventListener('change', (e) => {
+        sheetFit = e.target.checked;
+        renderSheetTab();
+      });
+    }
 
     $('slice-filter-bar').addEventListener('click', (e) => {
       const btn = e.target.closest('[data-slice]');

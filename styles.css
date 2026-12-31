@@ -129,6 +129,7 @@ button, input, select, textarea {
 
 button {
   cursor: pointer;
+  touch-action: manipulation;
 }
 
 /* ==========================================================================
@@ -507,7 +508,7 @@ button {
 /* Progress Strip */
 .progress-strip {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   margin-top: 16px;
   padding-top: 16px;
@@ -807,7 +808,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 10px 12px;
   padding: 13px 16px;
   background: var(--surface-inset);
   border-bottom: 1px solid var(--border);
@@ -2065,15 +2067,20 @@ button {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  min-width: 0;
+}
+
+.render-details {
+  min-width: 0;
 }
 
 .assembly-controls {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
-  padding: 8px 12px;
+  padding: 8px 10px;
   background: var(--surface-inset);
   border: 1px solid var(--border);
   border-radius: var(--r-sm);
@@ -2082,9 +2089,9 @@ button {
 .explode-slider-wrap {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  flex: 1;
-  min-width: 190px;
+  gap: 6px;
+  flex: 1 1 210px;
+  min-width: 0;
 }
 
 .explode-slider-wrap label {
@@ -2096,13 +2103,22 @@ button {
 
 .explode-range {
   flex: 1;
+  min-width: 72px;
   accent-color: var(--oak);
   cursor: pointer;
+}
+
+.assembly-controls-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
 }
 
 .assembly-svg-stage {
   width: 100%;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   background: var(--surface-inset);
   border: 1px solid var(--border);
   border-radius: var(--r-md);
@@ -2111,9 +2127,21 @@ button {
 
 .assembly-svg {
   width: 100%;
-  min-width: 480px;
+  min-width: 0;
   height: auto;
   display: block;
+}
+
+.assembly-svg-stage.is-zoomed .assembly-svg {
+  min-width: 600px;
+}
+
+.sheet-svg-stage.is-fit .sheet-svg {
+  min-width: 0;
+}
+
+.sheet-svg-stage {
+  -webkit-overflow-scrolling: touch;
 }
 
 .asm-part, .asm-label {
@@ -2164,17 +2192,82 @@ button {
 
 @media (max-width: 820px) {
   .render-stage {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+    gap: 14px;
   }
 }
 
 @media (max-width: 720px) {
+  .topbar-inner {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .project-picker-wrap {
+    flex: 1;
+    max-width: none;
+  }
+
+  .project-select {
+    width: 100%;
+    font-size: 16px;
+    padding: 7px 28px 7px 10px;
+  }
+
+  .topbar-actions {
+    gap: 4px;
+  }
+
+  .icon-pill-btn {
+    height: 40px;
+    padding: 0 10px;
+  }
+
+  .icon-btn {
+    width: 40px;
+    height: 40px;
+  }
+
   .main-wrap {
     padding: 14px 12px calc(var(--bottom-nav-h) + 28px + env(safe-area-inset-bottom, 0px));
   }
 
   .masthead {
-    padding: 16px;
+    padding: 14px;
+  }
+
+  /* Prevent iOS Safari auto-zoom on focused form controls */
+  .search-input,
+  .scratchpad-input,
+  .step-note-area,
+  .price-input {
+    font-size: 16px;
+  }
+
+  .search-wrap {
+    max-width: none;
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .toolbar-right {
+    width: 100%;
+  }
+
+  .segmented-group {
+    max-width: 100%;
+  }
+
+  .group-header .segmented-group {
+    width: 100%;
+  }
+
+  .group-header .seg-btn {
+    flex: 1;
+    text-align: center;
+    white-space: nowrap;
+    padding: 8px 10px;
   }
 
   .progress-strip {
@@ -2183,6 +2276,96 @@ button {
 
   .progress-tile {
     padding: 8px 9px;
+  }
+
+  .progress-tile-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    margin-bottom: 6px;
+  }
+
+  .progress-label {
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  /* Stack Tier Table cleanly without horizontal clipping */
+  .tier-table thead {
+    display: none;
+  }
+
+  .tier-table,
+  .tier-table tbody,
+  .tier-table tr,
+  .tier-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .tier-table tr {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .tier-table tr:last-child {
+    border-bottom: none;
+  }
+
+  .tier-table td {
+    padding: 2px 0;
+    border-bottom: none;
+  }
+
+  /* Eliminate orphan 3rd card in Shopping budget bar */
+  .budget-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .budget-bar .metric-card:first-child {
+    grid-column: 1 / -1;
+  }
+
+  /* Larger workshop-friendly touch targets */
+  .check-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+  }
+
+  .qty-stepper button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .sheet-jump-btn,
+  .filter-chip,
+  .ghost-btn,
+  .price-pill-btn,
+  .tool-pill {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .step-note-toggle {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    padding: 4px 10px;
+    border-radius: var(--r-pill);
+    border: 1px solid var(--border);
+    background: var(--surface-inset);
+    margin-top: 2px;
+  }
+
+  .sheet-card {
+    padding: 12px;
+  }
+
+  .sheet-svg-stage {
+    padding: 8px;
   }
 
   .tab-nav {
@@ -2210,6 +2393,10 @@ button {
     position: relative;
   }
 
+  .tab-btn span:not(.tab-badge) {
+    white-space: nowrap;
+  }
+
   .tab-badge {
     position: absolute;
     top: 2px;
@@ -2235,6 +2422,7 @@ button {
     flex-direction: row;
     align-items: center;
     justify-content: flex-start;
-    margin-top: 4px;
+    margin-top: 6px;
+    gap: 8px;
   }
 }
