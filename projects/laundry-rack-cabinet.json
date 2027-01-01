@@ -1,23 +1,23 @@
 {
   "id": "laundry-rack-cabinet",
   "title": "9\" Universal Laundry Bay Cabinet",
-  "subtitle": "Toddler-Safe v2.1 Docking Housing · Hinged Overlay Door FP1 + 250 lb Lock-Out Slide + Dual Tethers · Fits Any Machine",
-  "revision": "v2.1",
+  "subtitle": "Zero-Stain UV Maple v2.2 Docking Housing · Hinged Overlay Door FP1 + 250 lb Lock-Out Slide + Dual Tethers",
+  "revision": "v2.2",
   "updatedAt": "2027-01-01",
-  "budgetNote": "1-sheet rift white oak ply + full-overlay soft-close door hinges + 250 lb lock-out slide & dual tethers (~$296 est. total)",
+  "budgetNote": "1-sheet 3/4\" pre-finished UV Maple ply + full-overlay soft-close door hinges + 250 lb slide & dual tethers (~$228 est. total)",
   "renderings": [
     {
       "id": "render-rack-bay",
       "tabLabel": "9\" Universal Bay (Closed)",
-      "title": "Toddler-Safe 9\" Rift-Cut White Oak Docking Bay — Hinged Overlay Door FP1 & 250 lb Lock-Out Slide",
+      "title": "Zero-Stain 9\" Pre-Finished UV Maple Docking Bay — Hinged Overlay Door FP1 & 250 lb Lock-Out Slide",
       "dims": "9\" W × 36\"–37\" Adj. H × 26-1/2\" D · 7-1/2\" open-floor bay · 0\"–8\" dual tethers",
       "image": "assets/laundry-drying-rack/rack-closed-bay.jpg",
-      "description": "Heavy-duty companion freestanding white oak cabinet engineered to garage Project #3 (Toddler-Safe v3.2 Pull-Out Twin Drying Rack, 5-1/4\" × 25-1/4\" folded) cleanly between virtually any washer and dryer. Upgraded in v2.1 so Flush Oak Front FP1 hangs directly on Left Wall H-L via full-overlay 110° concealed cup hinges — opening 90° completely outside the 7-1/2\" bay so Project #3's front outriggers (OUT-F) never collide with the door!",
+      "description": "Heavy-duty companion freestanding cabinet built from 1 sheet of 3/4\" Pre-Finished UV Maple Plywood (matching Project #3 v3.3's zero-tannin Hard Maple tower with a tough factory-cured waterproof UV clear coat inside and out!). Full-overlay Door FP1 hangs directly on Left Wall H-L via 110° concealed cup hinges — opening 90° completely outside the 7-1/2\" bay so Project #3's front outriggers (OUT-F) never collide with the door.",
       "highlights": [
-        "v2.1 Clash-Free Door Fix: FP1 hangs on Left Wall H-L via 2× 110° full-overlay soft-close cup hinges (0.00\" bay intrusion at 90°) — zero interference with Project #3's flip-down OUT-F outriggers!",
-        "Upgraded 250 lb heavy-duty lock-out overhead slide handles 744+ in-lb sideways twist cleanly (replaces light 100 lb flat slides!)",
-        "Dual spaced left & right adjustable steel anti-tip wall tethers (0\"–8\" standoff) eliminate cabinet yaw/twist even when not wedged tightly between machines",
-        "Exact fit for Project #3 v3.2 (5-1/4\" W × 25-1/4\" D true stowed length w/ folded outriggers = +9/16\" clear depth!) from 1 single oak ply sheet"
+        "Zero-stain Pre-Finished UV Maple Plywood (~$92/sheet, saves ~$68 vs. white oak!) comes factory-sealed with waterproof UV clearcoat inside & out",
+        "Clash-Free Door Fix: FP1 hangs on Left Wall H-L via 2× 110° full-overlay soft-close cup hinges (0.00\" bay intrusion at 90°) — zero interference with OUT-F!",
+        "Upgraded 250 lb heavy-duty lock-out overhead slide + dual left/right adjustable steel anti-tip wall tethers (0\"–8\" standoff) stop forward tip & lateral yaw",
+        "Exact fit for Project #3 v3.3 (5-1/4\" W × 25-1/4\" D true stowed length w/ folded outriggers = +9/16\" clear depth!) leaving 8.7 sq ft of spare maple ply"
       ],
       "cutIds": [
         "cut-housing-left",
@@ -40,7 +40,7 @@
     {
       "label": "Open-Floor Clear Bay",
       "value": "7-1/2\" W × 34\" H × 25-3/4\" D",
-      "note": "Fits Project #3 v3.2 (5-1/4\" × 25-1/4\" true folded depth = +9/16\" clear!) · zero threshold"
+      "note": "Fits Project #3 v3.3 (5-1/4\" × 25-1/4\" true folded depth = +9/16\" clear!) · zero threshold"
     },
     {
       "label": "Full-Overlay Door FP1",
@@ -58,9 +58,9 @@
       "note": "Dual left/right spacing on H-CL stops both forward tip-over & lateral cabinet twist!"
     },
     {
-      "label": "Sheet Requirement",
-      "value": "1× 48\" × 96\" · 3/4\" Rift White Oak Ply",
-      "note": "Only 2 rough store crosscuts (35-3/4\" × 48\") · 8.7 sq ft spare oak left over"
+      "label": "Zero-Stain Sheet Stock",
+      "value": "1× 48\" × 96\" · 3/4\" UV Maple Ply",
+      "note": "Factory-sealed UV clearcoat (zero tannins, ~$92/sheet) · only 2 rough store crosscuts"
     }
   ],
   "tierStack": [
@@ -80,7 +80,7 @@
       "tier": "Top-Loaders or Pedestal Sets (30\"–34\" D · 42\"–54\" H)",
       "allocation": "3\"–7\" standoff",
       "elevation": "36.5\"–37.0\" H",
-      "setup": "Freestanding 37\" counter-height oak tower sits safely below top-load lids and beside pedestals, doubling as a detergent shelf!"
+      "setup": "Freestanding 37\" counter-height maple tower sits safely below top-load lids and beside pedestals, doubling as a detergent shelf!"
     },
     {
       "tier": "Under Shared Laundry Countertop (36\"–40\" H)",
@@ -91,12 +91,12 @@
   ],
   "cutAlerts": [
     {
-      "title": "v2.1 Hinge-Verified Upgrade: FP1 Hinges on H-L (Never Blocks OUT-F!)",
-      "body": "Our 3D collision sim caught that bolting FP1 onto W-L blocked Project #3's front flip-down outrigger leg. Hanging FP1 directly on Left Cabinet Side H-L with 2× full-overlay 110° concealed cup hinges keeps the entire 7-1/2\" bay clear at 90° and leaves Project #3 100% symmetrical!"
+      "title": "Zero-Stain Pre-Finished UV Maple Plywood (Saves ~$68 & Zero Interior Finishing!)",
+      "body": "Factory-cured UV Maple Plywood matches Project #3 v3.3's Hard Maple rack cleanly, contains zero tannins, and needs zero face finishing — just iron on 7/8\" pre-finished maple edge banding and seal the bottom cut edges of H-L, H-R & H-BK against floor spills!"
     },
     {
-      "title": "Fits Project #3 v3.2 True Folded Depth (25-1/4\") Inside 25-3/4\" Bay",
-      "body": "Project #3 v3.2 folds to 5-1/4\" W × 25-1/4\" D × 33-1/2\" H (accounting for true 1.95\" OUT-R & 1.75\" OUT-F folded thickness), leaving +1-1/8\" clearance per side and +9/16\" depth clearance behind closed door FP1!"
+      "title": "Hinge-Verified Upgrade: FP1 Hinges on H-L & Fits Project #3 v3.3 (25-1/4\" D)",
+      "body": "Hanging FP1 directly on Left Wall H-L via 2× 110° full-overlay soft-close cup hinges keeps the entire 7-1/2\" bay clear at 90° (zero OUT-F collision!) and leaves +9/16\" depth clearance behind closed Door FP1."
     }
   ],
   "cutList": [
@@ -104,9 +104,9 @@
       "id": "cut-housing-left",
       "code": "H-L",
       "name": "Universal Housing Left Side Panel",
-      "subassembly": "9\" Universal Oak Housing",
+      "subassembly": "9\" Universal Maple Housing",
       "group": "sides",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 34.75,
@@ -114,17 +114,17 @@
       "cutSize": "34-3/4\" H × 26-1/2\" D",
       "finishedSize": "34-3/4\" H × 26-1/2\" D (vertical grain)",
       "slice": 1,
-      "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "sliceTitle": "34-3/4\" × 48\" (Left Side, Overlay Door FP1 & Rear Shear Back)",
       "grain": "horizontal",
-      "notes": "Bottom edge receives 2× threaded leveling glides (0.5\"–1.5\" adjust → 36\"–37\" total height). Edge-band exposed front 34-3/4\" edge."
+      "notes": "Carries 2× 110° full-overlay cup hinges for FP1 + 2× bottom leveling glides. Seal bottom cut edge with 2 coats of waterborne poly/epoxy against washer spills."
     },
     {
       "id": "cut-housing-right",
       "code": "H-R",
       "name": "Universal Housing Right Side Panel",
-      "subassembly": "9\" Universal Oak Housing",
+      "subassembly": "9\" Universal Maple Housing",
       "group": "sides",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 34.75,
@@ -134,15 +134,15 @@
       "slice": 2,
       "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
       "grain": "horizontal",
-      "notes": "Cut identically to H-L with locked ACS stop. Install 2× matching leveling glides in bottom edge."
+      "notes": "Cut identically to H-L with locked ACS stop. Seal bottom cut edge and install 2× matching leveling glides."
     },
     {
       "id": "cut-front-panel",
       "code": "FP1",
-      "name": "Full-Overlay Vertical-Grain White Oak Door",
+      "name": "Full-Overlay Vertical-Grain Maple Door",
       "subassembly": "Hinged Cabinet Door & Pull",
       "group": "fronts",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 34.25,
@@ -150,17 +150,17 @@
       "cutSize": "34-1/4\" H × 8-3/4\" W",
       "finishedSize": "34-1/4\" H × 8-3/4\" W (1/8\" perimeter reveal)",
       "slice": 1,
-      "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "sliceTitle": "34-3/4\" × 48\" (Left Side, Overlay Door FP1 & Rear Shear Back)",
       "grain": "horizontal",
-      "notes": "Hangs directly on Left Housing Side H-L via 2× 110° full-overlay soft-close concealed European cup hinges (35mm bores). Opens 90° straight forward with 0.00\" intrusion into the 7-1/2\" bay — zero obstruction to Project #3 v3.2's OUT-F outriggers!"
+      "notes": "Hangs directly on Left Housing Side H-L via 2× 110° full-overlay soft-close concealed European cup hinges (35mm bores). Opens 90° straight forward with 0.00\" intrusion into the 7-1/2\" bay — zero obstruction to Project #3 v3.3's OUT-F outriggers!"
     },
     {
       "id": "cut-housing-back",
       "code": "H-BK",
       "name": "Housing Full-Height Rear Shear Panel",
-      "subassembly": "9\" Universal Oak Housing",
+      "subassembly": "9\" Universal Maple Housing",
       "group": "sides",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 34.75,
@@ -168,27 +168,27 @@
       "cutSize": "34-3/4\" H × 7-1/2\" W",
       "finishedSize": "34-3/4\" H × 7-1/2\" W",
       "slice": 1,
-      "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
+      "sliceTitle": "34-3/4\" × 48\" (Left Side, Overlay Door FP1 & Rear Shear Back)",
       "grain": "horizontal",
-      "notes": "Mounts flush between H-L & H-R at the rear edge — keeps the entire floor open with zero threshold for Project #3's rolling casters."
+      "notes": "Mounts flush between H-L & H-R at the rear edge — keeps the entire floor open with zero threshold for Project #3's rolling casters. Seal bottom cut edge!"
     },
     {
       "id": "cut-housing-top",
       "code": "H-TOP",
       "name": "Housing Countertop Deck",
-      "subassembly": "9\" Universal Oak Housing",
+      "subassembly": "9\" Universal Maple Housing",
       "group": "decks",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 26.5,
       "h": 9.0,
       "cutSize": "26-1/2\" D × 9\" W",
-      "finishedSize": "26-1/2\" D × 9\" W (finished 3-sided oak edge)",
+      "finishedSize": "26-1/2\" D × 9\" W (finished 3-sided maple edge)",
       "slice": 2,
       "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
       "grain": "horizontal",
-      "notes": "Caps H-L, H-R & H-BK into a sleek freestanding detergent/folding shelf (36\"–37\" adj. H). Edge-band front, left & right edges."
+      "notes": "Caps H-L, H-R & H-BK into a sleek freestanding detergent/folding shelf (36\"–37\" adj. H). Edge-band front, left & right edges with 7/8\" maple veneer tape."
     },
     {
       "id": "cut-track-cleat",
@@ -196,7 +196,7 @@
       "name": "Overhead 250 lb Lock-Out Slide Mounting Cleat",
       "subassembly": "Overhead Quick-Release Guide",
       "group": "header",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 25.5,
@@ -206,15 +206,15 @@
       "slice": 2,
       "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
       "grain": "none",
-      "notes": "Glued & screwed dead-center along underside of H-TOP using 1-1/4\" structural screws every 4\"; mounts the flat 24\" 250 lb lock-out slide cleanly above Project #3."
+      "notes": "Glued & screwed dead-center along underside of H-TOP using 1-1/4\" structural screws every 4\" (lightly scuff UV finish where glue meets); mounts the flat 24\" 250 lb lock-out slide cleanly above Project #3."
     },
     {
       "id": "cut-wall-cleat",
       "code": "H-CL",
       "name": "Rear Dual Wall-Tether Anchor Cleat",
-      "subassembly": "9\" Universal Oak Housing",
+      "subassembly": "9\" Universal Maple Housing",
       "group": "header",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 1,
       "w": 7.5,
@@ -230,9 +230,9 @@
       "id": "cut-guide-strips",
       "code": "G1–2",
       "name": "Floor-Level Bay Alignment Rub Strips (L & R)",
-      "subassembly": "9\" Universal Oak Housing",
+      "subassembly": "9\" Universal Maple Housing",
       "group": "shelves",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "thickness": "3/4\"",
       "qty": 2,
       "w": 24.0,
@@ -247,23 +247,23 @@
   ],
   "sheets": [
     {
-      "id": "sheet-oak-34-laundry",
-      "name": "3/4\" Rift-Cut White Oak Plywood (48\" × 96\")",
-      "material": "3/4\" Rift-Cut White Oak Ply",
+      "id": "sheet-maple-34-laundry",
+      "name": "3/4\" Pre-Finished UV Maple Plywood (48\" × 96\")",
+      "material": "3/4\" Pre-Finished UV Maple Ply",
       "width": 96,
       "height": 48,
       "kerf": 0.125,
       "factorySkim": 0,
-      "cutOrderSummary": "Make just 2 clean crosscuts at 34-3/4\" and 69-3/4\" (Slices 1 & 2) — all 9 cabinet & flush front parts come from two compact 34-3/4\" × 48\" panels, leaving a huge 26\" × 48\" (8.7 sq ft!) bonus white oak panel!",
+      "cutOrderSummary": "Make just 2 clean crosscuts at 34-3/4\" and 69-3/4\" (Slices 1 & 2) — all 9 cabinet & overlay door parts come from two compact 34-3/4\" × 48\" panels, leaving a huge 26\" × 48\" (8.7 sq ft!) bonus UV maple panel!",
       "roughSubtitle": "Ask the lumber yard for ONLY 2 rough crosscuts at 35-3/4\" & 71-1/2\" (+1\" trim margin on both slices — fits effortlessly in any SUV or trunk!).",
-      "roughNote": "Only 2 simple crosscuts at the yard: Slice 1 = 35-3/4\" × 48\" (+1\" margin), Slice 2 = 35-3/4\" × 48\" (+1\" margin), Leftover Slice 3 ≈ 24-1/2\" × 48\" (bonus oak ply!). Every slice fits flat in an SUV or hatchback.",
+      "roughNote": "Only 2 simple crosscuts at the yard: Slice 1 = 35-3/4\" × 48\" (+1\" margin), Slice 2 = 35-3/4\" × 48\" (+1\" margin), Leftover Slice 3 ≈ 24-1/2\" × 48\" (bonus UV maple ply!). Every slice fits flat in an SUV or hatchback.",
       "slices": [
         {
           "id": 1,
           "x": 0.0,
           "w": 34.75,
           "widthLabel": "34-3/4\"",
-          "instruction": "Rip 26-1/2\" for Left Housing Side (H-L: 34-3/4\" × 26-1/2\"), then rip 8-3/4\" for Flush Oak Front Panel (FP1, trim to 34-1/4\" H), and rip 7-1/2\" for Full-Height Rear Shear Back (H-BK: 34-3/4\" × 7-1/2\")."
+          "instruction": "Rip 26-1/2\" for Left Housing Side (H-L: 34-3/4\" × 26-1/2\"), then rip 8-3/4\" for Full-Overlay Maple Door (FP1, trim to 34-1/4\" H), and rip 7-1/2\" for Full-Height Rear Shear Back (H-BK: 34-3/4\" × 7-1/2\")."
         },
         {
           "id": 2,
@@ -277,12 +277,12 @@
           "x": 70.0,
           "w": 26.0,
           "widthLabel": "~26\" Spare",
-          "instruction": "Massive 26\" × 48\" (8.7 sq ft) clean rift-cut white oak backup panel — enough for matching laundry shelves or a detergent box!"
+          "instruction": "Massive 26\" × 48\" (8.7 sq ft) clean pre-finished UV maple backup panel — enough for matching laundry shelves or a detergent box!"
         }
       ],
       "roughSlices": [
         {
-          "label": "Rough Slice 1 (L Side + Front)",
+          "label": "Rough Slice 1 (L Side + Door)",
           "width": 35.75,
           "trimMargin": 1.0,
           "roughDim": "35-3/4\" × 48\"",
@@ -300,7 +300,7 @@
           "width": 24.5,
           "trimMargin": 0,
           "roughDim": "~24-1/2\" × 48\"",
-          "finalNote": "Uncut spare oak ply panel"
+          "finalNote": "Uncut spare UV maple ply panel"
         }
       ],
       "placements": [
@@ -324,8 +324,8 @@
           "cutId": "cut-front-panel",
           "instanceIndex": 0,
           "code": "FP1",
-          "name": "Flush Vertical-Grain White Oak Front Panel",
-          "shortName": "Flush Oak Front",
+          "name": "Full-Overlay Vertical-Grain Maple Door",
+          "shortName": "Maple Door",
           "dimLabel": "34-1/4\" × 8-3/4\"",
           "group": "fronts",
           "slice": 1,
@@ -443,7 +443,7 @@
       ],
       "offcuts": [
         {
-          "label": "Spare White Oak Panel",
+          "label": "Spare UV Maple Panel",
           "slice": 3,
           "x": 70.0,
           "y": 0.0,
@@ -457,11 +457,11 @@
     {
       "id": "shop-cab-ply-34",
       "category": "Sheet Goods & Edging",
-      "name": "3/4\" Rift-Cut White Oak Plywood (4' × 8') + 7/8\" Oak Veneer Tape",
-      "qty": "1 sheet + 1 roll (25 ft) tape",
-      "spec": "Veneer core · straight grain",
-      "estCost": 160,
-      "notes": "Yields all 9 cabinet + flush front parts with 8.7 sq ft of clean white oak ply left over!"
+      "name": "3/4\" Pre-Finished UV Maple Plywood (4' × 8') + 7/8\" Maple Veneer Tape",
+      "qty": "1 sheet + 1 roll (25 ft) pre-finished maple tape",
+      "spec": "Veneer core · factory UV clearcoat 2-sides · zero tannins",
+      "estCost": 92,
+      "notes": "Saves ~$68 vs. white oak ply, matches Project #3 v3.3 Hard Maple seamlessly, needs zero face finishing, and leaves 8.7 sq ft of spare UV maple ply!"
     },
     {
       "id": "shop-cab-top-slide",
@@ -488,16 +488,16 @@
       "qty": "1 pair 35mm full-overlay hinges + 1 pull (4\"–6\") + 1\" UHMW tape",
       "spec": "Frameless full-overlay concealed hinges for 3/4\" H-L wall + low-friction bay tape",
       "estCost": 32,
-      "notes": "Hinges hang FP1 directly on H-L (0.00\" bay intrusion at 90° so Project #3 v3.2 rolls straight out!); UHMW tape lines alignment strips G1/G2."
+      "notes": "Hinges hang FP1 directly on H-L (0.00\" bay intrusion at 90° so Project #3 v3.3 rolls straight out!); UHMW tape lines alignment strips G1/G2."
     },
     {
       "id": "shop-cab-finish",
       "category": "Fasteners & Finishing",
-      "name": "1-1/4\" Structural/Pocket Screws, Wood Glue & Matte Waterborne Poly",
-      "qty": "Fasteners + glue + finish (shared w/ Project #3)",
-      "spec": "Matches Project #3 white oak matte tone (+ bottom-edge floor moisture seal)",
+      "name": "1-1/4\" Structural/Pocket Screws, Wood Glue & Bottom-Edge Waterborne Poly",
+      "qty": "Fasteners + glue + edge sealer (shared w/ Project #3)",
+      "spec": "Seal exposed bottom cut edges against washer floor spills (faces are pre-finished!)",
       "estCost": 18,
-      "notes": "Seal bottom cut edges of H-L, H-R & H-BK with 2 extra coats (or epoxy) so minor washer floor spills never wick up into the plywood."
+      "notes": "UV Maple faces need zero finishing; just brush 2 coats of waterborne poly (or epoxy) along bottom cut edges of H-L, H-R & H-BK."
     }
   ],
   "transportChecklist": [
@@ -516,7 +516,7 @@
     {
       "id": "tr-cab-blanket",
       "title": "Pack moving blanket & tie-down straps",
-      "detail": "Stack slices good oak face-to-face to protect thin veneer on the drive home, then acclimate flat indoors 24–48 hrs.",
+      "detail": "Place soft cloth between pre-finished UV faces to avoid scratches on the drive home, then acclimate flat indoors 24–48 hrs.",
       "tag": "Protection"
     }
   ],
@@ -524,7 +524,7 @@
     {
       "title": "Super Easy 2-Cut Sheet Breakdown",
       "badge": "Max 35-3/4\" × 48\"",
-      "body": "Two simple panel-saw crosscuts at 35-3/4\" and 71-1/2\" turn the 4'×8' oak sheet into two compact 35-3/4\" × 48\" slices plus a huge 24-1/2\" × 48\" bonus sheet — fits flat in virtually any SUV or hatchback."
+      "body": "Two simple panel-saw crosscuts at 35-3/4\" and 71-1/2\" turn the 4'×8' UV maple sheet into two compact 35-3/4\" × 48\" slices plus a huge 24-1/2\" × 48\" bonus sheet — fits flat in virtually any SUV or hatchback."
     }
   ],
   "suppliers": [
@@ -533,21 +533,21 @@
       "rating": "4.7 ★",
       "location": "Kennesaw, GA",
       "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8–11:30 AM (Closed Sun)",
-      "notes": "Stocks 3/4\" rift-cut white oak plywood and pre-glued oak edge banding."
+      "notes": "Stocks 3/4\" Pre-Finished UV Maple plywood (2-sided clear) and pre-finished 7/8\" maple edge banding."
     },
     {
       "name": "Georgia Hardwoods",
       "rating": "4.5 ★",
       "location": "Buford, GA",
       "hours": "Mon–Fri 8 AM–5 PM · Sat 8:30 AM–1 PM (Closed Sun)",
-      "notes": "Veneer-core white oak plywood sheets."
+      "notes": "Veneer-core pre-finished UV Maple and natural maple plywood sheets."
     },
     {
       "name": "Suwanee Lumber Co Inc",
       "rating": "4.4 ★",
       "location": "Suwanee, GA",
       "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8 AM–1 PM (Closed Sun)",
-      "notes": "Call ahead to confirm rift-cut sheet availability."
+      "notes": "Call ahead to confirm 2-sided UV Maple plywood availability."
     }
   ],
   "tools": [
@@ -555,14 +555,14 @@
     { "id": "tool-cab-pocket", "name": "Pocket-Hole Jig (3/4\" setting)" },
     { "id": "tool-cab-forstner35", "name": "35mm Forstner Bit (Concealed Door Hinges)" },
     { "id": "tool-cab-drill", "name": "Drill / Driver + Countersink" },
-    { "id": "tool-cab-iron", "name": "Household Iron (Oak Veneer Tape)" },
+    { "id": "tool-cab-iron", "name": "Household Iron (Maple Veneer Tape)" },
     { "id": "tool-cab-stud", "name": "Stud Finder + 4' Level" }
   ],
   "phases": [
     {
       "id": "phase-cb1",
       "title": "Gap Check & 2-Slice Kreg ACS Breakdown",
-      "summary": "Verify >= 9-1/2\" gap, cut all 9 oak ply parts cleanly, and edge-band exposed fronts",
+      "summary": "Verify >= 9-1/2\" gap, cut all 9 UV maple ply parts cleanly, and iron on maple edge banding",
       "steps": [
         {
           "id": "step-cb1-gap",
@@ -572,8 +572,8 @@
         },
         {
           "id": "step-cb1-cuts",
-          "title": "Break Down Slices 1 & 2 (9 Parts) & Apply Oak Edge Banding",
-          "body": "Trim Slices 1 & 2 to 34-3/4\" width on Kreg ACS. Cut H-L & H-R identically (34-3/4\" × 26-1/2\"), Full-Overlay Oak Door FP1 (34-1/4\" × 8-3/4\"), Rear Shear Back H-BK (34-3/4\" × 7-1/2\"), Countertop H-TOP (26-1/2\" × 9\"), Track Cleat H-TRK (25-1/2\" × 4\"), Wall Tether Cleat H-CL (7-1/2\" × 4\"), and Bay Guides G1/G2 (2× 24\" × 1-1/2\"). Iron on 7/8\" white oak veneer banding along exposed edges and all 4 edges of FP1.",
+          "title": "Break Down Slices 1 & 2 (9 Parts) & Apply Maple Edge Banding",
+          "body": "Trim Slices 1 & 2 to 34-3/4\" width on Kreg ACS (score shallow pass on UV maple face for splinter-free edges!). Cut H-L & H-R identically (34-3/4\" × 26-1/2\"), Full-Overlay Maple Door FP1 (34-1/4\" × 8-3/4\"), Rear Shear Back H-BK (34-3/4\" × 7-1/2\"), Countertop H-TOP (26-1/2\" × 9\"), Track Cleat H-TRK (25-1/2\" × 4\"), Wall Tether Cleat H-CL (7-1/2\" × 4\"), and Bay Guides G1/G2 (2× 24\" × 1-1/2\"). Iron on 7/8\" pre-finished maple veneer banding along exposed edges and all 4 edges of FP1.",
           "measurements": ["H-L & H-R: 34-3/4\" × 26-1/2\"", "Interior clear width = 7-1/2\" exact"]
         }
       ]
@@ -586,42 +586,42 @@
         {
           "id": "step-cb2-glides",
           "title": "Seal Bottom Edges & Install 4× Threaded Leveling Glides in H-L & H-R",
-          "body": "Seal the bottom cut edges of H-L, H-R & H-BK with 2 coats of epoxy or spar/waterborne poly so minor washer spills never wick into the plywood. Drill centered bores into the bottom edges of H-L and H-R (3\" from front & back), seat threaded inserts/T-nuts, and thread in 4× heavy-duty leveling glides (set initially to 1/2\" lift = 36.0\" total cabinet height).",
+          "body": "Seal the bottom cut edges of H-L, H-R & H-BK with 2 coats of waterborne poly or epoxy so minor washer spills never wick into the plywood core. Drill centered bores into the bottom edges of H-L and H-R (3\" from front & back), seat threaded inserts/T-nuts, and thread in 4× heavy-duty leveling glides (set initially to 1/2\" lift = 36.0\" total cabinet height).",
           "measurements": ["36.0\"–37.0\" adjustable height", "Sealed bottom ply edges"]
         },
         {
           "id": "step-cb2-box",
           "title": "Assemble Housing Box, Track Cleat H-TRK, 250 lb Slide & Guides",
-          "body": "Glue & screw H-BK flush between H-L & H-R at the rear edge (keeping floor 100% open!). Mount Wall Tether Cleat H-CL inside top-rear, cap with Countertop H-TOP (or skip H-TOP under a shared counter), and glue/screw Track Cleat H-TRK dead-center underneath H-TOP with screws every 4\". Bolt the 24\" 250 lb lock-out slide flat onto H-TRK using #10 structural screws, fasten Guide Strips G1/G2 inside bottom edges, apply slick UHMW tape, and finish all visible oak to match Project #3!",
+          "body": "Lightly scuff the factory UV coat along glue lines (or rely on tight structural/pocket screws every 4\"), then assemble H-BK flush between H-L & H-R at the rear edge (keeping floor 100% open!). Mount Wall Tether Cleat H-CL inside top-rear, cap with Countertop H-TOP (or skip H-TOP under a shared counter), and fasten Track Cleat H-TRK dead-center underneath H-TOP. Bolt the 24\" 250 lb lock-out slide flat onto H-TRK using #10 structural screws, fasten Guide Strips G1/G2 inside bottom edges, and apply slick UHMW tape — zero face finishing needed!",
           "measurements": ["Exact 7-1/2\" clear width front & back", "250 lb lock-out slide resists sideways torque"]
         }
       ]
     },
     {
       "id": "phase-cb3",
-      "title": "Dual Wall Tethers, Hinged Door FP1 & Docking Project #3 v3.2",
-      "summary": "Level cabinet between any machines, clip dual steel tethers, hang FP1 on H-L & pin Project #3 v3.2",
+      "title": "Dual Wall Tethers, Hinged Door FP1 & Docking Project #3 v3.3",
+      "summary": "Level cabinet between any machines, clip dual steel tethers, hang FP1 on H-L & pin Project #3 v3.3",
       "steps": [
         {
           "id": "step-cb3-place",
           "title": "Slide Into Gap, Dial Leveling Glides & Clip Dual Rear Wall Tethers",
-          "body": "Position the 9\" oak cabinet between your washer & dryer (flush with shallow 27\" fronts OR pulled forward up to 8\" flush with deep 34\" fronts!), level dead plumb with the 4 glides, and bolt TWO spaced adjustable steel anti-tip tethers between left & right ends of H-CL and rear wall framing/studs.",
+          "body": "Position the 9\" maple cabinet between your washer & dryer (flush with shallow 27\" fronts OR pulled forward up to 8\" flush with deep 34\" fronts!), level dead plumb with the 4 glides, and bolt TWO spaced adjustable steel anti-tip tethers between left & right ends of H-CL and rear wall framing/studs.",
           "measurements": ["Dual tethers stop BOTH forward tip & lateral yaw", "Works at 0\"–8\" wall standoff"],
           "warning": "Always clip both rear anti-tip steel tethers snug before docking and unfurling Project #3."
         },
         {
           "id": "step-cb3-dock",
           "title": "Hang Full-Overlay Door FP1 on H-L & Pin Spine SP1 to 250 lb Overhead Slide",
-          "body": "Bore two 35mm hinge cups on the left back edge of Door FP1 (3-1/2\" from top & bottom) and hang FP1 onto Left Housing Wall H-L using 2× 110° full-overlay soft-close concealed hinges (verify 0.00\" intrusion into the 7-1/2\" bay even when stopped at 90° beside a protruding washer!). Attach the brushed aluminum pull, roll Project #3 v3.2 (25-1/4\" stowed length = +9/16\" clear depth!) straight inside, and drop the 1/4\" stainless quick-release clevis pin linking the 250 lb ceiling slide to Rear Spine SP1!",
+          "body": "Bore two 35mm hinge cups on the left back edge of Door FP1 (3-1/2\" from top & bottom) and hang FP1 onto Left Housing Wall H-L using 2× 110° full-overlay soft-close concealed hinges (verify 0.00\" intrusion into the 7-1/2\" bay even when stopped at 90° beside a protruding washer!). Attach the brushed aluminum pull, roll Project #3 v3.3 (25-1/4\" stowed length = +9/16\" clear depth!) straight inside, and drop the 1/4\" stainless quick-release clevis pin linking the 250 lb ceiling slide to Rear Spine SP1!",
           "measurements": ["0.00\" bay intrusion when door opens 90°", "+9/16\" depth clearance behind closed FP1"]
         }
       ]
     }
   ],
   "operationalNotes": [
-    "Built for toddler-safe daily use and multi-machine longevity: dual rear steel tethers + a 250 lb lock-out overhead slide stop both forward tip and sideways cabinet twist.",
-    "Because FP1 hangs on Left Wall H-L via full-overlay concealed hinges, Project #3 v3.2 rolls straight out completely unobstructed — zero collision with flip-down OUT-F outriggers or barrel lock-bolts!",
-    "Always deploy Project #3 v3.2's 4 flip-down oak outriggers, 90° spreader lock pin, and 4 total-lock caster brakes whenever loading heavy wet laundry!",
+    "ZERO-STAIN MATCH: Pre-Finished UV Maple Plywood matches Project #3 v3.3's Hard Maple rack with a waterproof factory UV clearcoat and zero wood tannins.",
+    "Because FP1 hangs on Left Wall H-L via full-overlay concealed hinges, Project #3 v3.3 rolls straight out completely unobstructed — zero collision with flip-down OUT-F outriggers or barrel lock-bolts!",
+    "Always deploy Project #3 v3.3's 4 flip-down maple outriggers, 90° spreader lock pin, and 4 total-lock caster brakes whenever loading heavy wet laundry!",
     "Pop the single 1/4\" quick-release clevis pin at the top of Rear Spine SP1 anytime you want to roll Project #3 freely into another room."
   ]
 }

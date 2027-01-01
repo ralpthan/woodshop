@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "updatedAt": "2027-01-01",
   "projects": [
     {
@@ -20,14 +20,14 @@
       "id": "laundry-drying-rack",
       "title": "Pull-Out Twin Drying Rack",
       "file": "laundry-drying-rack.json",
-      "revision": "v3.2",
+      "revision": "v3.3",
       "updatedAt": "2027-01-01"
     },
     {
       "id": "laundry-rack-cabinet",
       "title": "9\" Universal Laundry Bay Cabinet",
       "file": "laundry-rack-cabinet.json",
-      "revision": "v2.1",
+      "revision": "v2.2",
       "updatedAt": "2027-01-01"
     }
   ]
