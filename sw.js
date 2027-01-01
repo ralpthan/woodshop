@@ -1,13 +1,13 @@
-const SHELL_CACHE = 'woodshop-shell-v16';
-const DATA_CACHE = 'woodshop-data-v9';
+const SHELL_CACHE = 'woodshop-shell-v17';
+const DATA_CACHE = 'woodshop-data-v10';
 
 const SHELL_ASSETS = [
   './',
   './index.html',
-  './styles.css?v=3.2',
-  './app.js?v=3.2',
-  './cut-visualizer.js?v=3.2',
-  './assembly-blueprints.js?v=3.2',
+  './styles.css?v=3.3',
+  './app.js?v=3.3',
+  './cut-visualizer.js?v=3.3',
+  './assembly-blueprints.js?v=3.3',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',

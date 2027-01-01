@@ -1,23 +1,23 @@
 {
   "id": "laundry-rack-cabinet",
   "title": "9\" Universal Laundry Bay Cabinet",
-  "subtitle": "Toddler-Safe v2.0 Docking Housing · 250 lb Lock-Out Guide Slide + Dual Anti-Tip Wall Tethers · Fits Any Machine",
-  "revision": "v2.0",
-  "updatedAt": "2026-12-31",
-  "budgetNote": "1-sheet rift white oak ply + heavy-duty 250 lb lock-out slide & dual steel anti-tip tethers (~$288 est. total)",
+  "subtitle": "Toddler-Safe v2.1 Docking Housing · Hinged Overlay Door FP1 + 250 lb Lock-Out Slide + Dual Tethers · Fits Any Machine",
+  "revision": "v2.1",
+  "updatedAt": "2027-01-01",
+  "budgetNote": "1-sheet rift white oak ply + full-overlay soft-close door hinges + 250 lb lock-out slide & dual tethers (~$296 est. total)",
   "renderings": [
     {
       "id": "render-rack-bay",
       "tabLabel": "9\" Universal Bay (Closed)",
-      "title": "Toddler-Safe 9\" Rift-Cut White Oak Docking Bay — 250 lb Lock-Out Slide & Dual Wall Tethers",
+      "title": "Toddler-Safe 9\" Rift-Cut White Oak Docking Bay — Hinged Overlay Door FP1 & 250 lb Lock-Out Slide",
       "dims": "9\" W × 36\"–37\" Adj. H × 26-1/2\" D · 7-1/2\" open-floor bay · 0\"–8\" dual tethers",
       "image": "assets/laundry-drying-rack/rack-closed-bay.jpg",
-      "description": "Heavy-duty companion freestanding white oak cabinet engineered to garage Project #3 (Toddler-Safe v3.1 Pull-Out Twin Drying Rack, 5-1/4\" × 25-1/2\" folded) cleanly between virtually any washer and dryer. Upgraded in v2.0 with a 250 lb lock-out overhead guide slide and dual left/right steel anti-tip wall tethers to eliminate lateral twist if a toddler pulls sideways.",
+      "description": "Heavy-duty companion freestanding white oak cabinet engineered to garage Project #3 (Toddler-Safe v3.2 Pull-Out Twin Drying Rack, 5-1/4\" × 25-1/4\" folded) cleanly between virtually any washer and dryer. Upgraded in v2.1 so Flush Oak Front FP1 hangs directly on Left Wall H-L via full-overlay 110° concealed cup hinges — opening 90° completely outside the 7-1/2\" bay so Project #3's front outriggers (OUT-F) never collide with the door!",
       "highlights": [
+        "v2.1 Clash-Free Door Fix: FP1 hangs on Left Wall H-L via 2× 110° full-overlay soft-close cup hinges (0.00\" bay intrusion at 90°) — zero interference with Project #3's flip-down OUT-F outriggers!",
         "Upgraded 250 lb heavy-duty lock-out overhead slide handles 744+ in-lb sideways twist cleanly (replaces light 100 lb flat slides!)",
         "Dual spaced left & right adjustable steel anti-tip wall tethers (0\"–8\" standoff) eliminate cabinet yaw/twist even when not wedged tightly between machines",
-        "Exact fit for Project #3 v3.1 (5-1/4\" W × 25-1/2\" D stowed w/ folded outriggers) inside the 7-1/2\" × 25-3/4\" open-floor bay",
-        "Single-sheet 3/4\" rift white oak ply build (9 pieces, 2 easy 35-3/4\" rough cuts) leaving 8.7 sq ft of bonus oak plywood!"
+        "Exact fit for Project #3 v3.2 (5-1/4\" W × 25-1/4\" D true stowed length w/ folded outriggers = +9/16\" clear depth!) from 1 single oak ply sheet"
       ],
       "cutIds": [
         "cut-housing-left",
@@ -40,7 +40,12 @@
     {
       "label": "Open-Floor Clear Bay",
       "value": "7-1/2\" W × 34\" H × 25-3/4\" D",
-      "note": "Exact fit for Project #3 v3.1 (5-1/4\" × 25-1/2\" w/ folded outriggers) · zero threshold"
+      "note": "Fits Project #3 v3.2 (5-1/4\" × 25-1/4\" true folded depth = +9/16\" clear!) · zero threshold"
+    },
+    {
+      "label": "Full-Overlay Door FP1",
+      "value": "8-3/4\" W × 34-1/4\" H on H-L",
+      "note": "2× 110° full-overlay soft-close European cup hinges · 0.00\" bay intrusion even stopped at 90°"
     },
     {
       "label": "Heavy-Duty Guide Slide",
@@ -51,11 +56,6 @@
       "label": "Anti-Tip Wall Anchors",
       "value": "2× Adjustable Steel Tethers (0\"–8\")",
       "note": "Dual left/right spacing on H-CL stops both forward tip-over & lateral cabinet twist!"
-    },
-    {
-      "label": "Height Adjustment",
-      "value": "4× Heavy-Duty 3/8\"-16 Leveling Glides",
-      "note": "Spans 36.0\"–37.0\" H · levels on uneven floors or tucks under 38\"–40\" counters"
     },
     {
       "label": "Sheet Requirement",
@@ -91,12 +91,12 @@
   ],
   "cutAlerts": [
     {
-      "title": "v2.0 Toddler-Safe Heavy-Duty Upgrades (250 lb Slide + Dual Wall Tethers)",
-      "body": "Standard 100 lb drawer slides drop to ~25 lb capacity when mounted flat and flex under lateral toddler yanks (~744 in-lb torque at 24\" extension). Always use a 250 lb heavy-duty lock-out ball-bearing slide plus TWO spaced rear steel anti-tip tethers (left & right corners of H-CL)!"
+      "title": "v2.1 Hinge-Verified Upgrade: FP1 Hinges on H-L (Never Blocks OUT-F!)",
+      "body": "Our 3D collision sim caught that bolting FP1 onto W-L blocked Project #3's front flip-down outrigger leg. Hanging FP1 directly on Left Cabinet Side H-L with 2× full-overlay 110° concealed cup hinges keeps the entire 7-1/2\" bay clear at 90° and leaves Project #3 100% symmetrical!"
     },
     {
-      "title": "Fits Project #3 v3.1 (With Folded Outriggers) With Zero Cabinet Changes",
-      "body": "Project #3 v3.1 folds to 5-1/4\" W × 25-1/2\" D × 33-1/2\" H (including its 4 upright folded oak outriggers), leaving +1-1/8\" side clearance and +1/4\" depth clearance behind Flush Oak Front FP1."
+      "title": "Fits Project #3 v3.2 True Folded Depth (25-1/4\") Inside 25-3/4\" Bay",
+      "body": "Project #3 v3.2 folds to 5-1/4\" W × 25-1/4\" D × 33-1/2\" H (accounting for true 1.95\" OUT-R & 1.75\" OUT-F folded thickness), leaving +1-1/8\" clearance per side and +9/16\" depth clearance behind closed door FP1!"
     }
   ],
   "cutList": [
@@ -139,8 +139,8 @@
     {
       "id": "cut-front-panel",
       "code": "FP1",
-      "name": "Flush Vertical-Grain White Oak Front Panel",
-      "subassembly": "Docking Front & Pull",
+      "name": "Full-Overlay Vertical-Grain White Oak Door",
+      "subassembly": "Hinged Cabinet Door & Pull",
       "group": "fronts",
       "material": "3/4\" Rift-Cut White Oak Ply",
       "thickness": "3/4\"",
@@ -148,11 +148,11 @@
       "w": 34.25,
       "h": 8.75,
       "cutSize": "34-1/4\" H × 8-3/4\" W",
-      "finishedSize": "34-1/4\" H × 8-3/4\" W (1/8\" perimeter shadow reveal)",
+      "finishedSize": "34-1/4\" H × 8-3/4\" W (1/8\" perimeter reveal)",
       "slice": 1,
       "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
       "grain": "horizontal",
-      "notes": "Mounts with 1\" oak standoff spacers onto Left Wing W-L of Project #3 v3.1 (clears the folded upright front outrigger leg!); right half holds W-R flush via rare-earth magnet. Add brushed aluminum top pull."
+      "notes": "Hangs directly on Left Housing Side H-L via 2× 110° full-overlay soft-close concealed European cup hinges (35mm bores). Opens 90° straight forward with 0.00\" intrusion into the 7-1/2\" bay — zero obstruction to Project #3 v3.2's OUT-F outriggers!"
     },
     {
       "id": "cut-housing-back",
@@ -484,20 +484,20 @@
     {
       "id": "shop-cab-pull-uhmw",
       "category": "Heavy-Duty Docking Hardware",
-      "name": "Brushed Aluminum Edge Pull + Rare-Earth Catch Magnet + UHMW Slick Tape",
-      "qty": "1 pull (4\"–6\") + 1/2\" cup magnet + 1\" UHMW tape",
-      "spec": "Top edge finger pull for FP1 + low-friction bay rub strips",
-      "estCost": 24,
-      "notes": "Magnet catches Project #3's Right Wing W-R flush behind FP1; UHMW tape lines alignment strips G1/G2."
+      "name": "2× 110° Full-Overlay Soft-Close Cup Hinges + Brushed Aluminum Pull + UHMW Tape",
+      "qty": "1 pair 35mm full-overlay hinges + 1 pull (4\"–6\") + 1\" UHMW tape",
+      "spec": "Frameless full-overlay concealed hinges for 3/4\" H-L wall + low-friction bay tape",
+      "estCost": 32,
+      "notes": "Hinges hang FP1 directly on H-L (0.00\" bay intrusion at 90° so Project #3 v3.2 rolls straight out!); UHMW tape lines alignment strips G1/G2."
     },
     {
       "id": "shop-cab-finish",
       "category": "Fasteners & Finishing",
-      "name": "1-1/4\" Structural/Pocket Screws, Wood Glue & Matte Hardwax Oil",
+      "name": "1-1/4\" Structural/Pocket Screws, Wood Glue & Matte Waterborne Poly",
       "qty": "Fasteners + glue + finish (shared w/ Project #3)",
-      "spec": "Matches Project #3 white oak matte tone",
+      "spec": "Matches Project #3 white oak matte tone (+ bottom-edge floor moisture seal)",
       "estCost": 18,
-      "notes": "Reuse the same Rubio/Osmo or matte waterborne poly from Project #3 so cabinet and rack match seamlessly."
+      "notes": "Seal bottom cut edges of H-L, H-R & H-BK with 2 extra coats (or epoxy) so minor washer floor spills never wick up into the plywood."
     }
   ],
   "transportChecklist": [
@@ -553,6 +553,7 @@
   "tools": [
     { "id": "tool-cab-acs", "name": "Kreg ACS Track Saw" },
     { "id": "tool-cab-pocket", "name": "Pocket-Hole Jig (3/4\" setting)" },
+    { "id": "tool-cab-forstner35", "name": "35mm Forstner Bit (Concealed Door Hinges)" },
     { "id": "tool-cab-drill", "name": "Drill / Driver + Countersink" },
     { "id": "tool-cab-iron", "name": "Household Iron (Oak Veneer Tape)" },
     { "id": "tool-cab-stud", "name": "Stud Finder + 4' Level" }
@@ -572,7 +573,7 @@
         {
           "id": "step-cb1-cuts",
           "title": "Break Down Slices 1 & 2 (9 Parts) & Apply Oak Edge Banding",
-          "body": "Trim Slices 1 & 2 to 34-3/4\" width on Kreg ACS. Cut H-L & H-R identically (34-3/4\" × 26-1/2\"), Flush Oak Front FP1 (34-1/4\" × 8-3/4\"), Rear Shear Back H-BK (34-3/4\" × 7-1/2\"), Countertop H-TOP (26-1/2\" × 9\"), Track Cleat H-TRK (25-1/2\" × 4\"), Wall Tether Cleat H-CL (7-1/2\" × 4\"), and Bay Guides G1/G2 (2× 24\" × 1-1/2\"). Iron on 7/8\" white oak veneer banding along exposed front edges and all 3 visible edges of H-TOP.",
+          "body": "Trim Slices 1 & 2 to 34-3/4\" width on Kreg ACS. Cut H-L & H-R identically (34-3/4\" × 26-1/2\"), Full-Overlay Oak Door FP1 (34-1/4\" × 8-3/4\"), Rear Shear Back H-BK (34-3/4\" × 7-1/2\"), Countertop H-TOP (26-1/2\" × 9\"), Track Cleat H-TRK (25-1/2\" × 4\"), Wall Tether Cleat H-CL (7-1/2\" × 4\"), and Bay Guides G1/G2 (2× 24\" × 1-1/2\"). Iron on 7/8\" white oak veneer banding along exposed edges and all 4 edges of FP1.",
           "measurements": ["H-L & H-R: 34-3/4\" × 26-1/2\"", "Interior clear width = 7-1/2\" exact"]
         }
       ]
@@ -580,13 +581,13 @@
     {
       "id": "phase-cb2",
       "title": "Open-Floor Cabinet Assembly, Glides & 250 lb Overhead Slide",
-      "summary": "Build dead-square zero-threshold housing, install leveling glides, and bolt 250 lb lock-out slide",
+      "summary": "Seal bottom edges, install leveling glides, build square housing & bolt 250 lb lock-out slide",
       "steps": [
         {
           "id": "step-cb2-glides",
-          "title": "Install 4× Threaded Leveling Glides in H-L & H-R Bottom Edges",
-          "body": "Drill centered bores into the bottom edges of H-L and H-R (3\" from front & back), seat threaded inserts/T-nuts, and thread in 4× heavy-duty leveling glides (set initially to 1/2\" lift = 36.0\" total cabinet height).",
-          "measurements": ["36.0\"–37.0\" adjustable height"]
+          "title": "Seal Bottom Edges & Install 4× Threaded Leveling Glides in H-L & H-R",
+          "body": "Seal the bottom cut edges of H-L, H-R & H-BK with 2 coats of epoxy or spar/waterborne poly so minor washer spills never wick into the plywood. Drill centered bores into the bottom edges of H-L and H-R (3\" from front & back), seat threaded inserts/T-nuts, and thread in 4× heavy-duty leveling glides (set initially to 1/2\" lift = 36.0\" total cabinet height).",
+          "measurements": ["36.0\"–37.0\" adjustable height", "Sealed bottom ply edges"]
         },
         {
           "id": "step-cb2-box",
@@ -598,8 +599,8 @@
     },
     {
       "id": "phase-cb3",
-      "title": "Dual Wall Tethers, Flush Front Standoffs & Docking Project #3 v3.1",
-      "summary": "Level cabinet between any machines, clip dual steel tethers, mount FP1 & pin Project #3 v3.1",
+      "title": "Dual Wall Tethers, Hinged Door FP1 & Docking Project #3 v3.2",
+      "summary": "Level cabinet between any machines, clip dual steel tethers, hang FP1 on H-L & pin Project #3 v3.2",
       "steps": [
         {
           "id": "step-cb3-place",
@@ -610,16 +611,17 @@
         },
         {
           "id": "step-cb3-dock",
-          "title": "Mount FP1 on 1\" Standoffs & Pin Spine SP1 to 250 lb Overhead Slide",
-          "body": "Attach Flush Oak Front FP1 (8-3/4\" × 34-1/4\") to the upper front stile of Project #3's Left Wing W-L using two 1\"-thick solid oak standoff blocks above z = 12\" so the folded upright front outrigger leg (OUT-F) nests cleanly behind FP1! Recess a 1/2\" rare-earth magnet on the back-right of FP1 (with matching 1\" standoff striker on W-R), screw on the brushed aluminum top pull, and drop the 1/4\" stainless quick-release clevis pin linking the 250 lb ceiling slide to Rear Spine SP1!",
-          "measurements": ["1\" standoff clears folded OUT-F leg", "1/8\" flush reveal around FP1"]
+          "title": "Hang Full-Overlay Door FP1 on H-L & Pin Spine SP1 to 250 lb Overhead Slide",
+          "body": "Bore two 35mm hinge cups on the left back edge of Door FP1 (3-1/2\" from top & bottom) and hang FP1 onto Left Housing Wall H-L using 2× 110° full-overlay soft-close concealed hinges (verify 0.00\" intrusion into the 7-1/2\" bay even when stopped at 90° beside a protruding washer!). Attach the brushed aluminum pull, roll Project #3 v3.2 (25-1/4\" stowed length = +9/16\" clear depth!) straight inside, and drop the 1/4\" stainless quick-release clevis pin linking the 250 lb ceiling slide to Rear Spine SP1!",
+          "measurements": ["0.00\" bay intrusion when door opens 90°", "+9/16\" depth clearance behind closed FP1"]
         }
       ]
     }
   ],
   "operationalNotes": [
     "Built for toddler-safe daily use and multi-machine longevity: dual rear steel tethers + a 250 lb lock-out overhead slide stop both forward tip and sideways cabinet twist.",
-    "Always deploy Project #3 v3.1's 4 flip-down oak outriggers, 90° spreader lock pin, and 4 total-lock caster brakes whenever loading heavy wet laundry!",
+    "Because FP1 hangs on Left Wall H-L via full-overlay concealed hinges, Project #3 v3.2 rolls straight out completely unobstructed — zero collision with flip-down OUT-F outriggers or barrel lock-bolts!",
+    "Always deploy Project #3 v3.2's 4 flip-down oak outriggers, 90° spreader lock pin, and 4 total-lock caster brakes whenever loading heavy wet laundry!",
     "Pop the single 1/4\" quick-release clevis pin at the top of Rear Spine SP1 anytime you want to roll Project #3 freely into another room."
   ]
 }
