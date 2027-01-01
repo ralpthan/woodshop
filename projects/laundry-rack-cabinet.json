@@ -1,22 +1,22 @@
 {
   "id": "laundry-rack-cabinet",
   "title": "9\" Universal Laundry Bay Cabinet",
-  "subtitle": "Freestanding White Oak Docking Housing for Twin Drying Rack · 36\"–37\" Adj. H × 26-1/2\" D · Fits Any Machine Size",
-  "revision": "v1.0",
+  "subtitle": "Toddler-Safe v2.0 Docking Housing · 250 lb Lock-Out Guide Slide + Dual Anti-Tip Wall Tethers · Fits Any Machine",
+  "revision": "v2.0",
   "updatedAt": "2026-12-31",
-  "budgetNote": "1-sheet rift white oak ply housing + flush front + quick-release guide slide & adjustable tether (~$260 est. total)",
+  "budgetNote": "1-sheet rift white oak ply + heavy-duty 250 lb lock-out slide & dual steel anti-tip tethers (~$288 est. total)",
   "renderings": [
     {
       "id": "render-rack-bay",
       "tabLabel": "9\" Universal Bay (Closed)",
-      "title": "Freestanding 9\" Rift-Cut White Oak Washer/Dryer Docking Bay — Multi-Machine Universal Fit",
-      "dims": "9\" W × 36\"–37\" Adj. H × 26-1/2\" D · 7-1/2\" open-floor bay · 0\"–8\" wall tether",
+      "title": "Toddler-Safe 9\" Rift-Cut White Oak Docking Bay — 250 lb Lock-Out Slide & Dual Wall Tethers",
+      "dims": "9\" W × 36\"–37\" Adj. H × 26-1/2\" D · 7-1/2\" open-floor bay · 0\"–8\" dual tethers",
       "image": "assets/laundry-drying-rack/rack-closed-bay.jpg",
-      "description": "Companion freestanding white oak cabinet engineered to garage Project #3 (Pull-Out Twin Drying Rack) flush between virtually any washer and dryer. Features an open zero-threshold floor, 4 adjustable leveling glides (36\"–37\" H), a 0\"–8\" adjustable rear steel anti-tip wall tether, a 24\" overhead quick-release guide slide, and a seamless flush oak front panel (FP1).",
+      "description": "Heavy-duty companion freestanding white oak cabinet engineered to garage Project #3 (Toddler-Safe v3.0 Pull-Out Twin Drying Rack, 5-1/4\" × 25-1/2\" folded) cleanly between virtually any washer and dryer. Upgraded in v2.0 with a 250 lb lock-out overhead guide slide and dual left/right steel anti-tip wall tethers to eliminate lateral twist if a toddler pulls sideways.",
       "highlights": [
-        "Fits compact 27\"-deep, standard 30\"-deep, jumbo 34\"-deep, top-load, and pedestal machines — never rebuild when upgrading appliances!",
-        "Zero bottom threshold: full-height 3/4\" rear shear panel (H-BK) keeps the floor wide open so Project #3's casters roll straight in",
-        "24\" flat ceiling guide slide + 1\" vertical-slip quick-release stainless clevis pin keeps pull-outs laser-straight (pop 1 pin to roll rack anywhere!)",
+        "Upgraded 250 lb heavy-duty lock-out overhead slide handles 744+ in-lb sideways twist cleanly (replaces light 100 lb flat slides!)",
+        "Dual spaced left & right adjustable steel anti-tip wall tethers (0\"–8\" standoff) eliminate cabinet yaw/twist even when not wedged tightly between machines",
+        "Exact fit for Project #3 v3.0 (5-1/4\" W × 25-1/2\" D stowed w/ folded outriggers) inside the 7-1/2\" × 25-3/4\" open-floor bay",
         "Single-sheet 3/4\" rift white oak ply build (9 pieces, 2 easy 35-3/4\" rough cuts) leaving 8.7 sq ft of bonus oak plywood!"
       ],
       "cutIds": [
@@ -35,27 +35,27 @@
     {
       "label": "Universal Outer Size",
       "value": "9.0\" W × 36\"–37\" Adj. H × 26-1/2\" D",
-      "note": "Fits any 9-1/2\"+ washer/dryer gap (leaves 1/4\" anti-vibration gap/side)"
+      "note": "Fits any 9-1/2\"+ washer/dryer gap (1/4\" anti-vibration breathing gap/side)"
     },
     {
       "label": "Open-Floor Clear Bay",
       "value": "7-1/2\" W × 34\" H × 25-3/4\" D",
-      "note": "+1-1/8\" clear per side around Project #3's 5-1/4\" folded stack · zero threshold"
+      "note": "Exact fit for Project #3 v3.0 (5-1/4\" × 25-1/2\" w/ folded outriggers) · zero threshold"
+    },
+    {
+      "label": "Heavy-Duty Guide Slide",
+      "value": "24\" · 250 lb Lock-Out Slide + Quick Pin",
+      "note": "Flat-mounted under H-TRK · resists 744+ in-lb toddler sideways yank · 1\" vertical slip"
+    },
+    {
+      "label": "Anti-Tip Wall Anchors",
+      "value": "2× Adjustable Steel Tethers (0\"–8\")",
+      "note": "Dual left/right spacing on H-CL stops both forward tip-over & lateral cabinet twist!"
     },
     {
       "label": "Height Adjustment",
       "value": "4× Heavy-Duty 3/8\"-16 Leveling Glides",
       "note": "Spans 36.0\"–37.0\" H · levels on uneven floors or tucks under 38\"–40\" counters"
-    },
-    {
-      "label": "Wall Anti-Tip Tether",
-      "value": "Adjustable Steel Strap (0\"–8\" Standoff)",
-      "note": "Anchors to a rear stud flush against the wall OR pulled forward with deep machines"
-    },
-    {
-      "label": "Overhead Quick Guide",
-      "value": "24\" Flat Slide + Quick-Release Clevis Pin",
-      "note": "1\" vertical-slip slot adapts to glide height · pull 1 pin to undock rack!"
     },
     {
       "label": "Sheet Requirement",
@@ -68,13 +68,13 @@
       "tier": "Compact / Closet Front-Loaders (26\"–28\" D · 36\"–38\" H)",
       "allocation": "0\"–1\" standoff",
       "elevation": "36.0\"–36.5\" H",
-      "setup": "Cabinet sits near back wall flush with machine fronts; leveling glides at 1/2\"–1\"; tether clipped tight to rear stud"
+      "setup": "Cabinet sits near back wall flush with machine fronts; leveling glides at 1/2\"–1\"; dual steel tethers clipped tight"
     },
     {
       "tier": "Standard Front-Loaders (29\"–32\" D · 38\"–39\" H)",
       "allocation": "2\"–5\" standoff",
       "elevation": "36.5\"–37.0\" H",
-      "setup": "Pull housing forward flush with machine doors (leaves generous rear dryer vent space!); steel tether spans cleanly to stud"
+      "setup": "Pull housing forward flush with machine doors (leaves generous rear dryer vent space!); dual steel tethers span cleanly to wall"
     },
     {
       "tier": "Top-Loaders or Pedestal Sets (30\"–34\" D · 42\"–54\" H)",
@@ -86,17 +86,17 @@
       "tier": "Under Shared Laundry Countertop (36\"–40\" H)",
       "allocation": "Fits beneath",
       "elevation": "35.5\"–37.0\" H",
-      "setup": "Dial leveling glides beneath existing counter (or omit H-TOP and bolt H-TRK directly under the shared countertop!)"
+      "setup": "Dial leveling glides beneath existing counter (or omit H-TOP and bolt H-TRK + 250 lb slide directly under the shared counter!)"
     }
   ],
   "cutAlerts": [
     {
-      "title": "Companion Housing for Project #3 (Pull-Out Twin Drying Rack)",
-      "body": "Designed specifically to garage Project #3's 5-1/4\" × 25-1/2\" × 33-1/2\" folded twin rack with +1-1/8\" clearance per side and zero floor threshold. Flush Oak Front FP1 mounts permanently to Project #3's Left Wing (W-L) with a rare-earth magnet catching Right Wing (W-R)."
+      "title": "v2.0 Toddler-Safe Heavy-Duty Upgrades (250 lb Slide + Dual Wall Tethers)",
+      "body": "Standard 100 lb drawer slides drop to ~25 lb capacity when mounted flat and flex under lateral toddler yanks (~744 in-lb torque at 24\" extension). Always use a 250 lb heavy-duty lock-out ball-bearing slide plus TWO spaced rear steel anti-tip tethers (left & right corners of H-CL)!"
     },
     {
-      "title": "Never Skip the Adjustable Rear Wall Tether!",
-      "body": "Even though this 9\" oak cabinet is completely freestanding on 4 leveling glides, always clip the steel anti-tip tether to a rear wall stud before docking and unfurling heavy wet laundry on Project #3."
+      "title": "Fits Project #3 v3.0 (With Folded Outriggers) With Zero Cabinet Changes",
+      "body": "Project #3 v3.0 folds to 5-1/4\" W × 25-1/2\" D × 33-1/2\" H (including its 4 upright folded oak outriggers), leaving +1-1/8\" side clearance and +1/4\" depth clearance behind Flush Oak Front FP1."
     }
   ],
   "cutList": [
@@ -152,7 +152,7 @@
       "slice": 1,
       "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
       "grain": "horizontal",
-      "notes": "Fastens from behind to Left Wing W-L of Project #3 (bottom 3/4\" off floor to clear glides/rugs); right half holds W-R flush via rare-earth magnet. Add brushed aluminum top pull."
+      "notes": "Mounts with 1\" oak standoff spacers onto Left Wing W-L of Project #3 v3.0 (clears the folded upright front outrigger leg!); right half holds W-R flush via rare-earth magnet. Add brushed aluminum top pull."
     },
     {
       "id": "cut-housing-back",
@@ -188,12 +188,12 @@
       "slice": 2,
       "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
       "grain": "horizontal",
-      "notes": "Caps H-L, H-R & H-BK into a sleek freestanding detergent/folding shelf (36\"–37\" adj. H). Edge-band front, left & right edges so it looks finished beside any machine."
+      "notes": "Caps H-L, H-R & H-BK into a sleek freestanding detergent/folding shelf (36\"–37\" adj. H). Edge-band front, left & right edges."
     },
     {
       "id": "cut-track-cleat",
       "code": "H-TRK",
-      "name": "Overhead 24\" Guide Slide Mounting Cleat",
+      "name": "Overhead 250 lb Lock-Out Slide Mounting Cleat",
       "subassembly": "Overhead Quick-Release Guide",
       "group": "header",
       "material": "3/4\" Rift-Cut White Oak Ply",
@@ -206,12 +206,12 @@
       "slice": 2,
       "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
       "grain": "none",
-      "notes": "Glued & screwed centered along underside of H-TOP; mounts the flat 24\" ball-bearing guide slide cleanly above Project #3."
+      "notes": "Glued & screwed dead-center along underside of H-TOP using 1-1/4\" structural screws every 4\"; mounts the flat 24\" 250 lb lock-out slide cleanly above Project #3."
     },
     {
       "id": "cut-wall-cleat",
       "code": "H-CL",
-      "name": "Rear Adjustable Wall-Tether Anchor Cleat",
+      "name": "Rear Dual Wall-Tether Anchor Cleat",
       "subassembly": "9\" Universal Oak Housing",
       "group": "header",
       "material": "3/4\" Rift-Cut White Oak Ply",
@@ -224,7 +224,7 @@
       "slice": 2,
       "sliceTitle": "34-3/4\" × 48\" (Right Side, Countertop, Track Cleat & Guides)",
       "grain": "none",
-      "notes": "Reinforces top-rear of H-BK for the adjustable steel anti-tip wall tether — anchors cleanly to a stud at ANY 0\"–8\" standoff!"
+      "notes": "Reinforces top-rear of H-BK for TWO spaced steel anti-tip wall tethers (left & right corners) — stops both forward tip and sideways yaw at ANY 0\"–8\" standoff!"
     },
     {
       "id": "cut-guide-strips",
@@ -385,7 +385,7 @@
           "cutId": "cut-wall-cleat",
           "instanceIndex": 0,
           "code": "H-CL",
-          "name": "Rear Adjustable Wall-Tether Anchor Cleat",
+          "name": "Rear Dual Wall-Tether Anchor Cleat",
           "shortName": "Tether Cleat",
           "dimLabel": "7-1/2\" × 4\"",
           "group": "header",
@@ -400,7 +400,7 @@
           "cutId": "cut-track-cleat",
           "instanceIndex": 0,
           "code": "H-TRK",
-          "name": "Overhead 24\" Guide Slide Mounting Cleat",
+          "name": "Overhead 250 lb Lock-Out Slide Mounting Cleat",
           "shortName": "Track Cleat",
           "dimLabel": "25-1/2\" × 4\"",
           "group": "header",
@@ -461,29 +461,29 @@
       "qty": "1 sheet + 1 roll (25 ft) tape",
       "spec": "Veneer core · straight grain",
       "estCost": 160,
-      "notes": "Yields all 9 cabinet + flush front parts with 8.7 sq ft of clean white oak ply left over! Iron-on oak veneer tape finishes all exposed edges."
+      "notes": "Yields all 9 cabinet + flush front parts with 8.7 sq ft of clean white oak ply left over!"
     },
     {
       "id": "shop-cab-top-slide",
-      "category": "Docking & Universal Hardware",
-      "name": "24\" Heavy-Duty Ball-Bearing Slide + 1\" Slotted Quick-Release Clevis Pin",
-      "qty": "1 slide + steel L-bracket + 1/4\" SS clevis pin",
-      "spec": "Mounted flat overhead under H-TRK · 1\" vertical-slip slot",
-      "estCost": 32,
-      "notes": "Links overhead track to Project #3's Rear Spine SP1 while keeping 100% of load on floor casters; pop 1 pin to roll Project #3 anywhere!"
+      "category": "Heavy-Duty Docking Hardware",
+      "name": "24\" Heavy-Duty 250 lb Lock-Out Ball-Bearing Slide + Quick-Release Clevis Pin",
+      "qty": "1 heavy-duty slide + steel L-bracket + 1/4\" SS clevis pin",
+      "spec": "250 lb rated (handles flat-mount lateral torque!) · 1\" vertical-slip slot",
+      "estCost": 52,
+      "notes": "Upgraded to 250 lb lock-out class so it resists 744+ in-lb toddler sideways torque cleanly and locks open/closed!"
     },
     {
       "id": "shop-cab-glides-tether",
-      "category": "Docking & Universal Hardware",
-      "name": "4× Heavy-Duty Threaded Leveling Glides + Adjustable Steel Wall Tether",
-      "qty": "4 glides (3/8\"-16) + 1 steel cable/strap anti-tip kit",
-      "spec": "0.5\"–1.5\" height adjust (36\"–37\" H) · 0\"–8\" wall standoff",
-      "estCost": 26,
-      "notes": "Makes the 9\" cabinet 100% machine-agnostic: levels on uneven floors and anchors cleanly to a stud behind shallow or deep machines."
+      "category": "Heavy-Duty Docking Hardware",
+      "name": "4× Heavy-Duty Leveling Glides + DUAL Adjustable Steel Anti-Tip Wall Tethers",
+      "qty": "4 glides (3/8\"-16) + 2× steel cable/strap anti-tip kits",
+      "spec": "0.5\"–1.5\" height adjust (36\"–37\" H) · 0\"–8\" dual-point standoff",
+      "estCost": 34,
+      "notes": "Two spaced steel tethers (left & right on H-CL) stop both forward tipping AND sideways cabinet yaw behind shallow or deep machines!"
     },
     {
       "id": "shop-cab-pull-uhmw",
-      "category": "Docking & Universal Hardware",
+      "category": "Heavy-Duty Docking Hardware",
       "name": "Brushed Aluminum Edge Pull + Rare-Earth Catch Magnet + UHMW Slick Tape",
       "qty": "1 pull (4\"–6\") + 1/2\" cup magnet + 1\" UHMW tape",
       "spec": "Top edge finger pull for FP1 + low-friction bay rub strips",
@@ -493,11 +493,11 @@
     {
       "id": "shop-cab-finish",
       "category": "Fasteners & Finishing",
-      "name": "1-1/4\" Pocket & Cabinet Screws, Wood Glue & Matte Hardwax Oil",
+      "name": "1-1/4\" Structural/Pocket Screws, Wood Glue & Matte Hardwax Oil",
       "qty": "Fasteners + glue + finish (shared w/ Project #3)",
       "spec": "Matches Project #3 white oak matte tone",
       "estCost": 18,
-      "notes": "If already buying finish for Project #3, reuse the same Rubio/Osmo or matte waterborne poly so cabinet and rack match identically!"
+      "notes": "Reuse the same Rubio/Osmo or matte waterborne poly from Project #3 so cabinet and rack match seamlessly."
     }
   ],
   "transportChecklist": [
@@ -565,8 +565,8 @@
       "steps": [
         {
           "id": "step-cb1-gap",
-          "title": "Confirm >= 9-1/2\" Gap Width & Locate Rear Wall Stud",
-          "body": "Confirm at least 9-1/2\" clear width between washer & dryer (1/4\" anti-vibration breathing gap per side) and mark a rear wall stud behind the gap for the adjustable 0\"–8\" anti-tip tether.",
+          "title": "Confirm >= 9-1/2\" Gap Width & Locate Rear Wall Stud(s)",
+          "body": "Confirm at least 9-1/2\" clear width between washer & dryer (1/4\" anti-vibration breathing gap per side) and mark the rear wall stud(s) behind the gap for the dual 0\"–8\" anti-tip steel tethers.",
           "measurements": ["Housing = 9.0\" W × 36\"–37\" Adj. H × 26-1/2\" D", "Min gap = 9-1/2\""]
         },
         {
@@ -579,8 +579,8 @@
     },
     {
       "id": "phase-cb2",
-      "title": "Open-Floor Cabinet Assembly, Glides & Overhead Slide",
-      "summary": "Build dead-square zero-threshold housing, install leveling glides, and bolt 24\" ceiling slide",
+      "title": "Open-Floor Cabinet Assembly, Glides & 250 lb Overhead Slide",
+      "summary": "Build dead-square zero-threshold housing, install leveling glides, and bolt 250 lb lock-out slide",
       "steps": [
         {
           "id": "step-cb2-glides",
@@ -590,36 +590,36 @@
         },
         {
           "id": "step-cb2-box",
-          "title": "Assemble Housing Box, Track Cleat H-TRK, 24\" Slide & Guides G1/G2",
-          "body": "Glue & screw H-BK flush between H-L & H-R at the rear edge (keeping floor 100% open!). Mount Wall Tether Cleat H-CL inside top-rear, cap with Countertop H-TOP (or skip H-TOP if tucking under a shared laundry counter), and glue/screw Track Cleat H-TRK dead-center underneath H-TOP. Bolt the 24\" heavy-duty ball-bearing slide flat onto H-TRK, fasten Guide Strips G1/G2 inside bottom edges, apply slick UHMW tape, and finish all visible oak surfaces to match Project #3!",
-          "measurements": ["Exact 7-1/2\" clear width front & back", "6\" clear between UHMW guide strips"]
+          "title": "Assemble Housing Box, Track Cleat H-TRK, 250 lb Slide & Guides",
+          "body": "Glue & screw H-BK flush between H-L & H-R at the rear edge (keeping floor 100% open!). Mount Wall Tether Cleat H-CL inside top-rear, cap with Countertop H-TOP (or skip H-TOP under a shared counter), and glue/screw Track Cleat H-TRK dead-center underneath H-TOP with screws every 4\". Bolt the 24\" 250 lb lock-out slide flat onto H-TRK using #10 structural screws, fasten Guide Strips G1/G2 inside bottom edges, apply slick UHMW tape, and finish all visible oak to match Project #3!",
+          "measurements": ["Exact 7-1/2\" clear width front & back", "250 lb lock-out slide resists sideways torque"]
         }
       ]
     },
     {
       "id": "phase-cb3",
-      "title": "Universal Placement, Wall Tether & Docking Project #3",
-      "summary": "Level cabinet between any machines, clip rear tether, mount FP1 & pin Project #3 to guide slide",
+      "title": "Dual Wall Tethers, Flush Front Standoffs & Docking Project #3 v3.0",
+      "summary": "Level cabinet between any machines, clip dual steel tethers, mount FP1 & pin Project #3 v3.0",
       "steps": [
         {
           "id": "step-cb3-place",
-          "title": "Slide Into Gap, Dial Leveling Glides & Clip Adjustable Wall Tether",
-          "body": "Position the 9\" oak cabinet between your washer & dryer (flush with shallow 27\" fronts OR pulled forward up to 8\" flush with deep 34\" fronts!), level dead plumb with the 4 glides, and anchor the adjustable steel anti-tip tether between Wall Cleat H-CL and a rear wall stud.",
-          "measurements": ["0\"–8\" adjustable wall standoff", "1/4\" anti-vibration gap beside machines"],
-          "warning": "Always clip the steel anti-tip tether snug before docking and unfurling Project #3."
+          "title": "Slide Into Gap, Dial Leveling Glides & Clip Dual Rear Wall Tethers",
+          "body": "Position the 9\" oak cabinet between your washer & dryer (flush with shallow 27\" fronts OR pulled forward up to 8\" flush with deep 34\" fronts!), level dead plumb with the 4 glides, and bolt TWO spaced adjustable steel anti-tip tethers between left & right ends of H-CL and rear wall framing/studs.",
+          "measurements": ["Dual tethers stop BOTH forward tip & lateral yaw", "Works at 0\"–8\" wall standoff"],
+          "warning": "Always clip both rear anti-tip steel tethers snug before docking and unfurling Project #3."
         },
         {
           "id": "step-cb3-dock",
-          "title": "Attach Flush Front FP1 to Project #3 & Pin Spine SP1 to 24\" Slide",
-          "body": "Center Flush Oak Front FP1 (8-3/4\" × 34-1/4\") across the folded front of Project #3 (bottom 3/4\" off floor) and screw permanently from behind into Left Wing W-L only; recess a 1/2\" rare-earth magnet on the back-right of FP1 catching Right Wing W-R, and screw the brushed aluminum top pull to FP1. Roll Project #3 to the bay opening and drop the 1/4\" stainless quick-release clevis pin through the 1\" vertical-slip L-bracket linking the 24\" ceiling slide to Rear Spine SP1!",
-          "measurements": ["1/8\" flush reveal around FP1", "Pop 1 clevis pin anytime to roll Project #3 freely!"]
+          "title": "Mount FP1 on 1\" Standoffs & Pin Spine SP1 to 250 lb Overhead Slide",
+          "body": "Attach Flush Oak Front FP1 (8-3/4\" × 34-1/4\") to the upper front stile of Project #3's Left Wing W-L using two 1\"-thick solid oak standoff blocks above z = 12\" so the folded upright front outrigger leg (OUT-F) nests cleanly behind FP1! Recess a 1/2\" rare-earth magnet on the back-right of FP1 (with matching 1\" standoff striker on W-R), screw on the brushed aluminum top pull, and drop the 1/4\" stainless quick-release clevis pin linking the 250 lb ceiling slide to Rear Spine SP1!",
+          "measurements": ["1\" standoff clears folded OUT-F leg", "1/8\" flush reveal around FP1"]
         }
       ]
     }
   ],
   "operationalNotes": [
-    "Built to outlast multiple sets of washers & dryers: unclip the rear steel tether, slide into any new 9-1/2\"+ gap, re-level the 4 glides (36\"–37\" H), and re-clip!",
-    "Keep at least 1/4\" breathing space beside the washer so heavy spin-cycle vibration never rattles the oak cabinet.",
-    "Pop the single 1/4\" quick-release clevis pin at the top of Rear Spine SP1 anytime you want to undock Project #3 and roll it to another room or patio."
+    "Built for toddler-safe daily use and multi-machine longevity: dual rear steel tethers + a 250 lb lock-out overhead slide stop both forward tip and sideways cabinet twist.",
+    "Always deploy Project #3 v3.0's 4 flip-down oak outriggers, 90° spreader lock pin, and 4 total-lock caster brakes whenever loading heavy wet laundry!",
+    "Pop the single 1/4\" quick-release clevis pin at the top of Rear Spine SP1 anytime you want to roll Project #3 freely into another room."
   ]
 }

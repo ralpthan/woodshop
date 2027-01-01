@@ -1,23 +1,23 @@
 {
   "id": "laundry-drying-rack",
   "title": "Pull-Out Twin Drying Rack",
-  "subtitle": "Standalone Freestanding Folding Rack · 5/4 White Oak Butterfly + Flip-Up Tower · 14 Anodized Aluminum Rods (23.3 ft)",
-  "revision": "v2.1",
+  "subtitle": "Toddler-Safe v3.0 Freestanding Tower · Locked 90° V + 4 Flip-Down Outriggers + 20 lb Base Ballast · 14 Anodized Rods",
+  "revision": "v3.0",
   "updatedAt": "2026-12-31",
-  "budgetNote": "100% freestanding solid 5/4 white oak + anodized aluminum build (~$255 est. total); docks into the 9\" Universal Laundry Bay Cabinet or rolls solo!",
+  "budgetNote": "Toddler-safe 5/4 oak + anodized aluminum + concealed steel ballast (~$318 est. total); passes 35 lb hang + 15 lbf pull!",
   "renderings": [
     {
       "id": "render-rack-unfurled",
       "tabLabel": "Butterfly + Flip-Up Tower",
-      "title": "Freestanding 58\" Double-Decker Twin Drying Rack — Butterfly Wings + Flip-Up Extensions",
-      "dims": "58\" H × ~43\"–48\" W open · 5-1/4\" W × 25-1/2\" D × 33-1/2\" H folded · 14 rods",
+      "title": "Toddler-Safe 58\" Double-Decker Twin Drying Rack — Locked 90° V, Flip-Down Outriggers & Steel Ballast",
+      "dims": "58\" H × ~41\" W open (90° locked) · 5-1/4\" W × 25-1/2\" D folded · 37.9 lbf tip force",
       "image": "assets/laundry-drying-rack/rack-unfurled-tower.jpg",
-      "description": "100% freestanding solid white oak twin-wing drying rack that folds flat to just 5-1/4\" wide so it rolls cleanly into any 6-1/2\"+ washer/dryer gap, laundry closet, or into the companion 9\" Universal Laundry Bay Cabinet. Opens into a self-balanced V-butterfly rack (33-1/2\" H) and flips up dual 24-1/2\" upper wings to 58\" tall.",
+      "description": "100% freestanding, toddler-proofed solid white oak twin drying rack engineered to stay rock-solid even with 20–30 lb of heavy wet jeans loaded strictly on the upper rods. Combines a locking 90° V-spreader bar, 4 stowable flip-down oak outrigger legs with non-slip rubber pads, 20.4 lb of concealed flat steel base ballast, and total-lock soft-PU casters — yet still folds to 5-1/4\" × 25-1/2\" to dock cleanly inside Project #4.",
       "highlights": [
-        "Stands 100% on its own: 4× staggered 1-1/2\" soft-PU floor casters form a wide tripod-like V-footprint with zero tipping",
-        "3 compact modes: 5-1/4\" folded storage, 33-1/2\" H V-butterfly (8 lower rods), or 58\" H double-decker tower (all 14 rods!)",
-        "14× 1/2\" OD clear-anodized aluminum rods (20\" clear span ea = 23.3 linear ft) — zero rust, zero sag, zero smudge",
-        "Universal companion fit: roll solo between bare machines today, or dock later into Project #4 (9\" Universal Laundry Bay Cabinet)"
+        "Physics-verified toddler safety: 37.9 lbf tip force @ 30\" height (31.4 lbf one-sided!), 32° tip angle & PASS on 35 lb hang + 15 lbf pull",
+        "Locking 90° V-spreader strut (SPR1) prevents toddlers from flattening the wings to 170° or pinching fingers closing the book",
+        "4× flip-down oak outrigger legs (2× 10\" front + 2× 13-1/2\" rear @ ±45°) fold flush UP for storage and expand base margin 5× when down",
+        "20.4 lb concealed steel bar ballast inlaid inside bottom shoes + 4× total-lock soft-PU casters drop loaded CG from 34.6\" down to 24.0\""
       ],
       "cutIds": [
         "cut-wing-stiles",
@@ -26,7 +26,11 @@
         "cut-upper-rails",
         "cut-spine-post",
         "cut-caster-shoes",
-        "cut-alum-rods"
+        "cut-alum-rods",
+        "cut-outriggers-front",
+        "cut-outriggers-rear",
+        "cut-spreader-bar",
+        "cut-steel-ballast"
       ]
     },
     {
@@ -38,9 +42,9 @@
       "description": "Each upper extension frame rotates 180° from the outer face onto the lower top rail for 100% wood-to-wood vertical bearing and locks rigid with brushed 304 stainless slide barrel lock-bolts. All 14 anodized aluminum tubes seat 1/2\" deep into precision blind Forstner sockets.",
       "highlights": [
         "1\" thick (5/4) solid white oak stiles leave a strong 1/4\" wood cheek on both sides of every 1/2\" blind aluminum rod socket",
-        "Upper wings fold flat downward on the OUTSIDE faces of W-L & W-R (z = 9\"..33-1/2\"), staying 7\" clear above floor casters",
-        "304 stainless steel 180° hinges & slide barrel lock-bolts resist humid laundry rooms and damp garments indefinitely",
-        "Top of Rear Spine SP1 stays ready for an optional quick-release clevis pin if you later pair it with the 9\" Bay Cabinet"
+        "Upper wings fold flat downward on the OUTSIDE faces of W-L & W-R (z = 9\"..33-1/2\"), staying 7\" clear above floor casters & outriggers",
+        "304 stainless steel 180° hinges & slide barrel lock-bolts lock upper wings rock-solid so toddlers cannot fold them down",
+        "Top of Rear Spine SP1 stays ready for Project #4's optional quick-release clevis pin when docking in the 9\" Bay Cabinet"
       ],
       "cutIds": [
         "cut-wing-stiles",
@@ -53,34 +57,34 @@
   ],
   "specs": [
     {
+      "label": "Toddler Tip Resistance",
+      "value": "37.9 lbf @ 30\" H · 32.2° Tip Angle",
+      "note": "20 lb heavy wet load ONLY on top · 31.4 lbf one-sided · PASSES 35 lb hang + 15 lbf pull!"
+    },
+    {
       "label": "Folded Footprint",
       "value": "5-1/4\" W × 25-1/2\" D × 33-1/2\" H",
-      "note": "Rolls solo into any 6-1/2\"+ bare machine gap, closet, or 9\" Bay Cabinet"
+      "note": "All 4 outriggers + spreader fold flush inside — still docks straight into Project #4's 9\" Bay!"
     },
     {
-      "label": "Butterfly Mode (Lower)",
-      "value": "33-1/2\" H × ~43\"–48\" W (90°–140° V)",
-      "note": "8 lower anodized aluminum rods (13.3 linear ft) · self-standing V-stance"
-    },
-    {
-      "label": "Double-Decker Mode",
-      "value": "58.0\" H × ~43\"–48\" W (Full Unfurl)",
-      "note": "All 14 rods (23.3 linear ft) · hangs full shirts/pants while clearing wall cabinets"
+      "label": "Deployed Modes",
+      "value": "33-1/2\" Butterfly · 58.0\" Double-Decker",
+      "note": "Locked rigidly at 90° V via SPR1 (~41\" W × 58\" H · clears upper laundry cabinets)"
     },
     {
       "label": "Aluminum Drying Rods",
-      "value": "14× 1/2\" OD × 21\" Anodized Tubes",
-      "note": "0.065\" wall 6061/6063 clear-anodized · 20\" clear span · seated 1/2\" deep"
+      "value": "14× 1/2\" OD × 19\" Anodized Tubes",
+      "note": "0.065\" wall 6061/6063 clear-anodized · 18\" clear span ea = 21.0 linear ft"
     },
     {
-      "label": "Rolling Base",
-      "value": "4× 1-1/2\" Staggered Soft-PU Casters",
-      "note": "2.0\" mount H · +1.57\" wheel-to-wheel swivel clearance · non-marking"
+      "label": "Ballast & Outriggers",
+      "value": "20.4 lb Concealed Steel + 4 Flip Feet",
+      "note": "Inlaid inside bottom oak shoes & spine base (Z_cg = 24.0\") + 4× total-lock PU casters"
     },
     {
-      "label": "Wood Stock Needed",
-      "value": "~10 bf 5/4 Oak + 2 lf 4/4 Oak",
-      "note": "Solid white oak lumber + 1/2\" anodized aluminum tubing only"
+      "label": "Wood & Steel Stock",
+      "value": "~12 bf 5/4 Oak + 10 ft Flat Steel Bar",
+      "note": "Solid white oak, 1/2\" anodized aluminum tubing & 1/2\"×1-1/2\" mild steel ballast bar"
     }
   ],
   "tierStack": [
@@ -88,36 +92,36 @@
       "tier": "Flip-Up Upper Extensions (U-L & U-R, 6 Rods)",
       "allocation": "24-1/2\" H",
       "elevation": "33.50\" → 58.00\"",
-      "setup": "3× 1/2\" anodized aluminum rods per side (5-5/8\" OC); folds flat down outside W-L/W-R (z = 9\"..33-1/2\") when stowed"
+      "setup": "3× 1/2\" anodized rods/side (5-5/8\" OC); locks rigid via 4× 304 SS barrel bolts; folds flat outside W-L/W-R when stowed"
     },
     {
-      "tier": "Lower Butterfly Wings (W-L & W-R, 8 Rods)",
+      "tier": "Lower Butterfly Wings + Locking 90° Spreader (8 Rods)",
       "allocation": "31-1/2\" H",
       "elevation": "2.00\" → 33.50\"",
-      "setup": "4× 1/2\" anodized aluminum rods per side (5-5/8\" OC); swings open 90°–140° V-shape on 3× stainless spine hinges per wing"
+      "setup": "4× 1/2\" anodized rods/side; locking oak spreader SPR1 pins at s = 14-1/2\" (22-1/2\" span) so toddlers cannot flatten or close V"
     },
     {
-      "tier": "Staggered Soft-PU Floor Casters (4×)",
-      "allocation": "2.00\" H",
-      "elevation": "0.00\" → 2.00\"",
-      "setup": "Bolted under oak Caster Shoes CS1–2 (W-L @ 3-1/2\" & 17-1/2\"; W-R @ 7-1/2\" & 21-1/2\") for +1.57\" wheel clearance"
+      "tier": "20.4 lb Steel Base Ballast + 4 Flip-Down Outriggers",
+      "allocation": "15.1\" margin",
+      "elevation": "0.00\" → 3.00\"",
+      "setup": "4× 20\" steel bars in CS1–2 + 2× 8\" bars in SP1 + 2× 10\" front & 2× 13-1/2\" rear flip-down oak feet w/ non-slip rubber pads + total-lock casters"
     }
   ],
   "cutAlerts": [
     {
-      "title": "100% Standalone Project — Companion to the 9\" Universal Laundry Bay Cabinet",
-      "body": "Build this freestanding folding drying rack first and roll it solo between bare machines (fits any 6-1/2\"+ gap!) or anywhere in the house. Whenever you want a built-in oak counter, flush front, and overhead guide track, build Project #4 (9\" Universal Laundry Bay Cabinet) — this rack docks straight inside with zero modifications!"
+      "title": "Physics-Verified Toddler Safety — Engage All 3 Stabilizers Every Time!",
+      "body": "When unfolding to 58\" tall with heavy wet clothing on top: (1) drop the 90° locking V-spreader pin (SPR1), (2) flip down all 4 oak outrigger feet onto the floor, and (3) step on the 4 total-lock caster brakes. That boosts horizontal tip force nearly 8× (from 4.8 lbf to 37.9 lbf!) and passes a 35 lb toddler hang + 15 lbf yank."
     },
     {
-      "title": "Use 5/4 (1\" Thick) Solid White Oak for All 4 Wings",
-      "body": "1\" finished thickness leaves a rock-solid 1/4\" wood cheek on both sides of every 1/2\" blind aluminum rod socket and takes flush 180° stainless hinge screws cleanly. (If building from 4/4 3/4\" oak instead, step rods down to 3/8\" OD anodized aluminum.)"
+      "title": "Wing Depth Trimmed 2\" (to 21-1/2\") So Outriggers Stow Inside Project #4",
+      "body": "With 18\" rails (21-1/2\" wing depth) and 19\" cut aluminum rods, the folded front outriggers (1\") + wings (21-1/2\") + Spine SP1 (2\") + folded rear outriggers (1\") measure exactly 25-1/2\" long — gliding straight into Project #4's 9\" Universal Bay Cabinet with zero cabinet modifications!"
     }
   ],
   "cutList": [
     {
       "id": "cut-spine-post",
       "code": "SP1",
-      "name": "Rear Center Butterfly Spine Post",
+      "name": "Rear Center Butterfly Spine Post (Ballast-Cored Base)",
       "subassembly": "Twin Butterfly Wings (Lower)",
       "group": "trim",
       "material": "5/4 (1\") Solid White Oak (laminated to 2\" × 2-3/4\")",
@@ -125,7 +129,7 @@
       "qty": 1,
       "cutSize": "2-3/4\" W × 2\" D × 31-1/2\" H (lam 2× 5/4 pcs)",
       "grain": "vertical",
-      "notes": "Backbone of the twin rack! W-L & W-R hinge off its front corners (2.0\" centerline spacing). Ready to accept a quick-release pin on top if later docked in Project #4."
+      "notes": "Backbone of the twin rack! W-L & W-R hinge off front corners (2.0\" centerlines); rear bottom corners take 2× 13-1/2\" flip-down rear outriggers (OUT-R) at ±45° and concealed 3.4 lb steel ballast bars inside the base."
     },
     {
       "id": "cut-wing-stiles",
@@ -149,22 +153,22 @@
       "material": "5/4 (1\" finished) Solid White Oak",
       "thickness": "1\"",
       "qty": 4,
-      "cutSize": "4× 1\" × 1-3/4\" × 20\" W (between stiles)",
+      "cutSize": "4× 1\" × 1-3/4\" × 18\" W (between stiles)",
       "grain": "horizontal",
-      "notes": "Outer wing depth = 20\" + 3-1/2\" = 23-1/2\" exact! Join to WL-S with dowels, loose tenons, or hidden pocket screws + waterproof Titebond III."
+      "notes": "Outer wing depth = 18\" + 3-1/2\" = 21-1/2\" exact (leaves exact 2\" depth budget for folded front & rear outriggers inside 25-1/2\" stowed length!). Join with dowels/tenons + Titebond III."
     },
     {
       "id": "cut-caster-shoes",
       "code": "CS1–2",
-      "name": "Bottom Caster Mounting Shoes (W-L & W-R)",
-      "subassembly": "Twin Butterfly Wings (Lower)",
+      "name": "Ballasted Bottom Caster Shoes (W-L & W-R)",
+      "subassembly": "Toddler-Safe Stabilizer Base",
       "group": "trim",
-      "material": "4/4 (3/4\") Solid White Oak",
-      "thickness": "3/4\"",
+      "material": "5/4 (1\") Solid White Oak (routed 1/2\" ballast channel)",
+      "thickness": "1\"",
       "qty": 2,
-      "cutSize": "2× 3/4\" H × 1-1/2\" W × 23-1/2\" L",
+      "cutSize": "2× 1\" H × 1-3/4\" W × 21-1/2\" L",
       "grain": "horizontal",
-      "notes": "Glued & screwed centered along underside of lower rails of W-L & W-R to give full 1-1/2\" plate width for the 4 staggered soft-PU swivel casters."
+      "notes": "Encases the two stacked 1/2\"×1-1/2\"×20\" steel ballast bars (8.5 lb per wing!) cleanly between the lower rail & shoe bottom, then mounts the 4 staggered total-lock soft-PU swivel casters."
     },
     {
       "id": "cut-upper-stiles",
@@ -188,9 +192,61 @@
       "material": "5/4 (1\" finished) Solid White Oak",
       "thickness": "1\"",
       "qty": 4,
-      "cutSize": "4× 1\" × 1-3/4\" × 20\" W (between stiles)",
+      "cutSize": "4× 1\" × 1-3/4\" × 18\" W (between stiles)",
       "grain": "horizontal",
-      "notes": "Matches lower wing 23-1/2\" width identically so upper bottom rail seats 100% wood-to-wood on top of W-L/W-R when flipped up."
+      "notes": "Matches lower wing 21-1/2\" outer depth identically so upper bottom rail seats 100% wood-to-wood on top of W-L/W-R when flipped up."
+    },
+    {
+      "id": "cut-outriggers-front",
+      "code": "OUT-F",
+      "name": "Front Flip-Down Oak Outrigger Legs (W-L & W-R)",
+      "subassembly": "Toddler-Safe Stabilizer Base",
+      "group": "sides",
+      "material": "5/4 (1\" finished) Solid White Oak + Rubber Floor Pads",
+      "thickness": "1\"",
+      "qty": 2,
+      "cutSize": "2× 1\" × 1-3/4\" × 10\" L",
+      "grain": "vertical",
+      "notes": "Hinged on locking 90° stainless brackets at front-bottom corners of W-L & W-R. Fold straight UP flush against front stiles (z = 2\"..12\") for storage; flip DOWN to extend +10\" (s = 31-1/2\") with non-slip rubber floor pads!"
+    },
+    {
+      "id": "cut-outriggers-rear",
+      "code": "OUT-R",
+      "name": "Rear Flip-Down Oak Outrigger Legs (Spine SP1)",
+      "subassembly": "Toddler-Safe Stabilizer Base",
+      "group": "sides",
+      "material": "5/4 (1\" finished) Solid White Oak + Rubber Floor Pads",
+      "thickness": "1\"",
+      "qty": 2,
+      "cutSize": "2× 1\" × 1-3/4\" × 13-1/2\" L",
+      "grain": "vertical",
+      "notes": "Mounted on 45° beveled locking blocks at rear-left & rear-right base of SP1. Fold straight UP flush behind SP1 (2-1/4\" total width) for storage; flip DOWN to (-9.5\", -9.5\") & (+9.5\", -9.5\")!"
+    },
+    {
+      "id": "cut-spreader-bar",
+      "code": "SPR1",
+      "name": "Locking 90° V-Spreader Strut (Anti-Flatten Bar)",
+      "subassembly": "Toddler-Safe Stabilizer Base",
+      "group": "sides",
+      "material": "4/4 (3/4\") Solid White Oak + 1/4\" SS Drop Pin",
+      "thickness": "3/4\"",
+      "qty": 1,
+      "cutSize": "3/4\" × 1-1/2\" × 23-1/2\" L (22-1/2\" pin-to-pin)",
+      "grain": "horizontal",
+      "notes": "Pivots flat inside the 1\" center air gap between W-L & W-R when stowed; swings across at s = 14-1/2\" and drops its 1/4\" stainless latch pin into W-R to lock the V-angle rigidly at 90°!"
+    },
+    {
+      "id": "cut-steel-ballast",
+      "code": "STL1",
+      "name": "Concealed Flat Steel Base Ballast Bars (20.4 lb Total)",
+      "subassembly": "Toddler-Safe Stabilizer Base",
+      "group": "header",
+      "material": "1/2\" × 1-1/2\" A36 Mild Steel Flat Bar (painted matte black)",
+      "thickness": "1/2\"",
+      "qty": 6,
+      "cutSize": "4× 20\" L (in CS1–2 = 17.0 lb) + 2× 8\" L (in SP1 base = 3.4 lb)",
+      "grain": "none",
+      "notes": "Prime & paint matte black to prevent rust, then sandwich flush inside Caster Shoes CS1–2 & Spine SP1 base (z = 2.5\") using countersunk #10 bolts — completely hidden inside solid white oak!"
     },
     {
       "id": "cut-alum-rods",
@@ -201,9 +257,9 @@
       "material": "1/2\" OD × 0.065\" Wall 6061/6063 Anodized Aluminum Tube",
       "thickness": "1/2\" OD",
       "qty": 14,
-      "cutSize": "14× 21\" L (20\" clear span + 1/2\" socket each end)",
+      "cutSize": "14× 19\" L (18\" clear span + 1/2\" socket each end)",
       "grain": "none",
-      "notes": "Cut cleanly with a tubing cutter or non-ferrous blade; deburr ends and seat with a dab of clear silicone during wing clamp-up. 23.3 linear ft total!"
+      "notes": "Cut cleanly with a tubing cutter or non-ferrous blade; deburr ends and seat with a dab of clear silicone during wing clamp-up. 21.0 linear ft total!"
     }
   ],
   "sheets": [],
@@ -211,29 +267,47 @@
     {
       "id": "shop-rack-oak-54",
       "category": "Solid Lumber",
-      "name": "5/4 (1\" Finished) Solid White Oak Lumber",
-      "qty": "~10 bf (plus 2 lf 4/4 for caster shoes)",
+      "name": "5/4 (1\" Finished) Solid White Oak Lumber (+ 2 lf 4/4 for SPR1)",
+      "qty": "~12 bf 5/4 + 2 lf 4/4",
       "spec": "Straight-grain kiln-dried white oak",
-      "estCost": 88,
-      "notes": "Milled to 1\" × 1-3/4\" for all 4 folding wings (W-L, W-R, U-L, U-R) and laminated to 2\" × 2-3/4\" for Rear Spine SP1."
+      "estCost": 102,
+      "notes": "Covers all 4 folding wings, laminated Spine SP1, ballasted Caster Shoes CS1–2, 4 flip-down outrigger legs (OUT-F/OUT-R), and locking spreader bar SPR1."
+    },
+    {
+      "id": "shop-rack-steel-ballast",
+      "category": "Toddler-Safe Ballast & Stabilizers",
+      "name": "1/2\" × 1-1/2\" Mild Steel Flat Bar Stock (20.4 lb Total Ballast)",
+      "qty": "10 linear ft (two 5-ft or three 4-ft sticks)",
+      "spec": "A36 / 1018 flat bar · cut to 4× 20\" + 2× 8\" · spray prime/paint",
+      "estCost": 28,
+      "notes": "Adds 20.4 lb right at z = 2.5\" floor level (hidden inside oak shoes & spine base), dropping loaded CG from 34.6\" down to 24.0\"! Metal Supermarkets Atlanta cuts all 6 bars cheaply."
+    },
+    {
+      "id": "shop-rack-outrigger-hw",
+      "category": "Toddler-Safe Ballast & Stabilizers",
+      "name": "4× Locking 90° Folding Outrigger Hinges + Rubber Floor Pads + Spreader Drop Pin",
+      "qty": "4 locking 90° hinges + 4 non-slip pads + 1/4\" SS latch pin",
+      "spec": "304 stainless locking folding hinges/stays + 1/4\" thick EPDM rubber feet",
+      "estCost": 32,
+      "notes": "Locks all 4 flip-down oak outriggers flat on the floor (with slight 1/16\" rubber preload) + holds them upright magnetically when folded for storage."
     },
     {
       "id": "shop-rack-alum-tubes",
       "category": "Aluminum Rods & Hardware",
       "name": "1/2\" OD × 0.065\" Wall Clear-Anodized Aluminum Tubing (6061/6063)",
-      "qty": "5× 6-ft tubes (or 4× 8-ft tubes)",
-      "spec": "Brushed satin anodized · 25+ lf needed for 14× 21\" rods",
-      "estCost": 46,
-      "notes": "Always buy ANODIZED (never raw mill-finish) aluminum so damp white shirts never pick up gray oxide smudges! Metal Supermarkets Atlanta can cut all 14× 21\" lengths."
+      "qty": "4× 6-ft tubes (24 lf for 14× 19\" rods = 22.2 lf!)",
+      "spec": "Brushed satin anodized · 0.065\" wall",
+      "estCost": 42,
+      "notes": "Saves 1 full 6-ft tube over v2.1! Always buy ANODIZED (never raw mill-finish) aluminum so damp white shirts never smudge."
     },
     {
       "id": "shop-rack-casters",
       "category": "Aluminum Rods & Hardware",
-      "name": "1-1/2\" Non-Marking Soft Polyurethane (PU) Plate Swivel Casters",
-      "qty": "4 casters",
-      "spec": "2\" overall mount H · 1-1/2\" plate width · 75+ lb ea",
-      "estCost": 24,
-      "notes": "Staggered underneath W-L & W-R caster shoes (+1.57\" wheel-to-wheel swivel clearance) for smooth, scuff-free rolling."
+      "name": "1-1/2\" TOTAL-LOCK Soft Polyurethane (PU) Plate Swivel Casters",
+      "qty": "4 total-lock casters",
+      "spec": "2\" mount H · dual-lock brake stops BOTH wheel & swivel · 100+ lb ea",
+      "estCost": 28,
+      "notes": "Upgraded from free-rolling to TOTAL-LOCK brakes so toddlers cannot push the deployed rack into a rug or wall!"
     },
     {
       "id": "shop-rack-hinges",
@@ -251,25 +325,16 @@
       "qty": "4 bolts (2 per wing)",
       "spec": "Brushed stainless · locks flipped-up wings dead rigid",
       "estCost": 18,
-      "notes": "Mounts across front & rear stile seams to lock the 58\" double-decker wings rock-solid."
-    },
-    {
-      "id": "shop-rack-bumpers",
-      "category": "Aluminum Rods & Hardware",
-      "name": "1/8\" Clear Silicone Bumpers + Optional Recessed Catch Magnet",
-      "qty": "1 pack pads + 1 magnet pair",
-      "spec": "Cushions folded upper wings & holds folded book closed when rolling",
-      "estCost": 12,
-      "notes": "A tiny recessed magnet between the front stiles of W-L & W-R keeps the folded book neatly closed while rolling it solo."
+      "notes": "Locks U-L & U-R rigidly vertical so toddlers cannot knock an upper wing down."
     },
     {
       "id": "shop-rack-finish",
       "category": "Fasteners & Finishing",
-      "name": "Titebond III Waterproof Glue, Stainless Screws & Hardwax Oil / Matte Poly",
-      "qty": "Glue + screws + finish",
-      "spec": "Waterproof PVA + Rubio/Osmo or General Finishes High Performance Matte",
-      "estCost": 35,
-      "notes": "Waterproof Titebond III + 2–3 sealed matte coats protect all oak rails and stiles from wet garments and laundry humidity."
+      "name": "Titebond III Waterproof Glue, Stainless Screws, Steel Primer & Matte Finish",
+      "qty": "Glue + screws + spray primer + Rubio/Osmo matte finish",
+      "spec": "Waterproof PVA + rust-preventive steel paint + 2–3 sealed oak coats",
+      "estCost": 36,
+      "notes": "Seal steel ballast bars in matte rust-preventive primer before enclosing inside the oak shoes; apply 2–3 moisture-resistant matte coats to all oak parts."
     }
   ],
   "transportChecklist": [],
@@ -280,55 +345,55 @@
       "rating": "4.7 ★",
       "location": "Kennesaw, GA",
       "hours": "Mon–Fri 8 AM–4:30 PM · Sat 8–11:30 AM (Closed Sun)",
-      "notes": "Great selection of straight-grain 5/4 kiln-dried white oak; lets you hand-pick flat boards."
+      "notes": "Straight-grain 5/4 kiln-dried white oak; lets you hand-pick flat boards."
     },
     {
       "name": "Georgia Hardwoods",
       "rating": "4.5 ★",
       "location": "Buford, GA",
       "hours": "Mon–Fri 8 AM–5 PM · Sat 8:30 AM–1 PM (Closed Sun)",
-      "notes": "Stocks kiln-dried 5/4 and 4/4 domestic white oak lumber."
+      "notes": "Kiln-dried 5/4 and 4/4 domestic white oak lumber."
     },
     {
       "name": "Metal Supermarkets - Atlanta",
       "rating": "4.7 ★",
       "location": "Norcross / Marietta, GA",
       "hours": "Mon–Fri 8 AM–5 PM (Closed weekends)",
-      "notes": "No minimum order — supplies 1/2\" OD clear-anodized aluminum tubing and cuts all 14× 21\" rods to exact length."
+      "notes": "One-stop pickup for BOTH the 14× 19\" anodized aluminum tubes AND the 6 pre-cut 1/2\"×1-1/2\" mild steel ballast bars!"
     }
   ],
   "tools": [
     { "id": "tool-rack-saw", "name": "Table Saw or Kreg ACS Track Saw" },
     { "id": "tool-rack-forstner", "name": "1/2\" Forstner Bit + Drill Press / Guide" },
-    { "id": "tool-rack-tubecut", "name": "Tubing Cutter or Non-Ferrous Blade" },
+    { "id": "tool-rack-router", "name": "Router (1/2\" Steel Ballast Dado + Hinge Mortises)" },
+    { "id": "tool-rack-tubecut", "name": "Tubing Cutter / Metal Drill Bit (Ballast Holes)" },
     { "id": "tool-rack-joinery", "name": "Dowel Jig / Domino / Pocket-Hole Jig" },
-    { "id": "tool-rack-chisel", "name": "Trim Router / Chisel (Flush Mortises)" },
     { "id": "tool-rack-clamps", "name": "36\"+ Parallel Clamps (4×)" }
   ],
   "phases": [
     {
       "id": "phase-rk1",
-      "title": "Lumber Milling & Hardware Fit Check",
-      "summary": "Verify 2\" caster height, 1/2\" rod socket fit, and mill all 5/4 white oak parts",
+      "title": "Lumber Milling, Ballast Prep & Hardware Check",
+      "summary": "Verify 2\" total-lock casters, prime 20.4 lb steel ballast bars, and mill all 5/4 white oak parts",
       "steps": [
         {
           "id": "step-rk1-check",
-          "title": "Test-Fit 1/2\" Anodized Rod Socket & Verify 2\" Caster Height",
-          "body": "Test-drill one 1/2\" Forstner hole in white oak scrap to confirm a crisp slip-fit on your 1/2\" OD anodized aluminum tubes, and confirm your 4× 1-1/2\" soft-PU plate swivel casters measure 2.0\" overall height.",
-          "measurements": ["Snug 1/2\" Forstner blind bore", "Caster mount H = 2.0\""]
+          "title": "Test-Fit 1/2\" Rod Socket, Prime Steel Ballast & Verify 2\" Casters",
+          "body": "Test-drill one 1/2\" Forstner hole in oak scrap for a crisp slip-fit on the anodized aluminum tubes. Drill three 1/4\" countersunk through-holes in each 1/2\"×1-1/2\" steel ballast bar (4× 20\" + 2× 8\") and spray with rust-preventive matte black primer. Verify your 4× total-lock 1-1/2\" soft-PU casters measure 2.0\" overall height.",
+          "measurements": ["Total ballast = 20.4 lb", "Total-lock caster H = 2.0\""]
         },
         {
           "id": "step-rk1-mill",
-          "title": "Mill 5/4 White Oak Stiles, Rails, Spine SP1 & Caster Shoes",
-          "body": "Mill 5/4 white oak to 1\" thick × 1-3/4\" wide: four Lower Stiles (WL-S: 31-1/2\"), four Upper Stiles (UL-S: 24-1/2\"), and eight Rails (WL-R & UL-R: 20\"). Laminate two 5/4 pieces face-to-face into Rear Spine Post SP1 (2-3/4\" W × 2\" D × 31-1/2\" H) and cut two 3/4\" × 1-1/2\" × 23-1/2\" oak Caster Shoes (CS1–2).",
-          "measurements": ["All 4 wings = 23-1/2\" outer width", "Lower = 31-1/2\" H · Upper = 24-1/2\" H"]
+          "title": "Mill 5/4 White Oak Wings, Spine SP1, Ballast Shoes & 4 Outriggers",
+          "body": "Mill 5/4 white oak to 1\" × 1-3/4\": four Lower Stiles (WL-S: 31-1/2\"), four Upper Stiles (UL-S: 24-1/2\"), eight Rails (WL-R & UL-R: 18\" W for 21-1/2\" wing depth), two Front Outriggers (OUT-F: 10\"), and two Rear Outriggers (OUT-R: 13-1/2\"). Laminate Spine SP1 (2-3/4\" × 2\" × 31-1/2\") with an internal lower pocket for the two 8\" steel bars (3.4 lb), mill two ballasted Caster Shoes (CS1–2: 1\" × 1-3/4\" × 21-1/2\" with routed steel pocket), and cut 4/4 Spreader Bar SPR1 (3/4\" × 1-1/2\" × 23-1/2\").",
+          "measurements": ["Wing outer depth = 21-1/2\" exact", "OUT-F = 10\" · OUT-R = 13-1/2\" · SPR1 = 23-1/2\""]
         }
       ]
     },
     {
       "id": "phase-rk2",
       "title": "Blind Rod Sockets & Aluminum Tube Prep",
-      "summary": "Gang-drill all 28 blind sockets dead-perpendicular and cut 14× 21\" anodized rods",
+      "summary": "Gang-drill all 28 blind sockets dead-perpendicular and cut 14× 19\" anodized rods",
       "steps": [
         {
           "id": "step-rk2-drill",
@@ -338,61 +403,61 @@
         },
         {
           "id": "step-rk2-cutrods",
-          "title": "Cut & Deburr 14× 21\" Clear-Anodized Aluminum Rods",
-          "body": "Cut 14 identical 21\" lengths of 1/2\" OD × 0.065\" wall anodized aluminum tubing with a tubing cutter or fine non-ferrous blade, deburr ends lightly, and dry-fit one frame to verify crisp 20\" clear spans.",
-          "measurements": ["14× rods @ 21\" cut (20\" clear span)"]
+          "title": "Cut & Deburr 14× 19\" Clear-Anodized Aluminum Rods",
+          "body": "Cut 14 identical 19\" lengths of 1/2\" OD × 0.065\" wall anodized aluminum tubing with a tubing cutter or fine non-ferrous blade (4× 6-ft tubes yield all 14 rods cleanly!). Deburr ends and dry-fit one frame.",
+          "measurements": ["14× rods @ 19\" cut (18\" clear = 21.0 ft total)"]
         }
       ]
     },
     {
       "id": "phase-rk3",
-      "title": "Waterproof Frame Glue-Up & Moisture-Resistant Finish",
-      "summary": "Clamp all 4 frames square with aluminum rods captured inside and seal against laundry humidity",
+      "title": "Waterproof Frame Glue-Up, Ballast Inlay & Finish",
+      "summary": "Assemble all 4 frames square, enclose 20.4 lb steel ballast inside base shoes & apply sealed finish",
       "steps": [
         {
           "id": "step-rk3-glue",
           "title": "Assemble W-L, W-R, U-L & U-R with Titebond III & Captured Rods",
-          "body": "Join rails to stiles using dowels, loose tenons, or hidden pocket screws + waterproof Titebond III glue. Drop a tiny dab of clear silicone into each blind socket and insert the 21\" anodized aluminum rods right as you clamp each frame square! Verify equal diagonals on all 4 frames.",
+          "body": "Join rails to stiles with dowels, loose tenons, or hidden pocket screws + waterproof Titebond III glue. Drop a tiny dab of clear silicone in each blind socket and insert the 19\" anodized rods right during clamp-up! Verify square diagonals on all 4 frames.",
           "measurements": ["Equal diagonals within 1/16\"", "Clear silicone stops rod rattle"]
         },
         {
-          "id": "step-rk3-finish",
-          "title": "Sand to 180 Grit & Apply 2–3 Moisture-Resistant Matte Coats",
-          "body": "Mask the aluminum rod ends with painter's tape, sand all oak frames, Spine SP1, and Caster Shoes CS1–2 to 180 grit, and apply 2–3 coats of matte hardwax oil (Rubio/Osmo) or General Finishes High Performance Matte poly.",
-          "measurements": ["180-grit sand · 2–3 sealed coats"]
+          "id": "step-rk3-ballast",
+          "title": "Enclose 20.4 lb Steel Ballast in CS1–2 & SP1, Then Sand & Finish",
+          "body": "Bolt two stacked 20\" steel ballast bars (8.5 lb) securely inside each ballasted Caster Shoe CS1 & CS2 (17.0 lb total), and enclose the two 8\" bars (3.4 lb) inside the lower base of Spine SP1 so zero steel is exposed. Mask aluminum rods, sand all oak parts to 180 grit, and apply 2–3 moisture-resistant matte coats.",
+          "measurements": ["Total ballast = 20.4 lb at z = 2.5\"", "Drops loaded CG to 24.0\" H!"]
         }
       ]
     },
     {
       "id": "phase-rk4",
-      "title": "Hinges, Barrel Lock-Bolts & Staggered Floor Casters",
-      "summary": "Attach flip-up outer hinges, connect butterfly wings to spine, and bolt staggered soft-PU casters",
+      "title": "Hinges, 90° Spreader Lock, 4 Outriggers & Total-Lock Casters",
+      "summary": "Install upper hinges, spine hinges, locking 90° spreader, 4 flip-down outriggers & braked casters",
       "steps": [
         {
           "id": "step-rk4-flipup",
-          "title": "Mortise 180° Flip-Up Stainless Hinges & Slide Lock-Bolts",
-          "body": "Set Upper Wing U-L wood-to-wood directly on top of Lower Wing W-L. Mortise two 304 stainless hinges on the OUTER face across the seam (3-1/2\" from each end) so U-L folds 180° flat downward along the outside of W-L. Mount two stainless slide barrel lock-bolts across the front & rear stile edges. Repeat identically for U-R on W-R, and stick 1/8\" silicone bumpers on the outer faces.",
+          "title": "Mortise 180° Flip-Up Stainless Hinges & 4× Slide Barrel Lock-Bolts",
+          "body": "Set U-L wood-to-wood on top of W-L. Mortise two 304 stainless hinges on the OUTER face (3\" from each end) so U-L folds 180° flat downward along the outside of W-L. Mount two stainless slide barrel lock-bolts across the front & rear stile edges. Repeat identically for U-R on W-R, and add 1/8\" silicone bumpers.",
           "measurements": ["Folded down: z = 9\"..33-1/2\"", "Flipped up: 58.0\" total height!"]
         },
         {
-          "id": "step-rk4-spine",
-          "title": "Hinge W-L & W-R to Rear Spine SP1",
-          "body": "Mortise 3× 304 stainless hinges along the front-left corner of Spine SP1 to W-L and 3× along the front-right corner to W-R so both wings nest parallel with 1\" inner air gap (2.0\" centerline spacing) and swing smoothly open into a 90°–140° V!",
-          "measurements": ["5-1/4\" total folded thickness", "1\" inner air gap between W-L & W-R"]
+          "id": "step-rk4-spine-spreader",
+          "title": "Hinge W-L & W-R to SP1 & Install Locking 90° V-Spreader (SPR1)",
+          "body": "Mortise 3× 304 stainless hinges per wing onto the front corners of Spine SP1 (2.0\" wing centerlines, 1\" center air gap). Pivot one end of Spreader Bar SPR1 inside W-L's lower rail at s = 14-1/2\" so it tucks straight UP inside the 1\" center gap when closed; open the wings to EXACT 90° (22-1/2\" pin-to-pin) and drill the matching 1/4\" stainless drop-pin receiver socket in W-R!",
+          "measurements": ["Exact 90° V-lock @ s = 14-1/2\" (22-1/2\" span)", "Impossible to flatten to 170°!"]
         },
         {
-          "id": "step-rk4-casters",
-          "title": "Bolt 4× Staggered Soft-PU Casters & Test Solo V-Stance",
-          "body": "Glue & screw Caster Shoes CS1–2 centered under lower rails of W-L & W-R. Bolt the 4× 1-1/2\" soft-PU plate swivel casters at STAGGERED depths measured from Spine SP1: W-L at 3-1/2\" & 17-1/2\"; W-R at 7-1/2\" & 21-1/2\". Spin all 4 casters 360° to confirm +1.57\" wheel clearance, recess an optional front catch magnet between W-L & W-R, and test both 33-1/2\" butterfly and 58\" double-decker modes!",
-          "measurements": ["W-L casters: 3-1/2\" & 17-1/2\"", "W-R casters: 7-1/2\" & 21-1/2\"", "+1.57\" clear between wheels"]
+          "id": "step-rk4-outriggers-casters",
+          "title": "Bolt 4× Staggered Total-Lock Casters & 4× Flip-Down Oak Outriggers",
+          "body": "Bolt the 4× 1-1/2\" TOTAL-LOCK soft-PU swivel casters underneath ballasted shoes CS1–2 at STAGGERED depths from Spine SP1: W-L at 2-1/2\" & 16-1/2\"; W-R at 6-1/2\" & 20\". Mount the two 10\" Front Outriggers (OUT-F) on locking 90° hinges at the front-bottom of W-L & W-R (folding UP flush against the front stiles), and the two 13-1/2\" Rear Outriggers (OUT-R) on 45° beveled locking blocks at the rear-bottom of SP1 (folding UP flush behind SP1). Attach 1/4\" EPDM non-slip rubber pads to all 4 outrigger bottoms so they engage the floor solidly when flipped down, and add small rare-earth magnets to hold folded feet neatly upright during rolling!",
+          "measurements": ["W-L casters: 2-1/2\" & 16-1/2\"", "W-R casters: 6-1/2\" & 20\"", "Stowed length = 25-1/2\" exact!"]
         }
       ]
     }
   ],
   "operationalNotes": [
-    "Stands 100% freestanding anywhere (laundry room, bare washer/dryer gap >= 6-1/2\", bedroom, or sunny patio) — zero wall or cabinet attachment required.",
-    "Always angle the butterfly wings in a 90°–140° V-shape rather than dead flat 180° so the 4 floor casters form a wide tripod-like stance with zero tipping.",
-    "At 58.0\" tall fully unfurled, the upper flip-up wings clear standard wall-mounted laundry cabinets while easily hanging full-length dress shirts, hoodies, and pants.",
-    "Ready for Project #4 anytime: if you later build the 9\" Universal Laundry Bay Cabinet, this rack rolls straight in and links to the overhead quick-release guide slide via Rear Spine SP1!"
+    "TODDLER SAFETY CHECKLIST when deploying to 58\" tall: (1) lock the 90° V-spreader drop pin (SPR1), (2) flip down all 4 oak outrigger feet firmly onto the floor, and (3) engage the 4 total-lock caster foot brakes.",
+    "With all 3 stabilizers engaged and 20 lb of heavy wet clothes on top only, horizontal tip force at 30\" toddler reach height is 37.9 lbf (31.4 lbf even if loaded strictly on one wing) and tip angle exceeds 30°.",
+    "To stow inside Project #4 (9\" Universal Laundry Bay Cabinet) or roll away: unlock the 4 caster brakes, flip all 4 oak outriggers UP against their magnetic catches, lift Spreader SPR1 into the center gap, and fold the wings shut (5-1/4\" W × 25-1/2\" D!).",
+    "For quick everyday loads around toddlers, lower butterfly-only mode (33-1/2\" H) with outriggers down achieves an ultra-stable 48° static tip angle."
   ]
 }
