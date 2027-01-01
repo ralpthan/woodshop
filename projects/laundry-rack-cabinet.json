@@ -12,11 +12,11 @@
       "title": "Toddler-Safe 9\" Rift-Cut White Oak Docking Bay — 250 lb Lock-Out Slide & Dual Wall Tethers",
       "dims": "9\" W × 36\"–37\" Adj. H × 26-1/2\" D · 7-1/2\" open-floor bay · 0\"–8\" dual tethers",
       "image": "assets/laundry-drying-rack/rack-closed-bay.jpg",
-      "description": "Heavy-duty companion freestanding white oak cabinet engineered to garage Project #3 (Toddler-Safe v3.0 Pull-Out Twin Drying Rack, 5-1/4\" × 25-1/2\" folded) cleanly between virtually any washer and dryer. Upgraded in v2.0 with a 250 lb lock-out overhead guide slide and dual left/right steel anti-tip wall tethers to eliminate lateral twist if a toddler pulls sideways.",
+      "description": "Heavy-duty companion freestanding white oak cabinet engineered to garage Project #3 (Toddler-Safe v3.1 Pull-Out Twin Drying Rack, 5-1/4\" × 25-1/2\" folded) cleanly between virtually any washer and dryer. Upgraded in v2.0 with a 250 lb lock-out overhead guide slide and dual left/right steel anti-tip wall tethers to eliminate lateral twist if a toddler pulls sideways.",
       "highlights": [
         "Upgraded 250 lb heavy-duty lock-out overhead slide handles 744+ in-lb sideways twist cleanly (replaces light 100 lb flat slides!)",
         "Dual spaced left & right adjustable steel anti-tip wall tethers (0\"–8\" standoff) eliminate cabinet yaw/twist even when not wedged tightly between machines",
-        "Exact fit for Project #3 v3.0 (5-1/4\" W × 25-1/2\" D stowed w/ folded outriggers) inside the 7-1/2\" × 25-3/4\" open-floor bay",
+        "Exact fit for Project #3 v3.1 (5-1/4\" W × 25-1/2\" D stowed w/ folded outriggers) inside the 7-1/2\" × 25-3/4\" open-floor bay",
         "Single-sheet 3/4\" rift white oak ply build (9 pieces, 2 easy 35-3/4\" rough cuts) leaving 8.7 sq ft of bonus oak plywood!"
       ],
       "cutIds": [
@@ -40,7 +40,7 @@
     {
       "label": "Open-Floor Clear Bay",
       "value": "7-1/2\" W × 34\" H × 25-3/4\" D",
-      "note": "Exact fit for Project #3 v3.0 (5-1/4\" × 25-1/2\" w/ folded outriggers) · zero threshold"
+      "note": "Exact fit for Project #3 v3.1 (5-1/4\" × 25-1/2\" w/ folded outriggers) · zero threshold"
     },
     {
       "label": "Heavy-Duty Guide Slide",
@@ -95,8 +95,8 @@
       "body": "Standard 100 lb drawer slides drop to ~25 lb capacity when mounted flat and flex under lateral toddler yanks (~744 in-lb torque at 24\" extension). Always use a 250 lb heavy-duty lock-out ball-bearing slide plus TWO spaced rear steel anti-tip tethers (left & right corners of H-CL)!"
     },
     {
-      "title": "Fits Project #3 v3.0 (With Folded Outriggers) With Zero Cabinet Changes",
-      "body": "Project #3 v3.0 folds to 5-1/4\" W × 25-1/2\" D × 33-1/2\" H (including its 4 upright folded oak outriggers), leaving +1-1/8\" side clearance and +1/4\" depth clearance behind Flush Oak Front FP1."
+      "title": "Fits Project #3 v3.1 (With Folded Outriggers) With Zero Cabinet Changes",
+      "body": "Project #3 v3.1 folds to 5-1/4\" W × 25-1/2\" D × 33-1/2\" H (including its 4 upright folded oak outriggers), leaving +1-1/8\" side clearance and +1/4\" depth clearance behind Flush Oak Front FP1."
     }
   ],
   "cutList": [
@@ -152,7 +152,7 @@
       "slice": 1,
       "sliceTitle": "34-3/4\" × 48\" (Left Side, Flush Oak Front & Rear Shear Back)",
       "grain": "horizontal",
-      "notes": "Mounts with 1\" oak standoff spacers onto Left Wing W-L of Project #3 v3.0 (clears the folded upright front outrigger leg!); right half holds W-R flush via rare-earth magnet. Add brushed aluminum top pull."
+      "notes": "Mounts with 1\" oak standoff spacers onto Left Wing W-L of Project #3 v3.1 (clears the folded upright front outrigger leg!); right half holds W-R flush via rare-earth magnet. Add brushed aluminum top pull."
     },
     {
       "id": "cut-housing-back",
@@ -598,8 +598,8 @@
     },
     {
       "id": "phase-cb3",
-      "title": "Dual Wall Tethers, Flush Front Standoffs & Docking Project #3 v3.0",
-      "summary": "Level cabinet between any machines, clip dual steel tethers, mount FP1 & pin Project #3 v3.0",
+      "title": "Dual Wall Tethers, Flush Front Standoffs & Docking Project #3 v3.1",
+      "summary": "Level cabinet between any machines, clip dual steel tethers, mount FP1 & pin Project #3 v3.1",
       "steps": [
         {
           "id": "step-cb3-place",
@@ -619,7 +619,7 @@
   ],
   "operationalNotes": [
     "Built for toddler-safe daily use and multi-machine longevity: dual rear steel tethers + a 250 lb lock-out overhead slide stop both forward tip and sideways cabinet twist.",
-    "Always deploy Project #3 v3.0's 4 flip-down oak outriggers, 90° spreader lock pin, and 4 total-lock caster brakes whenever loading heavy wet laundry!",
+    "Always deploy Project #3 v3.1's 4 flip-down oak outriggers, 90° spreader lock pin, and 4 total-lock caster brakes whenever loading heavy wet laundry!",
     "Pop the single 1/4\" quick-release clevis pin at the top of Rear Spine SP1 anytime you want to roll Project #3 freely into another room."
   ]
 }

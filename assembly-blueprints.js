@@ -621,9 +621,9 @@
     },
 
     'render-rack-unfurled': {
-      title: 'Toddler-Safe Twin Drying Rack — Locked 90° V, 4 Outriggers & Steel Ballast',
-      subtitle: 'Front-right 3/4 isometric view · 5/4 oak · 14× 19" anodized rods · 20.4 lb steel ballast · 37.9 lbf tip force',
-      viewHint: 'FRONT-RIGHT 3/4 VIEW · TODDLER-SAFE v3.0 (37.9 LBF TIP FORCE)',
+      title: 'Toddler-Safe Twin Drying Rack — Locked 90° V & 4 Flip-Down Outriggers (Ballast-Free)',
+      subtitle: 'Front-right 3/4 isometric view · 5/4 oak · 14× 19" anodized rods · 4 flip-down outriggers · 27.5 lbf tip force',
+      viewHint: 'FRONT-RIGHT 3/4 VIEW · BALLAST-FREE v3.1 (27.5 LBF TIP FORCE)',
       viewBox: { w: 720, h: 560 },
       scale: 4.75,
       origin: { x: 408, y: 374 },
@@ -634,7 +634,7 @@
           box: [3.0, 4.5, 0.0, 1.5, 2.0, 2.0],
           explode: [-6.0, 0.0, -6.5],
           labelPos: [92, 522],
-          joinery: 'Bolted under ballasted Caster Shoe CS1. Dual-lock brakes freeze BOTH wheel & swivel so toddlers cannot push rack into a rug!'
+          joinery: 'Bolted under solid oak Caster Shoe CS1. Dual-lock brakes freeze BOTH wheel & swivel so toddlers cannot push rack into a rug!'
         },
         {
           id: 'C3-4', cutId: 'cut-caster-shoes', code: 'C3–4', name: 'Right Total-Lock Soft-PU Casters',
@@ -642,15 +642,15 @@
           box: [5.5, 20.0, 0.0, 1.5, 2.0, 2.0],
           explode: [6.0, 0.0, -6.5],
           labelPos: [586, 524],
-          joinery: 'Bolted under ballasted Caster Shoe CS2 (+1.13"–1.57" swivel clearance). Step on all 4 brakes whenever deployed!'
+          joinery: 'Bolted under solid oak Caster Shoe CS2 (+1.13"–1.57" swivel clearance). Step on all 4 brakes whenever deployed!'
         },
         {
-          id: 'STL1', cutId: 'cut-steel-ballast', code: 'STL1', name: 'Concealed 20.4 lb Flat Steel Base Ballast',
-          dim: '4× 20" bars (CS1–2) + 2× 8" (SP1)', palette: 'bronze',
-          box: [2.9, 2.5, 2.0, 1.2, 20.0, 1.0],
+          id: 'CS1-2', cutId: 'cut-caster-shoes', code: 'CS1–2', name: 'Solid White Oak Bottom Caster Shoes (2×)',
+          dim: '2× 1" × 1-3/4" × 21-1/2" L (no ballast)', palette: 'deck',
+          box: [2.75, 2.0, 2.0, 1.5, 21.5, 1.0],
           explode: [-6.0, 0.0, -3.2],
           labelPos: [92, 466],
-          joinery: 'Painted 1/2"×1-1/2" mild steel bars enclosed inside oak shoes CS1–2 & Spine SP1 base (z = 2.5") — drops loaded CG from 34.6" down to 24.0"!'
+          joinery: 'Solid 5/4 white oak base shoes glued & screwed under W-L & W-R — full 1-3/4" plate width for total-lock casters with zero steel routing (~36 lb empty rack)!'
         },
         {
           id: 'OUT-R', cutId: 'cut-outriggers-rear', code: 'OUT-R', name: 'Rear Flip-Down Oak Outriggers (2×)',
@@ -678,11 +678,11 @@
         },
         {
           id: 'SP1', cutId: 'cut-spine-post', code: 'SP1', name: 'Rear Center Butterfly Spine Post',
-          dim: '2-3/4" W × 2" D × 31-1/2" H (ballasted)', palette: 'post',
+          dim: '2-3/4" W × 2" D × 31-1/2" H (solid oak)', palette: 'post',
           box: [3.6, 0.0, 2.0, 2.8, 1.75, 31.5],
           explode: [0.0, -9.5, 0.0],
           labelPos: [596, 250],
-          joinery: 'Laminated 5/4 oak backbone holding 3.4 lb internal steel base ballast, 6× spine hinges, and rear flip-down outriggers OUT-R.'
+          joinery: 'Solid laminated 5/4 oak backbone carrying 6× spine hinges and rear flip-down outriggers OUT-R.'
         },
         {
           id: 'W-L', cutId: 'cut-wing-stiles', code: 'W-L', name: 'Lower Left Butterfly Wing Frame',
@@ -690,7 +690,7 @@
           box: [3.0, 2.0, 2.0, 1.0, 21.5, 31.5],
           explode: [-6.0, 0.0, 0.0],
           labelPos: [86, 344],
-          joinery: '5/4 solid white oak ladder frame carrying 4 lower anodized rods (18" clear span) + ballasted shoe CS1 & front outrigger OUT-F.'
+          joinery: '5/4 solid white oak ladder frame carrying 4 lower anodized rods (18" clear span) + solid shoe CS1 & front outrigger OUT-F.'
         },
         {
           id: 'R-LO', cutId: 'cut-alum-rods', code: 'R1', name: 'Lower Aluminum Rod #1',
@@ -738,7 +738,7 @@
           box: [6.25, 3.75, 21.5, 0.5, 18.0, 0.6],
           explode: [6.0, 0.0, 0.0],
           labelPos: [608, 418],
-          joinery: '4 horizontal 1/2" OD anodized aluminum rods on right wing — paired with W-L for ultra-stable 48° tip-angle butterfly-only mode.'
+          joinery: '4 horizontal 1/2" OD anodized aluminum rods on right wing — paired with W-L for ultra-stable butterfly-only mode.'
         },
         {
           id: 'U-L', cutId: 'cut-upper-stiles', code: 'U-L', name: 'Upper Flip-Up Left Extension Frame',
@@ -762,7 +762,7 @@
           box: [3.25, 3.75, 51.0, 0.5, 18.0, 0.6],
           explode: [-6.0, 0.0, 5.5],
           labelPos: [96, 86],
-          joinery: 'Adds 9 extra linear feet at 40"–56" height (21.0 ft grand total) — remains stable to 37.9 lbf even loaded with 20 lb heavy wet jeans on top!'
+          joinery: 'Adds 9 extra linear feet at 40"–56" height (21.0 ft grand total) — remains stable to 27.5 lbf (23.5 lbf one-sided) even loaded with 20 lb heavy wet jeans on top!'
         },
         {
           id: 'U-R', cutId: 'cut-upper-stiles', code: 'U-R', name: 'Upper Flip-Up Right Extension Frame',
@@ -829,7 +829,7 @@
           box: [0.0, 1.75, 6.0, 1.0, 9.5, 1.75],
           explode: [0.0, 0.0, 2.2],
           labelPos: [584, 178],
-          joinery: 'Rotates 180° upward onto WL-R; transfers all upper garment load straight down through the lower frame into the ballasted base.'
+          joinery: 'Rotates 180° upward onto WL-R; transfers all upper garment load straight down through the lower frame into the solid oak base & outriggers.'
         },
         {
           id: 'UL-S', cutId: 'cut-upper-stiles', code: 'UL-S', name: 'Upper Flip-Up Vertical Stile',
@@ -920,7 +920,7 @@
           box: [0.75, 1.5, 0.0, 0.75, 26.0, 1.5],
           explode: [-6.5, 0.0, -2.5],
           labelPos: [94, 412],
-          joinery: 'Screwed flush inside bottom-left edge + lined with slick UHMW tape to gently center Project #3 v3.0\'s 5-1/4" folded stack.'
+          joinery: 'Screwed flush inside bottom-left edge + lined with slick UHMW tape to gently center Project #3 v3.1\'s 5-1/4" folded stack.'
         },
         {
           id: 'G2', cutId: 'cut-guide-strips', code: 'G2', name: 'Right Bay Alignment Guide Strip',
@@ -931,12 +931,12 @@
           joinery: 'Matches G1 along inside bottom-right edge; keeps casters & folded upper wings centered with +1-1/8" side clearance.'
         },
         {
-          id: 'CART', cutId: null, code: 'RACK', name: 'Project #3 v3.0: Toddler-Safe Drying Rack (Ref)',
+          id: 'CART', cutId: null, code: 'RACK', name: 'Project #3 v3.1: Toddler-Safe Drying Rack (Ref)',
           dim: '5-1/4" W × 25-1/2" D × 33-1/2" H', palette: 'paper', ghost: true,
           box: [2.375, 1.25, 0.0, 5.25, 26.75, 35.75],
           explode: [0.0, 6.0, 0.0],
           labelPos: [588, 250],
-          joinery: 'Project #3 v3.0 (including its 4 folded upright oak outriggers & 20 lb steel ballast!) rolls straight inside this 7-1/2" × 25-3/4" bay!'
+          joinery: 'Project #3 v3.1 (ballast-free ~36 lb with its 4 folded upright oak outriggers!) rolls straight inside this 7-1/2" × 25-3/4" bay!'
         },
         {
           id: 'H-TRK', cutId: 'cut-track-cleat', code: '250LB', name: 'Overhead 250 lb Lock-Out Slide & Cleat',

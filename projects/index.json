@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "updatedAt": "2026-12-31",
+  "version": "1.5",
+  "updatedAt": "2027-01-01",
   "projects": [
     {
       "id": "printer-cabinet",
@@ -20,8 +20,8 @@
       "id": "laundry-drying-rack",
       "title": "Pull-Out Twin Drying Rack",
       "file": "laundry-drying-rack.json",
-      "revision": "v3.0",
-      "updatedAt": "2026-12-31"
+      "revision": "v3.1",
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "laundry-rack-cabinet",
